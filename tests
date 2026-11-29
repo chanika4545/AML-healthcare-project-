@@ -1,0 +1,26 @@
+# Imports the required library or function.
+import os,sys,tempfile
+# Imports the required library or function.
+from pathlib import Path
+# Stores the value needed for the next step.
+ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
+# Imports the required library or function.
+from ml.predictor import predict_patient
+
+# Defines this reusable function.
+def test_real_prediction():
+ # Stores the value needed for the next step.
+ d={'age':72,'gender':'Male','admission_type':'Emergency','previous_admissions':4,'previous_emergency_visits':3,'length_of_stay':9,'number_of_medications':12,'number_of_procedures':3,'chronic_disease_count':4,'diabetes':1,'hypertension':1,'heart_disease':1,'kidney_disease':0,'abnormal_lab_count':5,'discharge_destination':'Home'}
+ # Stores the value needed for the next step.
+ r=predict_patient(d); assert 0<=r['probability']<=1; assert r['risk_level'] in {'LOW','MEDIUM','HIGH'}
+
+# Defines this reusable function.
+def test_app_routes_and_bed_uniqueness():
+ # Imports the required library or function.
+ import app as a
+ # Performs this step of the project logic.
+ with a.app.app_context():
+  # Stores the value needed for the next step.
+  a.db.create_all(); a.seed(); beds=[p.allocated_bed_id for p in a.Patient.query.filter(a.Patient.allocated_bed_id.isnot(None)).all()]; assert len(beds)==len(set(beds))
+ # Stores the value needed for the next step.
+ c=a.app.test_client(); assert c.get('/dashboard').status_code==200; assert c.get('/ml-model').status_code==200; assert c.post('/simulation',data={'new_emergency':20,'icu':8,'general':5,'discharges':4}).status_code==200
