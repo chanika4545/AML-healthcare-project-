@@ -1,0 +1,22 @@
+# Imports the required library or function.
+from pathlib import Path
+# Imports the required library or function.
+import numpy as np, pandas as pd
+# Stores the value needed for the next step.
+ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'data'/'patient_readmission_data.csv'
+# Stores the value needed for the next step.
+FEATURES=['age','gender','admission_type','previous_admissions','previous_emergency_visits','length_of_stay','number_of_medications','number_of_procedures','chronic_disease_count','diabetes','hypertension','heart_disease','kidney_disease','abnormal_lab_count','discharge_destination']
+# Defines this reusable function.
+def generate(n=3500,seed=42):
+ # Stores the value needed for the next step.
+ r=np.random.default_rng(seed); age=np.clip(r.normal(55,19,n),18,95).round().astype(int); prev=r.poisson(1.2,n); er=r.poisson(.9,n); chronic=np.clip(r.poisson(1.5,n),0,7); los=np.clip(r.gamma(2.2,2.2,n).round(),1,30).astype(int); meds=np.clip(r.poisson(7,n)+chronic*2,0,30); proc=np.clip(r.poisson(1.5,n),0,10); labs=np.clip(r.poisson(1.5,n)+r.binomial(3,.18,n),0,10)
+ # Stores the value needed for the next step.
+ diabetes=r.binomial(1,np.clip(.08+age/250+chronic*.04,0,.65)); hypertension=r.binomial(1,np.clip(.12+age/170+chronic*.035,0,.8)); heart=r.binomial(1,np.clip(.03+age/400+chronic*.03,0,.5)); kidney=r.binomial(1,np.clip(.025+age/650+chronic*.025,0,.35)); admission=r.choice(['Emergency','Urgent','Elective'],n,p=[.42,.28,.30]); dest=r.choice(['Home','Rehab','Skilled Nursing','Home Health'],n,p=[.62,.13,.10,.15]); gender=r.choice(['Male','Female','Other'],n,p=[.49,.49,.02])
+ # Stores the value needed for the next step.
+ logit=-4.25+.024*(age-50)+.42*prev+.31*er+.20*chronic+.035*los+.035*meds+.11*labs+.32*heart+.28*kidney+.16*diabetes+.22*(admission=='Emergency')+.15*(dest!='Home')+r.normal(0,.65,n); p=1/(1+np.exp(-logit)); y=r.binomial(1,p)
+ # Stores the value needed for the next step.
+ df=pd.DataFrame({'age':age,'gender':gender,'admission_type':admission,'previous_admissions':prev,'previous_emergency_visits':er,'length_of_stay':los,'number_of_medications':meds,'number_of_procedures':proc,'chronic_disease_count':chronic,'diabetes':diabetes,'hypertension':hypertension,'heart_disease':heart,'kidney_disease':kidney,'abnormal_lab_count':labs,'discharge_destination':dest,'readmitted':y})
+ # Saves the generated patient data as a CSV file.
+ OUT.parent.mkdir(exist_ok=True); df.to_csv(OUT,index=False); print(f'Saved {len(df)} rows to {OUT}; readmission rate={df.readmitted.mean():.3f}'); return df
+# Checks whether this condition is true.
+if __name__=='__main__': generate()
