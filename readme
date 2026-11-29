@@ -1,0 +1,62 @@
+# SmartCare AI — Applied Machine Learning Project
+
+**Tagline:** Predict Earlier. Allocate Smarter. Care Better.
+
+SmartCare AI is a B.Tech educational AML prototype combining a **real patient readmission classifier** with patient management, priority scoring, hospital bed allocation, waiting lists, analytics, and capacity simulation.
+
+> **Medical disclaimer:** This project is an educational Applied Machine Learning prototype. Predictions must not be used for real clinical diagnosis or treatment decisions.
+
+## AML problem and objective
+The main supervised-learning task predicts the binary target `readmitted` (0/1) from 15 patient features. A reproducible synthetic dataset of 3,500 rows is generated locally with noisy relationships involving previous admissions, emergency visits, age, chronic disease burden, length of stay, medication count, abnormal labs, and other fields.
+
+## Preprocessing and split
+`ColumnTransformer` separates numeric and categorical features. Numeric data uses median imputation and `StandardScaler`; categorical data uses most-frequent imputation and `OneHotEncoder(handle_unknown='ignore')`. An 80/20 stratified train/test split with `random_state=42` is used. The entire preprocessing + classifier `Pipeline` is saved, preventing training/serving mismatch.
+
+## Algorithms and evaluation
+`ml/train_model.py` trains Logistic Regression, Decision Tree, and Random Forest. Accuracy, precision, recall, F1, ROC-AUC, and confusion matrix are computed from held-out test data. The selected model maximizes a documented healthcare-oriented score: **60% F1 + 40% recall**. Nothing is hard-coded.
+
+## Prediction workflow
+Patient form → Flask → DataFrame → saved scikit-learn pipeline → `predict_proba()` → probability → LOW/MEDIUM/HIGH risk → SQLite Prediction record → rule-based priority engine → bed allocation/waiting list → dashboard.
+
+## Priority and bed allocation
+Priority is intentionally a transparent rule engine, not falsely presented as ML. It combines readmission risk, admission type, chronic burden, age, and waiting time. Bed allocation searches the required ward for an AVAILABLE bed; otherwise the patient enters the priority waiting list. A bed cannot be actively assigned twice because allocation changes its status to OCCUPIED before another allocation can select it.
+
+## Database
+SQLite persists Patient, Bed, Prediction, WaitingList, and FollowUp records in `database/smartcare.db`. Demo seed data creates 24 patients and 54 beds across ICU, Emergency, General, and Private wards.
+
+## Run
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+python ml/generate_dataset.py
+python ml/train_model.py
+python app.py
+```
+Open `http://127.0.0.1:5000`.
+
+The app also creates missing model/data/database assets automatically on first run.
+
+## Important files
+- `app.py` — Flask routes, SQLAlchemy models, seeding, patient/bed workflows.
+- `ml/generate_dataset.py` — reproducible synthetic educational dataset.
+- `ml/train_model.py` — preprocessing, training, evaluation, model selection and saving.
+- `ml/predictor.py` — loads the saved model and makes real predictions.
+- `services/priority_engine.py` — documented rule-based priority score.
+- `services/bed_allocator.py` — compatible-bed selection.
+- `models/readmission_pipeline.pkl` — fitted preprocessing + selected classifier.
+- `models/model_metrics.json` — actual calculated metrics, confusion matrices and importance.
+- `templates/` + `static/` — responsive hospital dashboard UI.
+- `tests/test_core.py` — prediction, routes, simulation, and duplicate-bed checks.
+
+## Demo sequence
+1. Open Dashboard and ML Model to show current hospital statistics and actual model metrics.
+2. Open Add Patient and enter a high-risk example (age 72, Emergency, 4 previous admissions, 3 ER visits, stay 9, 12 meds, 3 procedures, 4 chronic diseases, diabetes/hypertension/heart disease Yes, abnormal labs 5).
+3. Click **SAVE & PREDICT**. Explain that the percentage comes from `predict_proba()`.
+4. Show risk level and rule-based patient priority.
+5. Click **ALLOCATE BED** and show the matching ward bed become occupied.
+6. Return to Dashboard/Beds to show database-backed occupancy changed.
+7. Open Simulation and demonstrate a shortage scenario without modifying real records.
+
+## Limitations / future scope
+The dataset is synthetic rather than hospital-validated; risk thresholds are educational; the explainability panel is not causal clinical interpretation; there is no authentication/RBAC; no real EHR integration; forecasting is intentionally simple. Future work could use de-identified validated data, calibration, SHAP with clinical governance, richer time-series bed forecasting, audit logging, and role-based security.
