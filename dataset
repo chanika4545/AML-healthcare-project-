@@ -1,0 +1,3501 @@
+age,gender,admission_type,previous_admissions,previous_emergency_visits,length_of_stay,number_of_medications,number_of_procedures,chronic_disease_count,diabetes,hypertension,heart_disease,kidney_disease,abnormal_lab_count,discharge_destination,readmitted
+61,Male,Elective,1,1,5,8,0,1,0,1,1,1,1,Home Health,0
+35,Male,Elective,2,0,8,12,2,2,0,1,0,0,4,Home,0
+69,Female,Urgent,2,0,2,9,2,1,0,0,0,0,4,Skilled Nursing,1
+73,Female,Urgent,1,1,5,9,1,0,1,1,0,0,2,Home,1
+18,Male,Emergency,1,2,7,6,2,0,0,0,0,0,3,Home,0
+30,Female,Urgent,0,0,9,15,2,2,0,0,0,1,0,Rehab,0
+57,Female,Emergency,5,0,3,7,4,1,0,0,0,0,0,Home Health,0
+49,Female,Urgent,0,0,5,14,1,3,0,1,1,0,4,Home,0
+55,Male,Elective,1,1,4,13,1,2,0,0,1,0,2,Home,0
+39,Female,Elective,1,0,7,12,2,4,0,0,1,0,4,Skilled Nursing,0
+72,Male,Urgent,0,0,7,9,4,3,1,1,0,0,3,Home,0
+70,Male,Emergency,0,0,3,12,3,3,1,1,0,0,3,Home Health,0
+56,Male,Elective,0,0,4,8,0,0,0,0,0,0,1,Skilled Nursing,0
+76,Female,Emergency,0,1,4,7,0,2,1,1,0,1,4,Home,0
+64,Female,Urgent,1,0,2,18,0,6,1,1,0,0,3,Home,1
+39,Male,Emergency,3,0,6,15,2,5,1,0,0,0,1,Rehab,1
+62,Male,Emergency,1,0,5,4,4,0,0,1,0,0,2,Home,1
+37,Female,Urgent,2,0,2,8,3,1,0,0,0,0,1,Rehab,0
+72,Male,Urgent,0,1,6,7,3,1,1,1,0,0,2,Home,0
+54,Male,Emergency,2,0,19,7,3,0,1,1,0,0,4,Home,0
+51,Male,Urgent,3,1,2,9,1,1,1,0,1,0,3,Home,0
+42,Female,Emergency,0,0,2,4,4,0,0,1,0,0,0,Home,0
+78,Male,Urgent,0,1,7,9,2,0,1,1,0,0,0,Home,0
+52,Female,Elective,2,2,3,10,1,3,0,0,0,0,3,Home,0
+47,Male,Urgent,1,0,8,5,3,0,0,1,0,1,1,Skilled Nursing,1
+48,Male,Urgent,1,1,4,12,3,4,0,1,0,0,1,Home,0
+65,Female,Urgent,2,0,3,9,1,2,0,1,0,0,3,Home,0
+62,Male,Emergency,0,1,4,3,1,0,0,0,0,1,2,Home,0
+63,Male,Urgent,1,3,7,14,3,3,1,1,0,0,2,Home,0
+63,Female,Elective,0,1,6,8,2,0,0,1,0,1,1,Home,1
+95,Female,Elective,1,4,1,12,1,2,0,1,0,0,2,Home Health,1
+47,Female,Emergency,1,0,7,19,0,4,0,0,0,0,3,Rehab,0
+45,Female,Urgent,1,1,5,15,1,4,1,1,0,0,0,Rehab,1
+40,Male,Urgent,0,0,5,8,4,2,1,0,0,0,1,Home Health,0
+67,Female,Elective,1,0,6,16,0,2,0,1,0,0,0,Home,0
+76,Male,Urgent,1,1,2,11,0,1,1,0,0,0,0,Rehab,1
+53,Male,Emergency,0,0,1,11,1,3,0,0,1,0,2,Home,0
+39,Male,Emergency,2,0,1,7,1,0,0,1,0,0,2,Home,1
+39,Male,Elective,0,0,8,8,0,2,1,1,1,0,1,Home,0
+67,Female,Elective,3,0,8,11,0,1,0,1,0,1,5,Skilled Nursing,1
+69,Male,Elective,1,0,1,7,0,0,1,1,0,0,1,Rehab,0
+65,Male,Emergency,0,1,4,11,0,2,1,0,0,0,3,Home,0
+42,Male,Elective,1,0,3,13,0,3,1,1,0,0,1,Home Health,1
+59,Female,Emergency,1,0,2,4,2,0,0,1,0,0,1,Home,0
+57,Female,Urgent,0,2,9,9,1,0,1,1,0,0,1,Home,0
+59,Male,Urgent,1,0,10,10,2,0,0,0,0,0,1,Home,0
+72,Male,Emergency,1,1,5,18,1,4,0,1,0,1,0,Home Health,0
+59,Male,Urgent,1,4,3,11,2,3,0,1,0,0,2,Home,0
+68,Female,Emergency,0,1,3,5,0,0,1,0,0,0,0,Rehab,1
+56,Male,Elective,1,0,2,5,1,2,0,1,0,0,4,Home,0
+60,Female,Urgent,1,0,3,14,4,3,1,1,0,0,2,Home,0
+67,Female,Emergency,0,1,2,9,1,2,1,1,0,0,1,Home,1
+27,Male,Urgent,0,0,10,10,1,1,0,1,1,0,1,Home,0
+49,Male,Elective,2,1,1,24,2,6,1,1,0,0,3,Home,0
+46,Male,Elective,1,0,7,8,0,1,1,0,0,0,3,Skilled Nursing,0
+43,Male,Elective,1,0,2,11,0,1,0,0,0,0,4,Home Health,0
+50,Female,Elective,2,1,6,13,2,2,0,0,0,0,2,Home,0
+83,Male,Elective,0,1,4,11,1,1,1,0,0,1,3,Home,0
+39,Female,Emergency,0,2,7,4,1,0,0,0,0,0,5,Skilled Nursing,0
+73,Female,Emergency,0,1,2,8,2,1,1,1,0,1,2,Skilled Nursing,1
+23,Female,Emergency,2,0,3,8,1,2,0,1,1,0,4,Home,0
+49,Female,Urgent,2,1,3,10,2,1,0,0,1,0,1,Home,0
+58,Male,Emergency,0,2,4,11,1,1,0,1,0,0,3,Home,0
+66,Female,Elective,1,0,4,12,0,1,1,0,1,0,4,Home Health,0
+69,Female,Emergency,2,1,2,13,1,2,1,1,0,0,3,Home,0
+70,Male,Emergency,5,1,1,13,0,3,0,1,1,0,1,Home,0
+48,Male,Elective,3,2,4,12,1,1,0,0,1,0,3,Home,0
+46,Female,Elective,2,3,4,5,5,1,1,0,1,0,4,Rehab,1
+71,Female,Emergency,3,1,3,7,3,2,0,0,0,0,3,Home,1
+51,Male,Emergency,4,1,1,14,1,1,0,0,1,1,0,Rehab,0
+31,Male,Emergency,1,0,4,8,1,0,0,0,0,0,5,Home,0
+33,Female,Emergency,1,1,6,11,2,2,0,1,0,0,1,Rehab,0
+38,Male,Elective,2,1,5,11,5,2,0,0,0,0,2,Home Health,0
+64,Female,Urgent,0,1,4,4,2,1,1,1,0,0,0,Home,0
+58,Other,Urgent,0,1,5,8,2,0,1,0,0,0,0,Home,0
+68,Female,Elective,2,0,2,14,1,2,0,0,1,1,2,Home,1
+47,Male,Emergency,1,0,9,15,2,2,0,0,0,0,4,Home,0
+58,Male,Emergency,1,0,3,9,2,1,0,0,0,0,0,Home Health,0
+67,Female,Elective,0,1,6,8,1,2,0,0,0,0,0,Home,0
+49,Female,Urgent,0,0,11,11,2,1,1,1,0,0,7,Skilled Nursing,0
+64,Male,Emergency,1,0,4,12,3,5,1,1,1,0,3,Home Health,0
+42,Male,Elective,2,1,8,9,0,0,0,1,0,0,3,Home,0
+48,Male,Emergency,0,1,3,6,3,1,1,0,0,0,2,Home,0
+48,Female,Elective,0,3,8,11,0,2,1,1,0,0,2,Skilled Nursing,1
+32,Male,Emergency,1,3,10,18,2,5,0,0,0,0,1,Home,0
+64,Male,Elective,2,0,2,10,2,1,0,1,0,1,2,Rehab,0
+46,Male,Urgent,0,1,7,18,1,7,0,1,1,1,0,Home,0
+55,Female,Emergency,0,1,11,6,2,1,0,0,0,0,2,Home,0
+64,Male,Emergency,2,1,5,7,1,0,0,1,0,0,2,Skilled Nursing,0
+63,Male,Urgent,4,0,8,9,0,3,0,1,0,0,3,Home Health,0
+68,Female,Elective,3,0,10,10,1,1,1,1,0,0,2,Home Health,0
+53,Male,Urgent,0,3,8,11,2,2,0,0,0,0,2,Skilled Nursing,0
+47,Male,Urgent,2,1,2,13,0,1,1,0,0,0,1,Home,0
+53,Female,Emergency,2,3,6,11,1,3,0,1,0,0,0,Home,0
+23,Male,Emergency,3,1,6,10,4,1,0,0,0,1,1,Home,0
+28,Female,Emergency,1,0,1,8,1,1,1,0,0,0,2,Rehab,0
+30,Female,Emergency,0,2,4,6,1,0,0,0,0,0,3,Rehab,0
+36,Female,Emergency,1,0,5,4,3,0,0,0,0,0,2,Home,0
+63,Female,Emergency,0,1,6,10,2,1,0,0,1,0,3,Home,0
+38,Female,Elective,2,0,2,10,2,2,1,1,0,0,3,Home,1
+48,Female,Urgent,2,2,4,6,3,0,0,1,0,0,3,Home,0
+80,Male,Emergency,0,1,5,12,0,0,1,0,0,0,1,Home Health,0
+48,Female,Emergency,0,0,3,11,0,3,0,1,0,0,1,Home,0
+69,Male,Emergency,1,2,1,3,1,0,1,0,0,0,5,Home Health,0
+37,Male,Emergency,0,0,9,9,0,0,1,0,0,0,0,Home,1
+51,Male,Urgent,0,0,13,14,3,1,1,0,0,1,1,Home,0
+37,Female,Urgent,4,0,5,7,1,1,0,0,0,0,1,Home Health,0
+49,Male,Urgent,0,0,5,10,0,2,0,0,0,0,2,Home,0
+71,Male,Emergency,1,0,4,15,6,1,1,1,0,0,3,Home,0
+22,Male,Urgent,1,1,1,15,0,2,0,0,0,0,2,Home,0
+63,Female,Elective,1,1,1,15,2,3,1,1,1,0,3,Home,0
+60,Female,Urgent,3,2,1,10,3,1,1,0,0,1,4,Home,0
+44,Male,Emergency,1,0,9,9,1,1,0,1,0,1,2,Home,0
+28,Female,Urgent,2,1,12,11,2,2,0,1,1,0,0,Home,0
+56,Male,Elective,2,0,6,10,1,3,1,0,1,0,4,Home Health,0
+45,Male,Urgent,1,0,3,8,2,1,1,0,0,0,2,Home Health,0
+59,Male,Emergency,1,1,4,11,1,1,1,0,0,0,4,Home,0
+55,Female,Elective,0,1,6,9,1,1,1,1,0,0,2,Skilled Nursing,0
+85,Female,Emergency,2,1,8,3,4,0,1,1,1,0,0,Skilled Nursing,0
+50,Male,Emergency,1,2,4,12,3,4,1,1,0,0,1,Home,0
+36,Female,Elective,2,0,3,11,2,1,1,1,0,0,2,Home,0
+58,Female,Emergency,2,2,2,12,0,1,1,0,0,0,1,Skilled Nursing,1
+59,Female,Emergency,2,0,3,11,2,2,0,1,0,1,1,Home,1
+81,Female,Elective,0,0,6,9,0,1,0,1,0,1,0,Home,0
+71,Female,Elective,1,0,5,14,2,4,1,1,0,0,2,Home,0
+62,Male,Emergency,1,0,5,10,5,2,1,1,0,1,4,Rehab,0
+83,Male,Elective,1,0,2,6,0,1,0,1,0,0,2,Home,0
+32,Female,Emergency,2,0,4,10,0,1,1,0,0,0,1,Home,0
+43,Male,Urgent,0,3,7,9,1,1,0,0,0,0,1,Home,0
+37,Female,Elective,1,1,10,11,0,1,1,1,0,1,4,Home,0
+48,Female,Urgent,1,1,7,9,1,1,1,1,1,0,3,Rehab,0
+29,Male,Elective,2,3,8,8,0,1,1,0,1,0,1,Rehab,0
+67,Female,Urgent,0,1,1,13,2,1,0,0,1,0,2,Home Health,0
+51,Female,Emergency,1,0,9,11,2,2,0,0,0,0,2,Home,1
+27,Female,Emergency,1,0,6,12,1,2,1,0,0,0,5,Home,0
+36,Male,Urgent,0,0,5,9,1,1,1,0,0,0,4,Home,1
+61,Female,Emergency,0,1,5,10,1,2,0,1,1,0,3,Home,0
+71,Female,Urgent,2,0,12,12,2,4,1,1,1,1,1,Home Health,0
+93,Female,Urgent,1,2,3,15,4,2,1,1,0,0,1,Home,0
+95,Male,Emergency,1,1,5,10,1,1,0,1,0,0,2,Rehab,0
+63,Female,Emergency,3,1,4,9,3,0,1,0,0,0,2,Home,0
+36,Female,Urgent,0,1,2,13,2,3,1,0,0,0,2,Home Health,1
+18,Female,Urgent,3,1,1,7,0,1,0,1,0,0,4,Home,0
+60,Female,Emergency,0,1,2,9,0,1,1,0,0,0,3,Rehab,0
+40,Female,Emergency,2,0,3,13,0,1,0,0,0,1,4,Home,0
+47,Male,Elective,2,2,4,6,1,0,0,0,0,0,1,Home,0
+43,Male,Elective,1,0,8,10,2,0,0,1,0,0,3,Home,0
+52,Male,Elective,0,0,2,10,1,1,0,1,0,1,1,Home,0
+75,Male,Emergency,0,2,2,12,0,2,0,1,0,0,2,Rehab,0
+58,Female,Urgent,3,1,11,10,1,3,0,1,0,0,3,Rehab,0
+52,Male,Emergency,3,0,3,11,2,2,1,0,0,0,2,Rehab,0
+35,Female,Elective,2,1,3,7,2,1,0,0,0,0,2,Rehab,0
+23,Female,Emergency,2,2,3,10,0,1,1,0,1,0,4,Home,0
+46,Male,Urgent,1,2,5,10,4,3,0,1,0,0,3,Rehab,1
+54,Female,Urgent,2,1,4,7,1,1,0,1,1,0,2,Home,0
+89,Male,Emergency,0,0,3,13,0,3,0,0,0,0,1,Home,1
+57,Female,Urgent,1,1,3,9,0,1,1,1,0,1,2,Home Health,0
+74,Male,Emergency,1,0,7,11,2,2,0,1,0,0,3,Home,0
+46,Male,Urgent,1,1,5,10,2,2,0,0,0,0,2,Home Health,1
+32,Male,Elective,1,3,10,10,2,1,0,0,0,0,1,Home Health,1
+37,Male,Emergency,2,1,4,15,3,2,1,0,0,0,3,Rehab,1
+41,Male,Elective,1,0,7,4,0,1,0,1,0,0,1,Skilled Nursing,0
+95,Female,Emergency,1,2,7,6,4,0,1,1,0,0,2,Home,0
+39,Male,Emergency,1,0,2,5,2,1,0,0,0,0,0,Home,0
+71,Female,Elective,1,1,5,4,2,0,0,1,0,0,3,Home,0
+38,Male,Elective,0,2,4,10,1,2,0,0,0,0,0,Home,0
+73,Female,Urgent,0,1,1,6,3,1,1,1,0,0,1,Home,0
+62,Female,Emergency,0,0,1,13,2,2,1,1,0,0,2,Rehab,0
+52,Male,Emergency,1,3,5,4,2,0,0,1,1,0,0,Home,0
+54,Female,Elective,1,1,1,10,1,2,0,0,0,1,0,Home,0
+43,Male,Emergency,0,0,1,8,2,2,1,0,0,0,2,Rehab,0
+63,Male,Emergency,1,0,4,11,0,2,0,1,0,0,4,Home,0
+46,Female,Emergency,3,1,1,9,1,2,0,0,1,1,2,Skilled Nursing,0
+32,Female,Emergency,0,1,2,7,2,0,1,1,0,0,1,Rehab,0
+31,Male,Urgent,3,3,4,6,3,1,0,0,1,0,0,Home Health,0
+58,Male,Elective,1,2,4,14,5,1,0,0,1,0,0,Rehab,0
+85,Female,Elective,0,0,4,10,1,3,1,1,0,1,5,Home,0
+58,Male,Emergency,1,0,6,7,1,0,0,0,0,0,1,Home,1
+53,Female,Urgent,1,1,8,11,2,1,0,1,0,0,3,Home Health,0
+60,Male,Elective,1,1,8,12,3,3,1,1,0,0,4,Home,0
+80,Male,Elective,1,0,12,12,3,2,1,1,1,0,4,Home,0
+59,Male,Urgent,1,0,1,13,1,2,0,0,0,0,1,Rehab,0
+47,Male,Elective,1,3,2,7,0,0,0,0,0,0,2,Home,0
+76,Male,Emergency,0,0,2,7,1,0,1,1,0,0,5,Home,0
+63,Female,Elective,0,0,12,10,1,2,1,1,0,0,0,Home,0
+84,Male,Emergency,0,1,4,4,0,0,1,0,0,0,1,Home,0
+58,Female,Emergency,0,2,4,16,1,4,0,0,1,0,2,Home,0
+32,Male,Urgent,2,0,3,8,0,0,0,0,0,0,6,Rehab,0
+29,Male,Urgent,1,0,3,9,2,1,0,0,0,1,3,Home,0
+86,Female,Urgent,0,1,3,12,2,2,1,1,0,0,5,Rehab,0
+88,Male,Elective,1,0,3,9,2,1,1,0,0,0,1,Home,0
+52,Female,Emergency,0,1,3,9,3,2,1,1,0,1,4,Home,0
+48,Male,Elective,4,0,11,8,2,0,1,1,0,0,2,Rehab,0
+83,Male,Emergency,0,1,15,15,4,4,1,0,0,0,2,Home,1
+34,Female,Emergency,1,0,14,15,1,2,0,0,1,0,3,Home,0
+38,Male,Elective,0,1,1,10,3,2,0,1,0,0,5,Home,0
+67,Male,Elective,0,0,3,7,2,1,0,1,0,0,2,Skilled Nursing,0
+48,Male,Emergency,1,0,1,5,0,0,0,0,0,0,3,Rehab,0
+55,Male,Urgent,0,0,15,10,1,1,0,1,0,0,3,Home,0
+52,Female,Emergency,1,1,5,8,3,0,0,1,1,0,3,Home,0
+61,Male,Urgent,1,2,7,13,1,2,0,1,0,0,3,Home,0
+82,Female,Elective,1,0,4,8,0,1,1,0,0,0,6,Home,0
+57,Female,Urgent,1,0,4,7,1,1,1,0,0,0,3,Home Health,0
+67,Female,Urgent,0,0,9,3,3,0,0,0,1,0,4,Home,0
+18,Female,Elective,1,0,4,21,4,6,0,0,0,1,3,Home,1
+54,Female,Urgent,0,1,4,14,0,2,0,1,0,0,2,Home Health,1
+39,Male,Urgent,1,1,7,12,2,1,1,0,0,0,4,Home Health,0
+32,Female,Emergency,2,1,6,14,3,2,0,1,0,0,1,Home,0
+38,Male,Urgent,1,0,4,12,1,1,0,1,0,0,3,Rehab,0
+49,Female,Elective,1,1,3,10,1,2,1,1,0,0,1,Home,1
+72,Female,Urgent,0,2,3,15,0,3,0,0,0,1,3,Home Health,0
+30,Female,Emergency,1,0,9,6,1,2,0,1,0,0,5,Home Health,0
+56,Female,Emergency,4,0,5,13,3,1,1,0,1,0,2,Home,1
+46,Female,Emergency,2,1,2,9,3,2,0,1,0,0,3,Home,0
+49,Female,Elective,2,4,8,10,2,2,0,0,1,0,6,Home,0
+74,Female,Emergency,1,0,4,13,0,1,1,0,0,1,1,Home Health,1
+65,Female,Urgent,2,0,1,8,3,1,1,0,0,0,1,Home,0
+80,Male,Elective,2,1,2,15,2,2,0,0,0,0,2,Home,0
+52,Female,Emergency,2,0,4,12,0,2,1,1,0,0,2,Skilled Nursing,0
+42,Female,Emergency,0,1,1,8,0,0,0,1,0,0,4,Home,0
+51,Female,Emergency,0,0,5,13,2,3,0,0,0,0,3,Skilled Nursing,0
+60,Male,Urgent,1,1,6,9,1,2,0,0,0,0,4,Skilled Nursing,0
+58,Male,Emergency,3,1,8,13,0,3,0,1,0,1,1,Home,0
+34,Male,Emergency,2,1,5,11,2,2,0,0,1,0,1,Home,1
+57,Female,Emergency,3,1,2,7,0,2,0,0,0,0,2,Home,0
+59,Female,Emergency,1,1,1,8,0,2,1,1,0,0,3,Rehab,0
+95,Male,Emergency,1,2,1,8,2,2,1,1,0,0,3,Home,0
+91,Male,Emergency,1,0,4,7,2,1,1,1,0,1,1,Home,0
+39,Female,Elective,2,0,4,7,1,1,0,1,0,1,4,Home Health,0
+50,Female,Elective,1,2,1,9,3,1,1,0,0,0,3,Skilled Nursing,0
+27,Female,Urgent,1,1,5,9,1,0,0,0,0,0,3,Home Health,0
+44,Male,Emergency,0,1,3,9,0,1,0,1,0,0,2,Home,0
+61,Male,Urgent,1,1,2,11,1,0,0,0,0,1,2,Home,0
+78,Female,Elective,1,1,1,8,1,2,0,1,1,0,4,Skilled Nursing,0
+41,Female,Elective,1,0,11,13,1,2,0,0,0,1,2,Skilled Nursing,0
+43,Female,Urgent,0,0,1,17,4,2,1,1,0,0,6,Home,0
+18,Female,Emergency,1,2,13,9,1,1,0,0,0,0,2,Home,0
+52,Male,Emergency,2,0,2,13,2,4,0,1,1,0,1,Rehab,0
+35,Male,Elective,1,1,13,3,0,0,0,0,0,0,1,Rehab,1
+45,Female,Elective,0,3,1,16,0,2,0,1,1,0,2,Skilled Nursing,0
+38,Male,Elective,0,0,5,15,1,2,0,0,0,0,2,Home,0
+53,Female,Emergency,2,1,9,13,4,4,1,1,0,0,0,Home,0
+22,Female,Emergency,0,0,9,10,1,2,1,1,0,0,1,Rehab,0
+27,Female,Urgent,1,1,5,13,1,2,0,0,0,0,1,Skilled Nursing,0
+95,Female,Emergency,3,0,5,15,1,3,0,1,0,0,0,Home,1
+31,Female,Emergency,2,0,1,13,1,3,1,1,0,0,2,Rehab,1
+34,Male,Elective,1,2,8,14,5,2,0,1,0,0,4,Home,0
+90,Male,Emergency,3,2,9,12,0,2,0,1,1,0,2,Home,0
+95,Female,Emergency,1,1,4,13,0,2,0,1,0,0,8,Home,1
+33,Male,Emergency,2,1,5,10,1,1,0,0,1,0,2,Home,1
+48,Male,Elective,0,1,20,7,1,2,0,1,0,0,3,Home,0
+61,Female,Emergency,2,0,1,6,0,0,0,0,0,0,0,Home,0
+88,Female,Urgent,4,1,6,11,1,0,0,1,0,0,1,Home,1
+36,Female,Elective,1,1,8,7,0,0,0,1,0,0,2,Home Health,0
+50,Female,Elective,1,0,1,11,2,0,0,1,1,0,0,Home,0
+70,Male,Urgent,4,0,1,5,2,1,1,0,1,0,0,Home,0
+63,Female,Urgent,1,2,2,7,2,1,1,0,1,0,3,Home,0
+48,Female,Elective,0,3,2,9,0,0,0,1,0,0,0,Skilled Nursing,0
+52,Female,Emergency,3,1,2,9,1,0,0,0,0,0,3,Home,0
+29,Female,Emergency,1,0,3,3,3,0,0,0,0,0,2,Home,0
+50,Male,Emergency,0,0,3,6,1,1,0,0,0,0,1,Rehab,0
+50,Female,Urgent,1,0,4,11,0,2,0,1,0,0,3,Home,0
+59,Male,Elective,0,1,2,10,1,0,0,0,0,0,4,Home,0
+44,Male,Urgent,0,1,3,11,0,2,0,1,0,0,2,Home,0
+64,Male,Emergency,1,1,4,15,4,5,1,1,0,0,1,Home,0
+74,Female,Elective,1,1,3,11,1,2,1,1,0,0,3,Home Health,1
+58,Male,Emergency,1,4,6,11,2,1,0,0,0,0,1,Rehab,0
+62,Male,Elective,1,2,10,14,2,3,1,1,1,1,2,Home,1
+56,Male,Elective,0,1,1,11,0,1,1,0,0,0,1,Home,0
+55,Male,Urgent,1,1,2,14,0,2,1,1,0,0,2,Rehab,0
+41,Male,Urgent,1,0,7,9,0,1,1,0,1,0,2,Skilled Nursing,0
+61,Female,Emergency,1,0,5,4,3,0,0,1,1,0,1,Home,0
+53,Male,Urgent,2,0,7,11,0,1,0,0,0,0,3,Home,0
+95,Female,Urgent,0,2,7,12,5,2,1,1,1,0,0,Home,0
+85,Male,Elective,0,1,2,19,3,6,1,1,1,0,2,Home,0
+62,Male,Emergency,1,3,11,7,2,0,0,1,0,0,2,Home,0
+41,Male,Emergency,4,0,11,12,1,1,1,1,1,0,1,Home,0
+34,Female,Emergency,2,1,2,14,4,2,0,0,0,0,4,Home,1
+78,Female,Elective,4,1,10,8,2,1,0,1,0,0,3,Home,1
+60,Male,Emergency,3,0,10,11,2,0,0,1,0,0,3,Home Health,0
+64,Male,Elective,0,1,13,8,1,3,1,0,0,0,2,Rehab,0
+22,Male,Emergency,0,2,7,13,2,3,0,0,0,0,3,Home Health,0
+73,Female,Urgent,0,0,3,10,0,1,0,0,0,0,4,Home,0
+64,Male,Urgent,1,0,2,11,1,1,1,0,0,0,1,Rehab,0
+34,Female,Elective,3,1,3,11,0,2,0,1,0,0,3,Rehab,0
+46,Female,Urgent,1,1,1,8,4,1,0,1,0,0,3,Home,1
+60,Female,Urgent,1,0,6,16,0,4,0,0,0,0,2,Home,0
+56,Male,Urgent,0,0,4,7,4,1,0,0,0,0,0,Home,0
+49,Female,Elective,0,0,1,11,1,1,0,1,0,1,0,Home,0
+53,Male,Elective,1,0,2,10,0,1,1,0,0,0,4,Home,0
+50,Male,Emergency,3,1,9,14,2,4,1,1,0,1,2,Rehab,0
+58,Female,Emergency,0,1,6,11,1,2,1,0,0,0,2,Skilled Nursing,0
+83,Male,Urgent,1,2,2,6,3,0,0,0,1,1,4,Home,0
+18,Female,Elective,1,1,13,15,0,2,0,0,0,0,4,Home,0
+50,Male,Elective,1,1,5,6,2,1,0,0,1,0,2,Rehab,1
+58,Female,Emergency,1,2,2,12,0,2,0,1,0,0,3,Home,0
+61,Female,Emergency,1,0,3,13,1,2,0,0,0,0,0,Home,0
+48,Female,Emergency,2,2,1,11,1,1,0,0,1,0,3,Rehab,0
+22,Female,Emergency,0,0,11,13,2,3,0,0,0,1,5,Home Health,0
+61,Female,Urgent,1,0,7,4,1,0,1,1,0,0,1,Home Health,0
+88,Female,Elective,0,0,2,11,1,2,0,1,1,0,2,Home Health,0
+26,Male,Urgent,2,1,1,14,0,3,0,0,0,0,4,Home Health,0
+71,Male,Emergency,1,2,7,7,3,0,1,0,0,0,0,Skilled Nursing,0
+49,Female,Emergency,1,2,5,10,4,3,1,1,0,0,1,Home,0
+54,Male,Elective,2,0,10,15,3,0,0,1,0,0,4,Skilled Nursing,0
+35,Female,Elective,0,2,1,8,2,0,0,1,0,0,2,Skilled Nursing,1
+49,Female,Emergency,2,3,7,9,0,0,0,0,1,0,1,Rehab,0
+80,Male,Emergency,3,1,4,12,1,4,0,1,0,1,0,Home Health,1
+66,Male,Emergency,2,0,16,8,0,2,0,0,0,0,4,Home,0
+88,Female,Elective,1,1,1,8,1,3,0,0,1,0,4,Home,0
+77,Female,Urgent,0,0,8,14,3,3,0,1,1,1,3,Skilled Nursing,0
+63,Male,Emergency,1,2,7,10,1,0,0,1,1,0,0,Home,0
+88,Male,Urgent,0,0,1,11,1,1,1,0,1,0,3,Home,0
+63,Female,Elective,0,1,3,5,1,0,1,0,0,0,1,Home,0
+71,Male,Emergency,2,0,6,12,1,1,1,1,0,0,1,Home,0
+49,Male,Elective,0,0,2,12,1,2,0,0,0,0,2,Home,0
+56,Male,Elective,2,0,2,7,0,2,1,1,0,0,2,Home,0
+42,Female,Urgent,2,0,9,6,2,0,0,0,0,0,1,Home Health,0
+74,Male,Emergency,2,1,14,7,2,1,0,0,0,0,2,Rehab,0
+33,Male,Emergency,2,0,8,8,2,2,0,0,0,0,6,Home,0
+70,Female,Emergency,3,3,1,11,1,0,1,1,0,0,0,Skilled Nursing,0
+51,Female,Elective,1,0,1,12,2,2,1,1,0,0,0,Home,0
+77,Female,Elective,0,3,2,8,1,1,0,1,0,0,2,Home,0
+69,Female,Emergency,2,1,7,8,0,1,1,1,1,0,1,Home Health,0
+90,Female,Emergency,1,1,7,12,1,1,0,0,0,1,2,Skilled Nursing,0
+69,Male,Urgent,1,0,3,11,3,2,1,1,0,0,3,Rehab,0
+25,Female,Urgent,0,0,2,17,3,4,0,0,0,0,1,Home,1
+54,Female,Emergency,1,0,3,8,3,1,0,1,0,0,3,Skilled Nursing,0
+33,Male,Emergency,1,0,1,9,2,2,0,1,1,0,2,Rehab,0
+45,Male,Emergency,2,0,5,5,1,1,0,1,0,0,2,Home,0
+84,Female,Emergency,0,1,5,10,4,1,1,0,0,0,1,Home,0
+67,Female,Emergency,0,0,1,7,4,1,1,0,0,0,4,Skilled Nursing,0
+42,Male,Emergency,2,0,8,6,2,0,0,1,1,0,1,Skilled Nursing,0
+36,Male,Urgent,1,1,4,11,0,1,1,1,1,0,4,Home,0
+56,Male,Elective,2,4,2,10,3,1,1,0,0,0,1,Skilled Nursing,0
+32,Male,Emergency,2,0,5,21,2,6,0,1,0,0,0,Home,0
+42,Male,Elective,0,1,16,11,1,1,0,1,0,0,2,Home,0
+61,Female,Emergency,0,1,1,12,1,2,0,1,0,0,3,Home,0
+77,Female,Urgent,1,0,17,10,2,0,0,1,1,0,2,Home,1
+67,Female,Emergency,3,0,4,6,1,0,0,0,0,1,2,Skilled Nursing,0
+18,Male,Emergency,0,2,6,7,1,0,0,1,0,0,0,Rehab,0
+61,Male,Emergency,1,1,7,13,1,1,1,1,0,0,1,Home,0
+56,Female,Emergency,4,1,2,14,2,2,1,0,0,0,1,Rehab,0
+63,Female,Emergency,2,0,3,20,1,5,1,0,1,0,2,Home,1
+86,Female,Emergency,0,1,10,16,3,3,1,0,1,0,3,Home,0
+18,Female,Emergency,0,3,12,8,1,2,1,0,0,0,2,Home Health,0
+44,Male,Emergency,1,0,4,14,1,3,0,1,0,1,2,Home,0
+66,Male,Elective,3,1,14,14,1,2,0,0,0,0,0,Rehab,0
+25,Female,Elective,1,1,4,12,0,3,0,0,0,0,0,Rehab,0
+83,Male,Emergency,2,1,8,11,0,2,1,0,1,0,2,Rehab,1
+62,Male,Urgent,0,2,2,7,3,1,0,1,0,1,3,Home,0
+71,Male,Emergency,0,0,7,6,1,1,1,0,0,1,3,Home,0
+44,Female,Urgent,2,0,3,9,0,2,0,0,0,0,3,Home Health,0
+70,Male,Emergency,0,0,19,11,2,1,0,1,1,0,4,Home,0
+75,Male,Urgent,1,0,6,4,1,1,1,1,0,0,2,Rehab,1
+59,Female,Emergency,4,1,13,14,2,3,0,1,0,0,0,Home,1
+59,Female,Emergency,1,1,5,18,0,1,0,0,0,0,1,Home,0
+60,Female,Elective,0,0,4,15,3,3,1,1,1,0,2,Home,0
+39,Male,Elective,1,0,5,12,1,2,1,0,0,0,3,Rehab,0
+52,Male,Emergency,3,2,15,10,2,2,1,1,1,0,0,Home,1
+52,Female,Emergency,2,0,3,14,1,3,0,1,0,0,4,Home Health,1
+62,Male,Emergency,3,4,19,3,1,0,0,0,0,0,2,Skilled Nursing,1
+74,Female,Urgent,0,5,8,6,2,1,0,1,0,0,3,Skilled Nursing,0
+35,Female,Urgent,1,2,15,6,2,0,1,0,0,0,1,Home,0
+53,Male,Elective,0,1,2,7,0,1,0,0,0,0,1,Home Health,0
+83,Female,Urgent,1,0,7,11,1,2,1,0,0,1,1,Home,0
+41,Male,Elective,0,0,11,6,1,1,1,1,0,0,2,Home,0
+39,Male,Elective,1,3,11,7,3,0,1,0,0,0,0,Home,0
+59,Male,Elective,1,1,7,6,2,2,0,0,1,0,0,Home Health,0
+71,Female,Elective,1,2,3,12,0,2,0,0,0,0,0,Rehab,0
+55,Female,Emergency,1,2,3,13,1,2,0,0,1,0,4,Home,0
+80,Female,Urgent,1,1,3,5,2,0,0,0,1,0,1,Rehab,1
+71,Male,Emergency,0,1,5,11,1,2,0,0,0,0,2,Home,0
+71,Male,Emergency,3,0,5,13,2,2,1,1,0,1,1,Home,0
+66,Female,Elective,0,0,3,21,0,5,0,1,1,0,2,Home,0
+95,Female,Elective,2,1,4,7,1,1,1,1,0,1,2,Home,0
+51,Female,Emergency,2,1,4,8,0,2,1,1,0,0,4,Home Health,0
+18,Female,Emergency,1,1,1,9,3,1,0,0,0,0,2,Rehab,0
+85,Male,Elective,0,1,3,8,2,0,0,1,0,0,2,Home,0
+46,Female,Emergency,1,4,3,10,1,0,1,0,0,0,2,Home,0
+57,Male,Elective,3,1,2,5,0,1,0,1,0,0,0,Home Health,1
+80,Female,Elective,0,1,2,11,1,3,0,1,1,1,1,Home,0
+25,Female,Elective,1,1,3,11,3,0,0,0,0,0,3,Skilled Nursing,0
+31,Female,Elective,3,0,6,9,1,2,0,0,0,0,2,Home,0
+25,Male,Urgent,1,0,6,10,3,2,0,0,0,0,2,Home,0
+40,Female,Elective,1,1,6,10,4,1,1,0,0,0,3,Home,0
+63,Male,Emergency,0,1,6,9,2,0,0,0,0,0,0,Home,0
+65,Female,Emergency,2,1,3,5,2,0,0,1,0,0,2,Skilled Nursing,0
+60,Female,Urgent,0,1,2,13,3,3,0,1,1,0,6,Skilled Nursing,0
+28,Male,Emergency,1,0,2,12,1,4,0,0,0,1,3,Home,0
+18,Female,Urgent,0,0,4,8,3,1,0,0,1,0,1,Home,0
+56,Male,Urgent,1,0,5,22,3,3,1,0,0,0,1,Home Health,0
+46,Female,Urgent,1,1,8,9,0,0,0,0,0,0,2,Rehab,0
+64,Female,Emergency,0,2,11,8,1,1,0,0,0,0,2,Home,0
+68,Male,Elective,0,1,3,8,1,2,0,1,0,0,2,Home,1
+58,Male,Elective,0,0,5,10,1,0,0,0,0,0,2,Home,0
+69,Male,Emergency,0,0,7,12,2,3,1,1,1,0,3,Home Health,0
+59,Male,Urgent,1,0,4,12,1,1,1,0,1,0,2,Skilled Nursing,0
+65,Female,Emergency,2,0,2,14,1,3,0,1,0,0,1,Home,0
+42,Male,Elective,2,3,2,8,2,2,0,0,1,0,2,Home,1
+52,Male,Urgent,0,1,8,2,0,0,0,0,0,0,1,Skilled Nursing,1
+59,Male,Emergency,1,0,3,17,3,1,1,0,0,0,3,Home,0
+71,Male,Elective,1,1,4,12,0,3,1,1,0,1,1,Home,0
+48,Female,Emergency,1,0,1,12,0,1,1,1,0,0,0,Home,0
+65,Male,Elective,1,2,10,7,2,1,0,1,1,0,6,Home,0
+50,Female,Emergency,1,0,7,10,1,0,1,1,1,0,2,Home Health,0
+53,Male,Urgent,0,0,1,9,1,0,0,0,0,1,1,Home,0
+71,Female,Emergency,4,1,6,8,2,1,0,1,1,0,3,Rehab,1
+18,Female,Urgent,1,0,7,9,2,0,1,1,0,0,2,Home,0
+30,Female,Elective,1,0,13,13,1,1,0,1,0,0,1,Skilled Nursing,0
+27,Male,Emergency,2,2,2,9,2,2,0,0,0,0,4,Rehab,0
+18,Male,Elective,2,1,6,6,2,0,0,0,1,0,4,Home,0
+42,Female,Elective,0,1,3,2,3,0,0,1,0,0,2,Home Health,0
+69,Female,Urgent,0,0,3,7,1,2,0,1,0,0,0,Home Health,0
+50,Female,Urgent,2,0,12,9,2,1,1,0,1,0,0,Rehab,0
+59,Female,Urgent,1,3,8,4,1,0,0,1,0,0,1,Rehab,0
+76,Female,Urgent,1,0,1,9,2,2,1,1,0,0,2,Home,0
+80,Male,Elective,2,1,1,10,2,3,1,0,1,0,3,Home,0
+54,Female,Emergency,0,0,6,20,2,2,0,1,0,1,0,Home,0
+81,Male,Elective,3,1,4,7,1,0,1,1,0,0,4,Home Health,1
+57,Male,Emergency,1,2,2,15,0,3,1,1,1,0,2,Rehab,0
+39,Female,Urgent,1,1,6,15,2,3,0,0,0,0,0,Home Health,0
+44,Male,Urgent,1,2,6,7,0,1,0,0,0,0,1,Home Health,1
+27,Female,Emergency,0,0,4,12,1,3,0,1,0,0,2,Home,0
+38,Male,Emergency,1,2,5,7,3,2,0,0,0,0,2,Rehab,0
+48,Male,Elective,2,2,2,11,1,0,0,0,0,0,2,Rehab,0
+70,Male,Elective,0,2,6,9,2,0,0,0,0,0,1,Home Health,0
+88,Male,Elective,1,0,15,14,3,3,1,0,0,0,4,Home,0
+29,Female,Emergency,3,2,1,12,2,2,0,0,0,0,4,Home,1
+62,Female,Emergency,1,1,8,10,1,0,0,0,0,0,3,Home,0
+35,Female,Emergency,1,1,2,10,2,0,0,0,0,0,2,Home,0
+64,Male,Urgent,1,0,7,17,3,6,1,1,0,1,1,Skilled Nursing,0
+53,Female,Emergency,0,1,4,9,2,1,0,1,0,0,1,Home,0
+20,Male,Urgent,1,1,7,17,0,3,0,1,0,0,4,Home Health,0
+73,Male,Emergency,2,1,2,11,1,2,1,0,0,0,2,Skilled Nursing,0
+44,Male,Elective,0,1,1,9,0,2,0,0,0,1,2,Home Health,0
+45,Female,Emergency,0,3,5,5,4,1,1,1,0,0,3,Home,1
+35,Male,Elective,0,1,8,15,1,1,1,1,0,0,2,Home,0
+43,Male,Emergency,1,1,5,10,4,2,1,1,0,0,1,Home Health,0
+63,Male,Emergency,1,2,7,6,2,2,0,0,1,0,2,Home,0
+51,Female,Emergency,0,0,3,6,4,1,1,0,1,0,2,Home,0
+61,Male,Emergency,2,0,7,12,2,2,1,0,0,0,4,Home,0
+62,Female,Urgent,2,2,11,18,1,3,0,1,0,0,3,Home,0
+80,Female,Urgent,1,1,3,13,1,3,0,1,0,0,0,Skilled Nursing,0
+48,Female,Urgent,2,0,7,14,0,3,1,0,0,1,1,Home Health,0
+27,Male,Urgent,2,2,2,7,1,0,0,0,0,0,2,Skilled Nursing,0
+75,Female,Urgent,0,3,12,11,4,2,1,0,0,0,3,Home,0
+49,Female,Elective,2,0,1,6,1,1,1,1,0,0,1,Rehab,0
+76,Female,Urgent,1,0,6,5,1,0,0,0,0,0,2,Home,0
+62,Male,Emergency,0,1,4,13,2,1,1,0,0,0,2,Home,0
+53,Male,Emergency,2,0,3,12,2,2,1,0,0,0,2,Home,0
+62,Male,Emergency,0,0,3,11,1,1,0,0,0,0,3,Home Health,0
+92,Female,Emergency,1,0,4,13,0,2,1,1,0,0,0,Home,0
+94,Female,Emergency,1,1,11,6,2,0,0,0,0,0,4,Home Health,0
+56,Male,Elective,0,0,5,9,3,1,1,0,0,0,1,Home,0
+58,Female,Emergency,1,0,1,11,2,2,1,0,0,0,0,Home,0
+75,Female,Elective,1,2,1,2,2,0,0,1,0,0,2,Home Health,1
+39,Male,Urgent,3,1,5,6,6,1,0,1,1,0,3,Home,0
+61,Male,Emergency,2,1,9,8,0,2,1,0,0,0,2,Home,1
+55,Male,Elective,0,2,2,8,2,0,0,0,0,0,2,Home,0
+61,Female,Elective,1,0,5,12,1,0,1,1,0,0,2,Home,0
+39,Male,Elective,2,0,9,16,3,3,0,1,0,0,3,Home Health,0
+25,Male,Emergency,2,1,6,6,0,0,0,0,0,0,2,Home,0
+18,Female,Emergency,1,1,5,8,1,2,1,0,0,0,2,Home,0
+34,Male,Elective,2,1,3,4,1,0,0,1,0,0,3,Home,0
+46,Male,Elective,1,0,4,4,1,0,0,1,0,0,1,Home,1
+49,Other,Urgent,1,1,7,10,1,1,0,0,0,0,1,Home Health,1
+92,Female,Elective,4,0,8,8,1,1,1,1,1,0,0,Home,1
+76,Female,Urgent,3,0,7,9,1,1,1,0,0,0,2,Home,0
+37,Female,Urgent,1,1,2,6,1,1,0,1,0,0,5,Home,0
+62,Female,Elective,2,3,1,7,4,0,0,1,0,0,0,Home,0
+47,Male,Emergency,0,1,3,7,1,1,1,1,0,0,2,Home,0
+50,Male,Emergency,2,2,8,8,4,1,0,0,1,0,4,Skilled Nursing,0
+59,Female,Emergency,1,0,13,17,1,3,0,0,0,0,2,Home Health,0
+67,Female,Emergency,4,2,2,14,0,1,0,1,0,0,1,Home,1
+49,Male,Elective,1,1,7,17,1,3,1,0,0,1,1,Home Health,0
+75,Female,Elective,0,2,3,10,0,3,0,1,0,0,2,Rehab,0
+33,Male,Urgent,0,2,11,18,3,5,0,1,0,0,1,Home,0
+55,Female,Emergency,2,0,8,8,1,0,1,1,1,0,0,Home,0
+95,Female,Urgent,2,0,5,12,3,2,1,1,0,0,1,Home,0
+59,Female,Urgent,0,1,6,18,1,5,0,1,0,0,1,Home,0
+82,Female,Emergency,0,0,10,11,2,2,0,0,0,0,1,Home Health,0
+57,Female,Emergency,1,1,1,5,2,1,0,1,1,0,1,Home,0
+66,Female,Emergency,1,2,4,14,5,3,0,0,1,0,3,Home,0
+54,Male,Elective,3,1,2,17,1,4,1,0,1,0,2,Home Health,0
+52,Female,Urgent,2,2,6,8,2,2,0,0,0,1,3,Home,1
+40,Female,Urgent,0,1,5,9,1,1,1,0,0,0,1,Home,0
+63,Male,Emergency,0,1,5,9,1,1,0,0,0,0,1,Home,0
+39,Female,Emergency,0,1,1,12,2,2,0,0,1,0,0,Home Health,0
+68,Male,Emergency,1,0,9,18,0,5,1,1,1,0,1,Home,1
+76,Male,Elective,0,2,7,13,3,3,1,0,1,0,0,Home,0
+62,Female,Emergency,1,1,3,12,1,3,0,0,0,1,3,Skilled Nursing,0
+50,Male,Emergency,1,1,8,10,4,2,1,0,0,0,3,Home,0
+64,Male,Urgent,0,2,1,8,0,2,1,0,0,0,3,Home,1
+49,Male,Urgent,0,1,2,10,2,2,0,0,1,0,1,Home,0
+73,Male,Elective,0,0,4,6,1,0,0,1,0,0,1,Home,0
+20,Female,Elective,0,0,3,13,0,3,0,0,0,0,1,Home,0
+49,Male,Elective,1,0,10,10,1,2,0,1,0,0,3,Rehab,1
+18,Male,Elective,0,3,7,17,1,5,0,0,0,0,2,Home Health,0
+27,Male,Emergency,2,0,12,8,1,1,0,1,0,0,0,Home,0
+81,Male,Urgent,1,0,1,7,3,1,1,1,0,0,1,Home Health,0
+72,Female,Emergency,2,0,3,9,2,1,0,1,0,0,0,Home,0
+41,Male,Urgent,0,0,2,8,0,0,0,1,0,0,2,Skilled Nursing,0
+26,Male,Elective,3,0,5,8,0,2,0,0,1,0,2,Home,0
+18,Female,Urgent,1,1,1,13,0,5,0,0,0,0,1,Home,0
+45,Male,Emergency,2,0,5,8,3,1,0,1,0,0,1,Home,0
+95,Female,Elective,0,0,2,9,2,2,1,1,0,0,2,Rehab,1
+63,Male,Emergency,1,0,8,19,2,4,0,1,0,0,1,Home Health,0
+44,Other,Emergency,1,0,4,11,2,0,0,0,0,0,0,Home,0
+64,Female,Urgent,1,0,1,14,0,2,1,0,1,0,3,Home,0
+25,Female,Urgent,0,0,8,5,2,1,0,1,0,0,1,Home,0
+49,Female,Emergency,1,2,9,16,1,1,1,0,1,0,1,Home,0
+57,Male,Emergency,0,3,7,5,1,0,0,1,0,0,3,Home,0
+53,Female,Elective,1,1,3,6,0,0,0,0,0,0,0,Home Health,0
+70,Male,Emergency,0,0,6,12,1,1,0,1,0,0,2,Rehab,0
+62,Male,Urgent,0,0,9,14,0,1,0,0,0,0,2,Home Health,1
+68,Male,Emergency,0,0,4,15,2,2,1,0,0,0,2,Home Health,0
+42,Female,Urgent,2,1,4,9,1,1,0,0,0,0,0,Home Health,0
+72,Female,Urgent,3,2,5,15,0,4,1,1,0,0,0,Home,1
+86,Female,Emergency,0,0,7,8,1,0,1,1,0,0,2,Home,0
+37,Female,Emergency,2,1,5,8,0,0,0,0,0,0,2,Home,0
+38,Female,Urgent,1,3,7,11,3,1,0,1,0,0,3,Rehab,0
+80,Female,Emergency,2,2,4,7,2,0,0,1,0,0,3,Skilled Nursing,0
+51,Female,Emergency,1,0,4,4,0,0,0,1,0,0,4,Home Health,0
+82,Female,Elective,1,0,7,12,1,0,0,1,0,0,2,Home,0
+47,Male,Emergency,3,2,3,12,2,1,1,1,0,0,1,Rehab,1
+83,Male,Urgent,1,2,2,10,0,2,0,1,0,1,3,Skilled Nursing,0
+57,Female,Urgent,0,0,3,8,3,1,1,1,0,0,4,Skilled Nursing,0
+60,Other,Elective,0,3,4,7,1,1,0,1,1,0,2,Home,1
+85,Male,Emergency,1,3,4,7,1,2,1,1,0,0,0,Home,0
+48,Female,Elective,1,2,3,9,1,0,0,0,0,1,4,Home,0
+37,Male,Elective,0,1,3,5,2,0,0,0,0,0,1,Home,0
+46,Female,Emergency,3,1,6,8,1,2,0,0,0,0,3,Skilled Nursing,1
+64,Male,Elective,1,1,2,7,1,0,0,0,0,0,1,Home Health,0
+25,Male,Elective,1,0,7,10,1,1,0,0,0,0,2,Home Health,0
+67,Female,Urgent,1,1,2,11,0,1,1,1,0,1,2,Home,0
+45,Male,Emergency,0,0,4,16,1,6,0,1,0,0,2,Home,0
+77,Male,Elective,1,2,4,5,2,0,0,1,0,0,2,Skilled Nursing,0
+18,Male,Elective,1,0,10,6,0,0,0,0,0,0,0,Home,0
+40,Female,Emergency,0,1,4,10,2,2,1,1,0,0,2,Home,0
+23,Male,Emergency,1,1,8,17,2,3,0,1,1,1,2,Home,0
+39,Male,Urgent,1,0,7,3,3,0,0,0,0,0,4,Rehab,0
+60,Female,Elective,1,1,3,10,3,1,0,1,0,0,2,Skilled Nursing,0
+52,Female,Urgent,3,1,10,10,2,1,0,0,1,0,5,Skilled Nursing,0
+50,Female,Emergency,0,0,3,5,0,1,0,0,0,1,4,Home,0
+52,Female,Emergency,1,0,3,11,1,1,1,0,0,0,3,Home,0
+59,Male,Urgent,0,1,6,6,2,1,0,1,0,0,7,Home,0
+36,Female,Elective,1,0,3,7,6,1,1,0,0,0,1,Home,0
+68,Male,Elective,0,0,1,3,1,0,1,0,0,1,1,Home Health,1
+68,Female,Urgent,0,1,3,20,3,4,1,1,1,1,8,Home,1
+62,Female,Urgent,1,2,3,11,2,1,0,1,1,1,4,Rehab,0
+66,Female,Urgent,1,1,2,16,3,5,1,1,0,1,1,Rehab,0
+61,Male,Elective,0,2,4,9,1,2,0,1,0,0,3,Home,0
+94,Female,Urgent,1,1,4,12,2,2,0,1,1,0,1,Home,0
+53,Male,Emergency,2,2,6,13,1,2,0,1,0,0,2,Home,0
+49,Male,Emergency,2,0,2,5,0,0,0,0,0,0,1,Home,0
+41,Male,Elective,2,2,2,8,2,1,1,0,0,0,3,Home,0
+35,Female,Elective,2,2,7,8,0,1,0,0,0,0,1,Home,0
+31,Male,Urgent,0,1,2,12,1,1,0,0,0,0,3,Home,0
+38,Male,Elective,2,0,5,14,1,5,0,0,0,0,3,Home,0
+54,Male,Emergency,2,0,4,5,0,0,1,1,0,0,1,Home,0
+61,Male,Elective,0,0,2,12,1,1,0,1,1,0,1,Home Health,0
+56,Female,Emergency,1,1,10,14,2,5,0,1,1,0,0,Home,0
+40,Male,Emergency,0,1,4,12,3,2,0,0,0,0,2,Home,0
+72,Female,Emergency,1,0,3,9,1,3,0,1,1,0,2,Home,0
+69,Male,Emergency,0,0,1,4,2,0,0,1,0,0,6,Home,0
+52,Male,Emergency,1,2,7,14,5,3,0,0,0,0,3,Home,0
+43,Male,Emergency,5,2,2,13,0,3,0,0,1,1,4,Home,0
+65,Female,Elective,1,1,10,9,1,1,0,1,0,0,3,Home,0
+59,Male,Emergency,2,0,4,5,4,0,1,1,0,0,3,Home,0
+27,Male,Emergency,0,2,19,11,4,1,0,0,0,0,0,Home,0
+54,Male,Urgent,2,1,3,11,1,2,1,0,0,0,3,Skilled Nursing,0
+60,Other,Urgent,0,1,2,8,4,0,1,0,0,0,1,Home,0
+38,Female,Elective,3,0,4,15,3,3,1,0,1,0,3,Home,0
+59,Male,Urgent,0,0,3,9,0,3,1,0,0,0,1,Home,0
+27,Female,Urgent,0,0,1,14,1,1,0,0,0,0,3,Home,0
+80,Female,Emergency,2,1,8,16,3,3,1,1,0,0,3,Rehab,0
+79,Female,Elective,1,0,5,12,1,2,0,1,0,0,3,Home,0
+50,Female,Elective,1,1,2,12,1,2,1,1,0,0,2,Home,0
+62,Other,Emergency,2,2,2,13,2,3,0,1,1,0,1,Home,0
+18,Female,Emergency,2,0,2,16,3,3,0,0,0,0,2,Rehab,0
+33,Male,Elective,0,1,4,9,1,2,0,0,1,0,2,Home,0
+49,Male,Emergency,1,1,14,14,0,3,0,0,0,0,4,Home,0
+35,Female,Emergency,2,1,4,10,0,0,1,0,0,0,4,Skilled Nursing,1
+69,Other,Emergency,2,1,1,15,0,4,0,1,0,1,2,Home Health,0
+93,Female,Emergency,1,2,2,3,1,0,0,1,1,0,3,Rehab,0
+33,Female,Emergency,2,0,5,4,1,0,1,0,0,0,1,Skilled Nursing,0
+39,Male,Elective,1,0,2,6,0,0,0,1,0,0,4,Home Health,0
+59,Male,Emergency,2,1,1,7,0,1,0,0,0,0,2,Home,0
+86,Male,Urgent,1,2,4,8,3,0,0,0,1,0,1,Home,0
+32,Female,Elective,0,1,2,6,1,1,0,0,0,0,1,Rehab,0
+60,Female,Elective,0,1,5,19,0,3,0,1,0,1,3,Home Health,0
+90,Male,Urgent,0,0,5,7,1,0,1,0,0,0,1,Home,0
+24,Female,Emergency,2,2,6,7,2,1,0,0,0,0,0,Home Health,0
+31,Female,Emergency,1,1,7,8,0,2,1,1,0,1,4,Home Health,0
+47,Other,Urgent,1,4,2,6,1,2,1,0,0,0,2,Skilled Nursing,0
+45,Male,Elective,1,1,8,8,0,0,0,0,0,0,4,Home,0
+70,Female,Emergency,1,1,3,14,3,2,0,1,1,0,0,Rehab,1
+60,Female,Emergency,2,0,1,7,2,0,0,0,0,0,1,Rehab,0
+21,Male,Emergency,0,0,7,9,2,3,1,0,0,0,0,Home,0
+65,Male,Urgent,2,0,10,7,1,1,0,1,0,0,2,Home,0
+44,Male,Emergency,0,0,4,8,2,2,1,1,0,0,3,Home,0
+79,Female,Elective,0,0,8,9,1,1,1,0,0,0,0,Home,0
+43,Male,Emergency,2,2,4,10,1,2,1,0,0,0,3,Home,0
+43,Male,Urgent,2,1,3,11,0,2,1,1,0,1,3,Home,0
+65,Female,Elective,0,1,4,15,3,4,1,0,0,0,6,Home,0
+69,Female,Elective,0,1,4,14,3,1,0,1,1,0,5,Rehab,0
+64,Male,Emergency,1,0,5,14,0,3,0,1,0,0,2,Rehab,0
+23,Female,Elective,1,2,3,13,1,2,0,1,0,0,0,Home,0
+65,Female,Urgent,2,0,7,7,2,0,1,1,0,0,3,Home Health,0
+35,Male,Urgent,1,1,6,12,1,1,0,0,0,0,2,Home,0
+59,Female,Elective,1,0,2,7,0,2,0,1,0,0,2,Home,0
+28,Female,Emergency,1,0,3,20,1,4,0,0,1,0,1,Home Health,0
+63,Female,Emergency,2,0,7,12,0,1,0,0,0,0,1,Home Health,0
+40,Female,Emergency,2,0,4,8,0,1,0,1,0,0,1,Home,0
+31,Male,Urgent,1,0,2,8,1,1,0,0,0,0,1,Home,0
+69,Female,Urgent,1,0,4,7,4,1,1,1,1,0,4,Home,0
+60,Female,Elective,0,1,1,9,2,1,0,0,0,0,2,Home,0
+43,Male,Elective,1,2,9,3,1,0,0,1,0,0,4,Skilled Nursing,0
+83,Female,Urgent,2,2,4,10,2,2,0,0,0,0,1,Home,0
+47,Female,Urgent,3,0,3,11,1,1,0,0,0,1,1,Home Health,1
+56,Female,Emergency,0,1,1,15,3,3,1,0,0,0,4,Home,1
+60,Female,Urgent,0,4,12,13,1,3,0,0,0,1,1,Home,1
+43,Male,Urgent,4,2,1,18,2,5,0,1,0,1,1,Home,0
+64,Female,Urgent,1,1,5,7,3,1,0,0,0,0,2,Home,0
+45,Male,Urgent,0,0,3,9,2,1,0,0,0,0,3,Home Health,0
+47,Female,Urgent,1,0,4,11,1,3,1,1,0,0,3,Rehab,0
+81,Male,Elective,2,1,4,16,1,3,1,1,0,0,6,Home,0
+35,Female,Elective,3,0,3,4,3,0,0,1,0,0,4,Home,0
+18,Female,Urgent,1,0,4,14,0,1,1,0,0,0,2,Home,0
+86,Male,Elective,0,3,5,9,1,1,0,1,0,1,2,Home,0
+95,Male,Urgent,2,0,6,9,1,0,0,1,0,0,0,Home,0
+47,Male,Emergency,0,1,6,11,1,1,0,1,0,0,3,Home,1
+18,Male,Emergency,2,2,2,11,1,2,0,0,0,0,2,Home,0
+49,Female,Elective,3,0,2,2,2,0,0,0,0,0,2,Home Health,0
+50,Male,Urgent,1,0,8,11,3,1,0,1,0,0,2,Rehab,0
+51,Female,Elective,1,1,3,8,2,1,0,0,1,1,2,Home Health,0
+34,Female,Urgent,1,2,5,12,3,2,1,0,0,0,6,Home,0
+66,Female,Emergency,1,0,9,23,0,7,0,0,1,0,2,Home,0
+65,Female,Urgent,3,1,4,9,3,2,1,1,0,0,0,Home,0
+27,Male,Urgent,3,1,2,5,0,1,1,0,0,0,1,Home,0
+68,Female,Elective,0,1,2,6,1,1,0,1,1,0,3,Home,0
+94,Other,Elective,1,0,3,8,0,1,0,0,1,0,2,Home Health,0
+58,Male,Emergency,1,3,3,9,1,1,0,0,0,1,3,Home,0
+49,Other,Urgent,0,1,2,7,2,1,1,1,1,0,1,Home,0
+52,Female,Urgent,1,0,2,9,2,1,0,0,0,0,2,Home,0
+67,Male,Elective,1,1,6,14,1,2,1,1,0,0,1,Home,0
+22,Female,Urgent,0,1,8,15,2,2,0,1,1,0,3,Home,0
+58,Male,Emergency,0,0,3,9,2,1,1,0,0,0,2,Home,0
+48,Male,Emergency,1,0,1,6,1,1,0,0,0,0,2,Skilled Nursing,0
+90,Male,Urgent,0,2,6,15,0,3,0,0,1,1,2,Home,0
+52,Female,Elective,0,0,1,12,3,3,1,1,0,0,0,Rehab,0
+87,Male,Elective,1,0,1,10,2,0,0,1,0,0,1,Home,0
+34,Male,Emergency,0,0,4,8,1,0,0,1,0,0,1,Home,0
+66,Male,Urgent,2,1,9,9,3,2,1,1,0,1,3,Skilled Nursing,1
+61,Male,Elective,1,0,6,11,1,1,0,1,0,0,5,Home,0
+38,Female,Emergency,1,0,6,12,0,2,0,0,0,1,2,Rehab,1
+58,Female,Urgent,1,2,4,15,1,4,1,1,0,0,2,Skilled Nursing,0
+78,Male,Emergency,3,2,1,5,1,0,0,1,0,0,3,Home Health,1
+49,Female,Urgent,1,2,8,11,1,0,1,0,0,0,5,Home,0
+23,Male,Elective,1,2,1,16,0,2,1,0,0,0,1,Skilled Nursing,0
+55,Female,Elective,1,0,5,11,1,4,0,0,1,0,5,Home,0
+38,Female,Urgent,1,1,4,16,0,4,0,1,0,0,1,Home,1
+48,Female,Elective,0,0,1,11,4,1,0,1,0,0,5,Rehab,0
+53,Female,Emergency,2,0,1,14,1,1,0,1,1,0,1,Home,0
+23,Female,Urgent,1,0,6,4,0,0,0,0,0,0,1,Rehab,0
+24,Male,Emergency,0,1,4,8,0,0,1,0,0,0,2,Skilled Nursing,0
+64,Male,Emergency,1,2,8,13,4,2,1,1,0,0,1,Home Health,0
+45,Female,Urgent,1,0,5,13,1,1,0,1,1,0,2,Home,0
+18,Male,Urgent,2,0,5,5,0,1,0,0,0,0,4,Home,0
+70,Male,Emergency,0,0,1,12,1,3,0,1,0,0,2,Home,0
+60,Female,Elective,2,1,4,8,4,1,1,0,1,0,1,Rehab,1
+41,Female,Emergency,1,0,4,13,1,1,0,1,0,0,1,Rehab,0
+30,Female,Emergency,0,2,5,7,0,2,0,0,0,1,2,Home,0
+71,Female,Emergency,1,1,4,8,3,1,0,0,0,0,3,Rehab,1
+62,Male,Emergency,1,2,4,10,2,2,0,1,0,0,1,Home,0
+95,Female,Urgent,0,0,3,11,1,1,1,1,0,0,0,Home,0
+63,Female,Urgent,1,0,2,7,1,0,1,0,1,0,3,Home,0
+62,Male,Urgent,1,1,6,7,1,2,0,1,0,0,1,Home Health,0
+52,Male,Urgent,4,1,18,8,0,1,0,0,0,0,3,Skilled Nursing,0
+71,Female,Emergency,1,0,1,12,2,3,0,1,0,0,2,Home,0
+67,Female,Emergency,1,0,2,5,1,0,0,1,0,1,0,Home,0
+79,Female,Elective,0,0,6,13,2,2,1,0,0,0,2,Skilled Nursing,0
+45,Male,Emergency,0,0,3,6,1,1,0,0,1,0,2,Home,1
+47,Male,Urgent,1,2,3,4,1,1,0,1,0,0,4,Home,0
+46,Male,Elective,2,1,1,11,1,0,0,1,0,0,2,Rehab,1
+70,Male,Urgent,1,1,2,13,1,3,0,0,0,0,3,Home,0
+83,Male,Elective,2,1,2,10,1,2,0,1,0,0,1,Home,0
+46,Female,Elective,0,0,1,11,3,1,1,0,0,0,4,Home Health,0
+47,Female,Elective,1,1,7,8,1,0,0,1,0,0,3,Rehab,0
+61,Female,Emergency,0,1,4,5,1,1,0,0,1,1,1,Home,0
+50,Male,Elective,1,1,17,10,2,2,1,0,0,0,2,Home Health,0
+73,Male,Urgent,1,2,5,13,0,2,0,1,0,0,1,Home,1
+18,Female,Elective,1,0,1,18,1,3,0,0,1,0,0,Home,0
+39,Female,Emergency,1,1,5,4,1,0,0,1,0,0,3,Home,0
+40,Male,Emergency,0,1,6,5,3,1,0,1,1,0,2,Rehab,0
+18,Male,Urgent,1,2,3,9,1,0,0,1,0,0,1,Home,0
+37,Female,Urgent,2,0,6,10,3,1,0,0,0,0,2,Home,0
+38,Female,Urgent,0,0,5,19,0,3,0,0,0,0,1,Home,0
+51,Female,Elective,0,1,2,10,1,2,0,1,0,0,3,Home,0
+76,Male,Elective,0,1,6,7,2,1,1,0,1,0,1,Home,0
+50,Female,Emergency,1,1,5,12,3,1,0,0,0,0,2,Home,0
+35,Male,Emergency,2,0,4,3,3,0,0,0,0,0,2,Home Health,0
+54,Male,Urgent,1,0,4,12,2,2,0,1,0,0,4,Skilled Nursing,0
+75,Female,Urgent,1,1,1,8,3,2,1,0,1,0,2,Rehab,0
+36,Male,Emergency,1,0,9,12,2,3,0,0,0,0,1,Home Health,0
+38,Male,Emergency,2,0,3,12,5,1,0,0,0,0,1,Home Health,0
+66,Female,Emergency,1,2,3,11,0,1,1,0,1,1,5,Rehab,1
+51,Male,Emergency,1,0,5,4,2,0,0,1,1,0,3,Home,0
+67,Female,Emergency,0,1,15,10,0,1,1,1,0,0,2,Home,0
+55,Male,Elective,1,2,6,17,4,2,0,0,0,0,2,Skilled Nursing,0
+68,Male,Elective,0,2,3,7,3,1,1,1,0,0,2,Home,0
+35,Male,Emergency,3,1,5,9,2,1,0,0,0,0,5,Home,1
+55,Other,Urgent,1,2,5,18,0,3,0,0,0,0,0,Home,1
+51,Female,Elective,2,1,4,8,2,1,0,0,0,0,2,Home,0
+32,Male,Urgent,2,0,2,14,2,3,0,0,0,0,1,Home,0
+25,Female,Urgent,4,2,7,21,3,3,0,0,1,0,1,Home,1
+68,Female,Emergency,0,0,3,7,1,2,1,1,0,0,2,Home,0
+48,Male,Elective,0,0,2,10,3,0,0,1,0,0,1,Home,0
+36,Female,Emergency,2,1,3,9,0,0,0,0,0,0,4,Home,1
+53,Male,Urgent,0,3,8,11,1,2,0,0,1,0,3,Home,0
+76,Female,Emergency,0,0,3,13,2,0,0,0,0,1,4,Home,0
+18,Male,Elective,2,3,4,8,3,1,1,0,0,0,1,Home,0
+27,Male,Elective,3,1,13,10,3,0,0,1,0,0,1,Home,0
+37,Female,Urgent,3,3,3,8,1,0,1,0,0,0,3,Home,0
+83,Female,Emergency,2,0,4,13,5,2,0,0,0,0,1,Skilled Nursing,0
+60,Male,Urgent,1,3,4,11,0,1,0,0,0,0,1,Home,0
+70,Male,Urgent,1,2,3,9,0,1,1,0,0,0,3,Home,1
+33,Female,Urgent,1,0,4,14,3,3,0,0,1,0,1,Home,0
+34,Male,Urgent,2,1,4,12,0,2,1,0,0,0,1,Rehab,0
+64,Male,Emergency,0,2,3,5,1,1,1,1,0,0,1,Home Health,0
+56,Female,Urgent,0,0,1,6,2,1,0,0,0,0,2,Home,0
+65,Male,Emergency,2,4,1,8,1,1,0,0,0,0,2,Home Health,1
+51,Female,Urgent,0,2,4,12,2,2,0,1,1,0,2,Home,0
+60,Female,Elective,0,0,10,9,3,1,1,1,0,0,4,Skilled Nursing,0
+58,Male,Urgent,0,0,3,6,2,1,0,1,0,0,3,Home,0
+70,Female,Elective,2,1,5,5,0,1,0,1,0,0,3,Home,0
+70,Female,Emergency,1,2,8,11,1,1,1,1,0,0,2,Skilled Nursing,1
+24,Female,Emergency,1,0,5,11,4,2,1,0,0,0,5,Home,0
+18,Male,Emergency,3,1,4,11,0,1,0,1,0,0,1,Home,0
+74,Male,Emergency,1,2,4,10,1,1,1,1,0,0,3,Skilled Nursing,1
+78,Male,Emergency,1,1,2,13,3,3,1,1,0,0,1,Rehab,0
+36,Male,Elective,0,0,6,9,2,0,0,1,0,0,2,Home,0
+20,Male,Elective,0,0,8,10,7,2,0,1,0,0,2,Home,0
+57,Female,Emergency,1,1,1,17,3,1,0,1,1,0,2,Home,1
+73,Female,Emergency,1,0,6,10,1,2,1,1,0,0,2,Rehab,0
+89,Female,Emergency,2,0,6,9,4,2,0,1,0,0,1,Home,1
+65,Female,Elective,1,0,3,19,2,4,0,1,0,1,8,Home,0
+48,Male,Elective,1,1,2,9,1,1,0,1,0,0,4,Home,0
+38,Female,Elective,1,1,5,12,0,4,0,1,1,0,0,Home,0
+55,Female,Elective,1,1,1,15,1,4,0,0,1,0,4,Rehab,0
+49,Female,Emergency,2,1,3,16,3,3,1,0,0,0,2,Home,0
+36,Female,Emergency,0,2,5,11,1,0,0,0,0,1,3,Home,0
+94,Male,Emergency,0,1,9,8,1,3,1,1,1,0,1,Home,0
+89,Female,Urgent,0,1,11,9,0,0,0,0,0,0,2,Rehab,0
+77,Male,Elective,0,0,2,16,0,4,1,0,1,1,1,Skilled Nursing,1
+38,Female,Elective,1,1,5,7,0,1,0,1,1,0,0,Home Health,0
+71,Female,Emergency,1,1,4,11,0,2,1,1,0,0,1,Home Health,0
+67,Female,Emergency,0,1,6,9,3,2,1,0,0,1,3,Home,0
+63,Male,Elective,1,1,3,5,0,0,0,0,0,1,0,Rehab,0
+79,Female,Emergency,1,1,6,16,1,3,0,1,0,0,0,Rehab,0
+67,Female,Emergency,2,0,5,10,3,1,0,1,0,0,2,Home,0
+69,Female,Elective,2,0,3,7,0,1,0,1,1,0,5,Home,0
+67,Male,Urgent,3,1,6,6,1,1,0,1,0,0,1,Skilled Nursing,0
+61,Male,Emergency,1,2,4,5,0,0,1,1,0,0,3,Home Health,0
+21,Female,Elective,1,0,4,9,1,1,0,1,0,0,2,Home,1
+57,Female,Elective,0,0,2,11,0,1,0,1,1,1,3,Home,0
+44,Male,Elective,0,0,3,13,4,3,1,0,1,0,3,Home,0
+31,Female,Urgent,1,1,9,14,2,3,0,0,0,0,2,Skilled Nursing,0
+87,Male,Elective,0,0,3,7,2,0,0,1,0,0,2,Home,0
+88,Male,Elective,0,0,11,11,4,1,1,1,0,0,1,Rehab,0
+81,Female,Urgent,1,1,4,9,1,2,0,1,0,0,0,Skilled Nursing,1
+60,Male,Emergency,0,2,5,11,1,3,1,1,0,0,0,Home,0
+81,Male,Elective,1,2,2,10,0,2,0,1,1,0,0,Rehab,0
+55,Other,Urgent,3,2,6,13,1,1,0,0,0,1,2,Home,0
+59,Male,Emergency,1,1,1,7,2,1,0,0,0,0,4,Home,0
+34,Male,Emergency,0,2,3,10,0,1,1,1,1,0,2,Home,0
+63,Female,Emergency,0,1,2,9,1,1,1,0,0,0,4,Home,0
+56,Female,Emergency,0,0,1,5,3,1,0,0,0,0,1,Home,1
+30,Male,Emergency,1,0,6,11,2,3,0,0,0,0,0,Home Health,0
+54,Male,Urgent,0,0,3,11,4,2,0,0,0,0,0,Home,0
+53,Male,Emergency,1,1,4,18,3,4,0,0,0,0,1,Rehab,0
+89,Female,Elective,0,1,2,9,4,0,0,0,0,0,3,Home Health,1
+72,Female,Urgent,0,0,7,16,2,3,1,0,0,0,1,Home,0
+55,Male,Urgent,0,0,5,8,1,1,0,1,0,0,5,Home Health,0
+60,Male,Elective,0,1,10,17,2,2,0,0,1,0,2,Rehab,0
+56,Male,Elective,2,0,2,8,0,1,0,1,0,0,0,Home,0
+51,Male,Emergency,1,0,2,13,0,2,1,1,1,0,0,Home,0
+34,Male,Urgent,1,0,6,12,2,3,0,0,1,0,1,Skilled Nursing,0
+52,Female,Emergency,0,0,10,12,1,4,0,1,0,0,3,Home,0
+41,Male,Urgent,1,0,3,6,1,0,0,1,0,1,2,Rehab,0
+31,Male,Urgent,0,1,1,5,0,0,0,0,0,0,3,Home,0
+65,Female,Emergency,0,0,1,9,2,2,0,1,0,0,5,Home,0
+62,Male,Urgent,1,2,9,12,3,2,1,1,0,0,1,Skilled Nursing,0
+21,Female,Emergency,1,2,3,12,2,2,0,0,1,0,1,Home,0
+53,Male,Elective,1,0,12,13,1,1,0,1,0,0,3,Rehab,0
+74,Male,Emergency,0,3,2,11,2,4,0,1,0,0,0,Home Health,0
+75,Male,Emergency,2,1,6,11,2,2,0,0,1,0,1,Home Health,0
+74,Male,Elective,0,2,6,11,3,2,1,1,1,0,2,Home,0
+56,Other,Emergency,4,0,1,8,0,2,0,1,1,1,4,Home,0
+39,Male,Urgent,1,2,1,15,1,2,0,0,1,0,2,Home,1
+34,Female,Emergency,2,1,3,7,2,2,0,1,0,0,3,Home,0
+62,Male,Emergency,2,0,6,7,2,1,1,0,0,0,3,Skilled Nursing,1
+62,Female,Elective,1,0,5,8,1,1,0,0,0,0,2,Home,0
+79,Female,Emergency,5,1,3,14,0,4,0,0,0,1,1,Home,1
+76,Male,Emergency,1,1,3,8,2,0,1,0,1,0,2,Home,0
+52,Male,Elective,2,2,1,12,1,2,1,1,1,0,2,Home,0
+31,Female,Urgent,2,0,2,12,4,1,0,0,0,0,2,Home,0
+49,Female,Emergency,2,0,1,11,0,2,0,1,0,0,1,Home,1
+59,Female,Emergency,0,0,5,7,1,1,0,0,1,0,2,Home,0
+51,Female,Emergency,2,2,1,11,1,2,0,0,0,0,3,Home Health,0
+44,Male,Emergency,1,1,9,5,1,1,0,1,0,0,2,Home,0
+60,Female,Emergency,2,0,4,11,4,1,0,1,1,1,2,Rehab,1
+45,Male,Urgent,3,0,2,9,0,2,0,1,0,0,2,Home,0
+43,Male,Emergency,0,0,8,9,3,2,0,1,0,0,5,Home,0
+61,Female,Elective,0,1,1,9,3,0,1,1,1,0,2,Home,0
+47,Male,Elective,2,1,1,9,1,2,1,0,1,1,4,Home,1
+60,Male,Urgent,1,1,2,10,0,0,0,0,0,0,5,Home,0
+60,Female,Emergency,2,1,8,8,1,1,1,0,0,0,3,Home,0
+33,Female,Urgent,0,0,12,15,0,0,0,0,0,0,0,Home Health,0
+46,Male,Emergency,0,0,1,15,1,2,1,1,0,0,2,Home Health,0
+82,Male,Emergency,1,1,20,9,2,2,1,0,0,1,3,Home,0
+33,Female,Urgent,1,0,6,9,2,1,0,1,0,0,0,Home,0
+18,Female,Elective,1,2,3,10,3,2,1,0,0,0,5,Home,0
+20,Female,Emergency,0,1,6,8,3,1,0,1,0,0,0,Home Health,0
+56,Female,Emergency,2,3,8,15,4,1,0,0,0,0,1,Home,1
+56,Male,Emergency,0,1,2,12,1,1,1,1,0,1,1,Home,0
+53,Male,Emergency,2,1,8,6,3,0,0,1,0,0,2,Rehab,0
+78,Male,Urgent,0,0,4,12,3,1,0,1,0,0,3,Rehab,0
+18,Male,Emergency,0,2,1,10,0,2,0,1,0,0,0,Home,0
+63,Male,Elective,2,1,6,9,2,1,0,0,1,0,3,Home,0
+85,Female,Elective,1,2,10,23,1,5,1,1,0,0,4,Home,0
+34,Female,Elective,1,0,5,8,2,0,0,0,0,0,3,Home,0
+48,Female,Urgent,0,1,2,4,0,0,1,0,1,0,3,Skilled Nursing,1
+41,Female,Emergency,1,3,5,11,1,2,0,1,0,1,4,Rehab,0
+38,Female,Elective,3,2,5,13,1,2,1,1,0,0,2,Rehab,0
+49,Male,Elective,1,0,6,10,2,2,0,1,0,0,1,Home,0
+82,Male,Emergency,2,0,1,8,5,1,0,0,1,1,2,Home Health,1
+90,Male,Urgent,0,0,1,11,1,2,0,0,1,0,0,Home Health,0
+49,Male,Emergency,3,2,3,7,0,0,0,0,0,0,0,Home,0
+91,Male,Urgent,3,1,7,8,1,0,0,1,0,0,2,Home,0
+56,Female,Elective,3,0,6,15,2,3,1,1,0,0,1,Home,0
+88,Female,Emergency,1,0,7,15,0,3,1,1,0,0,0,Home,0
+53,Female,Emergency,1,2,6,12,5,1,0,1,1,0,3,Rehab,0
+57,Male,Emergency,0,1,7,10,2,3,0,1,1,1,0,Home,0
+62,Female,Emergency,4,1,5,9,0,0,1,1,1,0,4,Home Health,1
+95,Female,Emergency,1,0,4,10,1,0,0,0,0,0,2,Home,0
+71,Male,Elective,0,1,6,8,1,2,0,1,0,0,2,Home Health,0
+42,Male,Emergency,1,0,1,3,2,1,0,0,0,0,4,Home,0
+73,Male,Emergency,2,0,2,16,1,3,0,1,0,0,1,Home,0
+48,Female,Urgent,0,0,1,15,2,2,0,1,0,1,2,Home,0
+46,Female,Urgent,1,1,4,12,3,1,0,0,0,0,4,Home,0
+72,Female,Emergency,1,2,2,8,3,2,0,1,1,1,2,Home,0
+56,Female,Elective,2,1,1,10,2,2,1,0,0,0,1,Home,0
+60,Male,Emergency,0,0,1,3,0,1,1,1,0,0,1,Home Health,0
+55,Male,Emergency,1,0,10,11,2,1,0,0,0,0,2,Home,0
+61,Female,Elective,0,1,4,13,3,3,0,1,1,0,2,Skilled Nursing,0
+63,Male,Elective,2,1,8,7,2,2,0,1,0,0,2,Home,0
+18,Male,Urgent,2,3,1,12,0,1,0,0,0,0,4,Home Health,0
+68,Male,Emergency,1,0,6,8,0,0,1,1,0,0,0,Home,0
+36,Female,Elective,1,2,1,16,0,2,1,1,0,0,3,Home Health,0
+28,Other,Emergency,1,0,5,9,1,1,1,0,0,0,3,Home,0
+54,Male,Urgent,1,2,7,9,2,1,0,0,0,0,0,Rehab,1
+57,Female,Elective,1,1,6,3,1,0,0,1,0,0,4,Rehab,0
+42,Female,Elective,2,0,4,14,1,2,1,0,0,0,2,Home,0
+71,Female,Urgent,0,2,10,4,2,0,0,1,1,0,2,Home,0
+29,Male,Urgent,0,1,7,9,0,2,1,0,1,0,1,Home Health,0
+47,Female,Emergency,1,0,2,14,2,3,0,0,1,0,2,Rehab,0
+44,Male,Elective,1,1,1,15,4,2,0,1,0,0,3,Skilled Nursing,0
+54,Female,Elective,0,0,16,19,2,4,0,0,0,1,2,Skilled Nursing,1
+60,Male,Elective,2,1,2,11,2,2,1,1,1,0,4,Home,0
+36,Female,Urgent,1,0,4,8,0,1,0,0,1,0,2,Home,0
+69,Female,Elective,1,1,2,14,2,2,0,1,0,0,5,Home,0
+56,Female,Emergency,2,1,7,12,2,1,0,0,0,1,0,Home,0
+19,Female,Emergency,5,0,2,5,1,0,0,0,0,0,1,Home,0
+18,Female,Elective,1,1,4,8,2,1,0,0,0,1,5,Home,0
+55,Male,Elective,1,3,5,13,1,3,1,0,0,0,1,Home,1
+51,Female,Elective,1,0,2,15,1,4,1,0,1,0,2,Home,0
+53,Female,Urgent,1,1,5,10,1,1,0,0,1,1,2,Home,0
+54,Male,Elective,1,2,11,14,2,3,1,1,0,1,1,Rehab,1
+59,Male,Urgent,0,0,5,7,2,1,1,1,0,1,2,Rehab,0
+73,Female,Elective,4,1,6,9,1,2,0,1,0,0,2,Rehab,0
+34,Male,Urgent,1,0,3,10,3,2,1,0,0,0,5,Rehab,0
+33,Female,Emergency,1,2,3,12,1,2,0,0,0,0,2,Rehab,0
+34,Male,Emergency,0,0,1,7,2,1,1,0,1,0,3,Home,0
+60,Male,Urgent,2,3,4,13,0,2,1,0,0,0,1,Rehab,0
+79,Female,Elective,2,3,8,6,2,0,0,0,0,0,1,Home Health,0
+47,Female,Urgent,1,0,6,18,2,5,1,1,0,1,3,Home Health,0
+18,Male,Urgent,0,1,3,9,2,1,0,0,0,0,1,Home,1
+23,Male,Urgent,1,0,3,9,0,2,0,0,0,0,1,Home,0
+39,Male,Emergency,0,1,11,16,1,4,1,0,0,1,3,Home,0
+44,Male,Elective,1,2,6,8,2,2,0,0,0,0,2,Home,0
+47,Female,Emergency,2,0,7,17,2,4,0,0,0,1,0,Rehab,1
+56,Female,Urgent,1,1,7,13,1,2,0,1,0,0,0,Home,0
+49,Female,Emergency,1,1,3,9,1,1,1,0,0,0,2,Skilled Nursing,0
+75,Male,Urgent,1,0,3,10,4,3,1,1,0,0,2,Rehab,0
+42,Female,Emergency,1,1,3,13,2,4,1,1,1,1,2,Home,1
+39,Female,Emergency,0,1,3,10,3,1,0,1,0,0,1,Home,0
+64,Female,Emergency,1,0,10,4,0,0,0,0,1,0,4,Home,0
+26,Female,Elective,1,1,3,8,2,2,0,0,0,0,1,Home,0
+62,Male,Emergency,0,1,9,5,2,0,1,1,0,1,3,Home,0
+57,Female,Elective,1,2,4,4,0,1,0,0,0,1,3,Home,0
+52,Female,Emergency,3,0,4,7,3,1,1,1,0,0,2,Home,1
+85,Female,Elective,2,0,1,9,2,2,1,0,1,0,3,Skilled Nursing,0
+43,Male,Emergency,1,1,3,6,1,0,1,0,0,1,0,Home,1
+94,Female,Elective,1,1,10,5,0,0,0,1,0,1,2,Home,0
+51,Male,Emergency,0,2,10,9,0,2,1,1,0,1,0,Home Health,0
+31,Male,Emergency,1,1,3,10,1,2,0,0,0,0,0,Home,0
+56,Female,Urgent,0,1,1,8,1,2,0,1,0,1,1,Home,0
+35,Other,Elective,0,1,2,7,0,1,0,1,0,0,0,Home,0
+41,Female,Elective,0,0,3,11,2,1,1,1,1,1,0,Home,0
+63,Male,Elective,1,0,3,11,1,2,1,1,0,0,2,Rehab,1
+66,Male,Elective,2,2,3,7,3,0,1,0,1,0,4,Home,1
+43,Female,Elective,0,0,4,9,3,0,1,1,0,0,1,Home,0
+74,Male,Elective,2,0,2,8,0,1,1,0,1,0,2,Home Health,0
+77,Female,Emergency,0,2,4,8,4,1,1,1,0,0,3,Home,1
+82,Male,Emergency,1,2,5,7,0,0,1,1,0,0,2,Skilled Nursing,0
+65,Male,Urgent,1,1,3,10,0,1,0,0,0,0,1,Home,0
+81,Male,Elective,1,1,4,13,1,2,0,1,0,0,3,Home,0
+19,Male,Emergency,0,0,11,9,2,1,0,1,0,0,1,Home,0
+49,Female,Elective,0,0,6,12,1,3,0,1,0,0,4,Home,0
+39,Female,Elective,1,0,6,9,2,2,1,0,0,0,3,Home,0
+57,Male,Emergency,0,0,3,5,3,0,1,0,0,0,4,Home,0
+44,Male,Emergency,1,2,3,6,1,0,0,0,0,0,4,Home,1
+52,Female,Urgent,0,0,4,13,1,1,1,1,0,0,2,Home,0
+91,Male,Emergency,1,1,6,14,1,2,0,1,0,0,3,Rehab,1
+52,Female,Elective,0,0,5,16,1,5,1,0,1,1,3,Home Health,0
+63,Male,Emergency,2,1,4,8,2,0,0,1,0,0,3,Home,0
+51,Female,Emergency,2,0,7,10,1,1,1,0,0,0,2,Home,0
+56,Female,Emergency,2,2,5,4,1,0,0,0,0,1,3,Home,0
+55,Female,Elective,1,2,7,7,1,0,0,1,0,0,2,Home,1
+64,Female,Elective,0,1,2,14,0,1,1,1,0,0,2,Home,0
+77,Male,Emergency,3,1,1,16,2,2,0,0,0,1,0,Home,0
+86,Female,Emergency,1,0,10,18,1,3,1,1,0,0,3,Home,0
+61,Male,Elective,3,0,1,18,2,2,1,1,0,0,3,Home,1
+66,Male,Elective,0,1,2,13,3,3,0,0,0,0,4,Home,0
+33,Male,Elective,0,1,3,10,1,3,0,0,0,0,3,Home,0
+53,Male,Elective,1,2,9,7,1,1,0,0,0,0,1,Home Health,0
+73,Female,Emergency,2,2,1,8,1,1,1,0,0,0,1,Skilled Nursing,0
+71,Female,Emergency,1,1,1,16,1,2,0,0,0,0,1,Rehab,0
+59,Male,Emergency,0,1,2,10,3,1,0,0,0,0,6,Home,1
+72,Female,Emergency,2,1,3,12,2,3,1,1,0,1,1,Home,1
+64,Female,Urgent,0,1,4,13,2,4,0,0,1,0,3,Home,0
+78,Male,Emergency,1,1,6,5,3,0,0,1,1,0,3,Home,0
+60,Female,Elective,1,0,7,12,3,2,1,0,0,0,2,Home,0
+48,Female,Urgent,0,0,1,9,3,0,0,0,0,0,2,Skilled Nursing,0
+61,Male,Elective,1,1,1,6,1,0,1,1,0,1,1,Home,0
+18,Female,Elective,0,0,4,7,0,0,1,1,0,0,2,Home,0
+62,Male,Emergency,2,0,1,8,2,0,0,1,0,0,6,Skilled Nursing,0
+18,Female,Emergency,0,1,2,14,4,2,0,0,1,0,3,Home,0
+22,Male,Emergency,4,1,3,7,0,0,0,0,0,0,4,Skilled Nursing,0
+64,Male,Elective,1,0,3,7,1,2,0,1,0,0,1,Skilled Nursing,0
+64,Female,Emergency,3,0,1,10,3,2,0,1,0,0,3,Home,0
+33,Male,Urgent,0,0,4,8,1,0,0,0,0,0,5,Home,0
+41,Male,Urgent,1,1,13,11,2,3,1,0,0,0,3,Home Health,1
+81,Male,Urgent,2,0,4,8,0,0,1,1,0,0,1,Skilled Nursing,1
+46,Female,Elective,0,0,14,7,2,2,1,0,1,0,2,Rehab,0
+95,Female,Emergency,3,0,1,10,1,3,0,0,1,0,2,Home,1
+55,Female,Urgent,1,0,2,12,0,2,0,1,0,1,6,Home,0
+63,Female,Emergency,1,0,12,15,2,4,0,1,0,1,3,Home,1
+86,Male,Emergency,3,0,2,10,2,1,1,0,0,0,3,Skilled Nursing,0
+57,Female,Urgent,0,2,5,15,1,2,1,1,0,0,0,Home,0
+36,Male,Urgent,1,0,4,11,3,3,1,0,1,0,2,Home,0
+53,Female,Emergency,1,3,3,5,3,1,1,1,0,0,2,Home,0
+54,Female,Urgent,1,3,7,14,0,1,1,1,0,0,0,Rehab,1
+29,Female,Elective,2,2,4,8,0,1,0,1,0,0,2,Home,0
+50,Female,Emergency,2,0,6,8,0,1,0,1,0,0,2,Skilled Nursing,0
+41,Female,Emergency,0,1,12,13,1,4,1,1,1,0,3,Home,0
+73,Male,Urgent,1,0,7,10,2,0,1,1,0,0,4,Home,0
+56,Male,Elective,2,0,2,8,2,0,0,0,0,0,4,Home Health,0
+50,Male,Urgent,3,0,16,12,1,2,0,0,1,0,3,Home,0
+53,Female,Emergency,1,0,6,17,1,3,1,1,0,1,1,Home,0
+59,Male,Emergency,0,1,3,15,3,4,0,0,0,0,4,Home,0
+67,Female,Emergency,1,1,1,16,0,4,1,0,1,0,1,Home,0
+36,Female,Elective,0,3,4,8,0,0,0,0,0,0,1,Home,1
+35,Male,Emergency,1,0,2,13,2,2,1,0,0,0,0,Rehab,0
+76,Female,Urgent,1,2,1,8,1,2,0,0,0,0,1,Home,0
+47,Male,Urgent,1,2,1,11,2,3,1,0,0,0,3,Home Health,0
+28,Male,Elective,2,1,1,12,2,3,0,1,1,0,1,Home,0
+63,Female,Emergency,1,0,1,9,3,0,0,1,0,0,2,Home,0
+64,Male,Urgent,1,2,3,5,5,1,0,1,0,0,2,Home,0
+26,Male,Urgent,1,2,3,4,1,0,1,1,0,0,2,Home,0
+59,Male,Elective,2,1,5,13,0,3,0,1,1,0,4,Home Health,0
+69,Female,Elective,1,1,5,11,4,0,0,0,0,0,3,Home,0
+62,Male,Urgent,0,1,3,10,4,1,1,1,0,1,0,Home,0
+67,Female,Urgent,2,0,3,20,0,6,0,0,0,0,1,Home,0
+28,Male,Emergency,2,2,4,7,0,2,0,0,0,0,1,Home,0
+61,Female,Urgent,1,1,2,13,1,2,1,1,1,1,7,Home,0
+49,Other,Elective,0,1,6,6,3,1,1,1,0,0,4,Home,0
+46,Female,Elective,1,1,3,8,0,2,0,0,0,1,3,Home Health,0
+72,Female,Emergency,3,0,7,20,4,5,1,0,1,0,1,Home Health,1
+83,Male,Emergency,2,1,4,13,1,2,0,1,1,0,1,Home,0
+89,Male,Elective,2,0,3,10,1,0,1,1,0,0,2,Home,1
+80,Female,Emergency,2,0,8,18,2,4,1,1,1,0,0,Home,1
+53,Male,Urgent,2,1,1,8,2,2,0,1,0,0,1,Home,0
+62,Female,Emergency,1,0,5,7,1,1,1,1,0,0,1,Home,0
+70,Male,Elective,0,2,10,10,1,2,0,0,1,0,2,Home,0
+57,Female,Elective,0,1,4,13,2,2,0,1,0,0,3,Home,0
+57,Male,Urgent,0,1,4,8,2,2,0,1,1,1,2,Home Health,0
+71,Female,Emergency,3,0,7,9,3,0,0,0,0,0,0,Home,0
+54,Male,Urgent,3,0,2,12,1,3,1,1,0,0,1,Home,0
+41,Female,Emergency,0,0,3,13,0,2,0,0,1,0,4,Skilled Nursing,0
+47,Female,Emergency,2,3,1,4,1,0,0,0,1,0,2,Home,0
+67,Female,Urgent,1,1,2,10,3,0,0,0,0,0,3,Skilled Nursing,0
+55,Male,Emergency,0,1,6,8,1,1,0,1,1,0,2,Rehab,0
+61,Female,Emergency,2,2,3,6,2,2,0,0,0,1,2,Home,1
+68,Female,Urgent,2,1,2,14,0,4,0,0,0,0,2,Home,0
+48,Female,Elective,2,1,8,12,5,1,0,0,0,0,2,Rehab,0
+69,Female,Elective,2,2,8,18,0,3,1,1,1,0,1,Rehab,0
+62,Male,Urgent,0,1,2,14,1,3,0,1,1,1,1,Home,0
+32,Female,Emergency,2,1,8,8,2,1,0,1,0,0,1,Home,0
+82,Female,Emergency,0,0,6,10,1,1,0,0,1,0,2,Home,0
+45,Male,Elective,1,0,4,11,1,2,0,0,0,0,0,Home,0
+24,Female,Emergency,0,2,11,7,2,0,0,1,1,0,3,Home,0
+35,Female,Urgent,4,0,5,10,3,0,0,0,1,0,4,Home,0
+36,Male,Elective,1,1,2,13,1,3,0,0,1,0,2,Home,1
+56,Male,Urgent,0,0,3,15,2,2,1,1,0,0,4,Home,0
+50,Male,Elective,3,1,1,10,1,2,0,1,0,0,0,Home Health,0
+49,Female,Elective,4,1,6,12,0,2,0,1,0,0,1,Home,1
+67,Male,Elective,4,2,11,6,1,0,0,0,0,0,2,Home Health,1
+61,Female,Emergency,0,3,5,8,0,1,0,1,0,0,4,Home Health,0
+61,Male,Emergency,0,1,4,10,1,2,1,1,0,0,4,Home,1
+63,Female,Emergency,3,0,7,18,1,5,0,1,0,1,3,Skilled Nursing,1
+67,Female,Emergency,1,0,6,11,0,3,0,1,0,0,2,Home,0
+18,Other,Elective,1,0,9,8,2,1,0,0,0,0,0,Home,0
+48,Male,Urgent,1,1,4,11,2,2,1,1,0,0,2,Home,0
+18,Male,Urgent,1,0,5,4,3,0,0,0,0,0,0,Home,0
+56,Female,Emergency,0,1,4,15,2,1,0,0,0,0,0,Home,0
+55,Male,Emergency,0,0,1,10,3,0,0,0,0,0,1,Rehab,1
+75,Male,Elective,3,1,2,9,0,1,0,1,0,0,1,Home,0
+78,Male,Emergency,1,1,2,12,1,1,1,0,1,0,3,Home,0
+59,Female,Emergency,1,1,1,7,1,0,0,1,0,0,0,Skilled Nursing,0
+45,Female,Urgent,3,0,4,7,1,1,0,0,0,0,0,Home,0
+64,Female,Elective,1,0,7,8,2,0,0,1,0,0,1,Home,0
+45,Male,Emergency,0,1,3,7,0,1,1,0,0,0,2,Home,0
+55,Female,Emergency,2,0,1,7,0,0,0,0,0,0,3,Home,0
+74,Female,Urgent,0,3,2,12,3,1,0,0,1,1,2,Home,1
+44,Male,Emergency,4,0,3,17,2,3,0,0,1,0,3,Rehab,0
+70,Male,Emergency,4,1,7,14,0,3,1,1,0,0,1,Home,1
+68,Male,Elective,2,0,4,9,4,2,0,0,0,0,2,Skilled Nursing,0
+37,Female,Emergency,0,0,4,11,2,3,0,1,0,0,3,Home,0
+74,Female,Emergency,2,0,5,7,1,1,1,1,0,0,2,Home,0
+68,Female,Urgent,2,1,8,10,3,3,1,1,1,0,2,Home Health,0
+57,Female,Elective,1,1,11,7,1,1,0,1,1,0,0,Home Health,0
+41,Male,Urgent,2,0,3,6,0,1,0,0,0,0,2,Home,0
+39,Other,Emergency,3,0,4,9,4,3,1,0,0,0,1,Home,0
+45,Female,Urgent,2,2,3,11,2,3,0,0,0,0,2,Home,0
+65,Other,Emergency,2,0,5,8,1,0,1,1,0,0,1,Home,0
+37,Female,Emergency,1,1,1,9,3,0,1,0,0,0,1,Home,0
+63,Male,Emergency,0,0,12,12,1,4,1,0,0,0,2,Rehab,1
+31,Male,Urgent,1,1,6,10,0,2,0,0,0,0,0,Home Health,1
+51,Female,Elective,3,1,5,6,3,1,1,1,0,0,5,Home,0
+57,Female,Elective,1,0,2,13,5,0,0,1,0,0,2,Home,0
+95,Male,Elective,1,3,3,13,0,0,0,1,0,0,4,Home Health,0
+29,Female,Emergency,2,0,1,12,1,4,1,1,0,0,2,Home,0
+83,Male,Urgent,0,1,2,8,2,1,1,1,0,0,3,Home Health,0
+58,Male,Emergency,1,1,8,18,1,3,0,1,0,0,1,Home,0
+63,Female,Urgent,1,2,1,3,3,0,1,0,0,0,4,Rehab,0
+57,Male,Elective,2,1,14,6,1,2,0,0,0,0,3,Rehab,0
+63,Female,Emergency,0,2,9,8,1,2,1,0,0,1,0,Skilled Nursing,0
+52,Male,Elective,1,1,5,11,2,1,0,1,0,0,1,Home,0
+83,Male,Elective,0,1,2,10,4,1,0,1,0,0,2,Home,0
+46,Male,Urgent,1,0,6,7,4,1,0,1,1,0,1,Home,0
+77,Male,Elective,2,1,6,11,0,2,1,1,0,0,1,Home Health,0
+43,Male,Emergency,0,1,2,9,0,3,0,1,0,0,1,Home,0
+54,Male,Elective,3,2,6,5,0,1,0,0,0,0,1,Home Health,0
+35,Female,Emergency,0,0,3,8,2,1,1,1,0,1,0,Home,0
+64,Male,Emergency,0,1,1,14,2,3,1,0,0,0,2,Rehab,1
+82,Female,Elective,2,0,1,3,1,1,1,0,0,1,5,Home,0
+54,Male,Elective,1,0,8,20,0,3,0,1,1,0,3,Home,0
+51,Female,Elective,1,0,3,8,2,0,0,0,0,1,0,Skilled Nursing,0
+34,Female,Emergency,3,1,2,16,2,2,0,0,0,1,1,Rehab,0
+51,Male,Elective,2,0,4,17,2,3,1,1,1,0,1,Rehab,0
+25,Female,Elective,0,2,1,15,1,2,0,0,0,0,3,Rehab,0
+38,Male,Urgent,1,1,4,8,0,1,0,0,0,1,1,Home,0
+59,Male,Emergency,0,1,5,13,2,5,0,0,1,0,4,Home,1
+80,Male,Urgent,0,1,6,11,0,3,0,1,0,0,1,Home Health,0
+95,Female,Elective,0,1,2,9,1,0,0,1,0,0,2,Home,0
+44,Male,Elective,1,1,2,12,1,4,0,0,1,1,1,Skilled Nursing,0
+82,Female,Emergency,0,0,4,8,1,2,0,1,0,0,3,Skilled Nursing,0
+60,Female,Urgent,1,1,2,12,3,3,1,0,0,0,1,Home Health,0
+52,Female,Urgent,1,0,5,8,3,1,0,0,0,0,0,Skilled Nursing,0
+63,Male,Emergency,3,0,4,9,1,0,0,0,0,0,3,Home,0
+56,Female,Emergency,0,0,1,7,1,0,1,1,0,0,4,Home,0
+57,Female,Urgent,0,0,7,11,0,2,0,1,0,0,1,Home,0
+47,Male,Emergency,1,1,2,17,1,2,1,0,0,0,4,Rehab,0
+28,Male,Emergency,2,1,4,9,1,2,0,0,0,0,1,Home Health,0
+26,Female,Urgent,1,1,13,8,1,1,1,0,0,0,0,Home Health,0
+67,Female,Urgent,1,2,2,10,4,2,1,1,1,0,2,Home,0
+50,Male,Emergency,2,2,5,15,2,2,0,1,0,0,1,Rehab,1
+44,Male,Elective,1,1,15,13,1,1,1,1,1,0,1,Home,0
+55,Male,Urgent,0,1,6,5,0,0,0,0,0,0,2,Home,0
+70,Female,Emergency,3,0,8,8,1,0,1,1,0,0,2,Home,0
+58,Male,Emergency,1,1,1,8,0,1,1,1,0,0,4,Home,0
+43,Male,Elective,0,4,10,3,1,0,0,1,0,0,0,Home,0
+78,Female,Urgent,1,2,1,12,1,4,0,1,0,1,3,Home,0
+85,Male,Elective,1,1,6,18,2,2,0,0,0,0,4,Home,1
+64,Female,Elective,0,0,4,13,2,2,0,0,1,0,2,Home Health,0
+73,Female,Emergency,4,0,3,4,1,0,0,1,0,0,1,Home,0
+79,Female,Emergency,1,1,3,6,4,0,0,1,0,0,0,Home Health,0
+76,Female,Urgent,1,1,6,13,1,2,0,1,1,1,2,Rehab,0
+67,Male,Emergency,1,4,2,6,0,0,0,1,0,0,1,Home,1
+66,Male,Emergency,3,0,3,9,1,2,0,1,0,0,2,Home,0
+65,Male,Emergency,1,1,6,12,0,0,1,0,0,0,1,Home,1
+34,Female,Elective,1,0,8,6,3,1,1,0,0,0,3,Home,0
+68,Female,Emergency,0,0,4,7,2,1,1,0,1,0,2,Home,0
+29,Female,Elective,1,1,11,18,1,5,0,0,1,0,0,Home,0
+40,Male,Urgent,1,0,4,17,2,4,0,0,0,0,1,Rehab,0
+80,Male,Urgent,3,1,4,10,3,2,0,1,1,0,3,Rehab,1
+71,Female,Emergency,1,0,19,7,5,2,1,1,0,1,4,Home,0
+83,Female,Elective,0,0,5,11,4,4,0,1,1,0,4,Home Health,0
+50,Female,Elective,0,0,13,16,2,2,0,0,1,0,1,Skilled Nursing,0
+33,Male,Urgent,1,1,18,11,4,1,0,1,0,0,3,Home,1
+50,Male,Emergency,1,0,1,9,2,0,0,1,0,0,1,Skilled Nursing,1
+57,Female,Urgent,1,0,2,11,0,3,1,1,1,0,2,Skilled Nursing,0
+57,Male,Elective,0,3,1,14,3,3,0,0,0,0,3,Home,0
+77,Female,Emergency,1,1,6,7,4,0,0,0,0,0,1,Home Health,0
+48,Male,Elective,1,0,7,12,1,2,0,0,0,0,5,Rehab,0
+62,Male,Elective,1,1,3,8,7,1,0,1,0,0,2,Home,0
+36,Other,Elective,0,1,1,13,0,5,0,0,0,0,0,Home,0
+64,Male,Urgent,0,0,5,3,1,0,0,1,0,0,0,Skilled Nursing,0
+55,Female,Emergency,1,1,1,10,0,2,1,1,0,0,3,Home,0
+41,Female,Emergency,1,0,3,8,2,1,0,1,1,1,3,Home Health,0
+51,Female,Elective,1,2,7,15,3,3,0,0,0,1,1,Skilled Nursing,0
+52,Male,Urgent,2,0,4,4,2,0,0,0,1,1,2,Home,0
+50,Female,Emergency,0,0,8,6,2,0,1,0,1,0,1,Home,0
+89,Male,Elective,3,0,3,11,2,1,0,1,0,0,2,Home,0
+53,Female,Elective,1,0,2,22,0,5,1,0,0,0,0,Home Health,0
+50,Male,Emergency,0,0,2,4,0,0,0,0,0,0,2,Home,0
+18,Male,Urgent,2,3,7,9,2,1,0,0,1,0,1,Home,1
+38,Other,Elective,1,3,4,13,2,2,0,0,0,0,2,Home,0
+50,Male,Emergency,1,2,2,4,1,1,0,1,0,0,1,Home,0
+42,Male,Emergency,0,0,5,11,1,1,0,0,0,0,2,Home Health,0
+81,Male,Elective,2,0,1,16,0,4,0,1,0,0,1,Home,0
+52,Male,Elective,0,1,4,6,1,0,0,0,0,0,2,Home Health,0
+79,Male,Elective,4,0,5,8,2,0,0,1,0,1,1,Home,1
+56,Female,Emergency,4,0,5,5,1,0,0,0,0,1,3,Home,0
+56,Male,Elective,0,0,11,5,3,0,1,1,0,0,4,Home Health,0
+53,Male,Urgent,1,1,3,9,1,2,1,1,0,1,2,Skilled Nursing,0
+55,Female,Urgent,0,0,5,10,2,0,1,1,0,0,0,Home Health,0
+88,Male,Emergency,2,0,5,5,3,0,0,1,1,0,0,Rehab,1
+18,Male,Emergency,4,0,4,7,2,1,0,1,0,0,1,Skilled Nursing,0
+18,Male,Urgent,1,2,1,4,1,0,1,0,0,0,2,Home Health,0
+45,Female,Elective,0,1,7,6,0,2,1,0,1,1,4,Home,0
+55,Female,Emergency,0,3,1,6,2,0,0,0,0,0,2,Home,0
+68,Male,Elective,5,3,1,9,2,1,1,0,1,0,3,Rehab,0
+64,Male,Emergency,3,1,3,17,2,2,0,0,0,0,1,Skilled Nursing,0
+48,Female,Emergency,0,0,1,7,1,2,0,0,0,0,1,Home,0
+74,Male,Emergency,1,1,4,9,4,1,0,0,1,0,3,Skilled Nursing,0
+75,Male,Emergency,1,0,9,8,0,1,1,1,0,0,1,Skilled Nursing,0
+58,Female,Urgent,0,3,14,7,2,1,1,1,0,0,3,Home,0
+73,Male,Elective,0,2,4,7,3,1,1,0,0,1,1,Home,1
+60,Male,Urgent,3,0,5,9,0,2,0,1,1,0,5,Skilled Nursing,1
+44,Male,Emergency,0,1,4,6,1,1,0,0,0,0,3,Home Health,1
+68,Female,Emergency,1,0,4,14,3,3,0,1,0,0,4,Home,1
+57,Male,Urgent,0,1,4,12,2,2,0,1,0,0,1,Home,0
+55,Female,Elective,3,0,12,11,4,2,0,0,1,0,1,Home Health,1
+83,Male,Emergency,1,1,1,15,1,1,0,1,0,0,0,Home,0
+18,Male,Emergency,0,1,7,3,1,0,1,0,0,0,2,Home Health,1
+28,Male,Elective,1,1,2,16,2,2,0,1,1,0,2,Home,0
+32,Male,Urgent,2,1,3,7,1,1,0,0,0,0,1,Rehab,0
+48,Female,Urgent,0,0,1,16,0,3,0,1,0,0,1,Home,0
+50,Female,Emergency,0,1,1,13,0,2,0,0,0,0,3,Home,0
+26,Female,Emergency,0,1,8,6,0,0,0,0,0,0,4,Home,0
+36,Male,Elective,3,0,2,15,2,2,0,0,1,0,2,Home,0
+39,Male,Urgent,1,0,4,6,0,1,1,1,0,1,4,Rehab,0
+95,Female,Urgent,1,1,6,10,1,3,1,1,0,0,2,Home,0
+89,Male,Elective,2,0,11,4,3,1,1,1,1,1,0,Skilled Nursing,1
+47,Male,Elective,0,1,1,16,0,5,1,1,0,0,7,Home,0
+48,Female,Emergency,0,3,11,7,0,0,1,0,1,0,2,Home,0
+33,Female,Elective,1,0,5,8,3,2,0,1,0,0,2,Home,0
+19,Female,Urgent,0,2,5,17,2,5,0,0,0,0,1,Skilled Nursing,0
+53,Male,Emergency,0,2,3,10,2,2,0,1,0,0,1,Home,0
+36,Other,Urgent,2,0,3,7,0,0,0,0,0,0,2,Home,0
+53,Female,Urgent,1,2,1,15,3,3,0,1,0,0,3,Home,0
+25,Female,Elective,1,0,9,12,1,2,0,1,0,0,3,Home Health,0
+41,Male,Elective,0,0,1,7,2,1,0,0,0,0,2,Rehab,0
+58,Female,Emergency,1,0,2,12,3,2,0,1,1,1,1,Rehab,0
+62,Female,Elective,0,0,8,8,1,1,1,1,0,0,3,Home Health,0
+63,Female,Urgent,2,1,4,10,3,3,0,0,0,0,4,Home,0
+30,Male,Elective,1,0,2,6,1,1,0,1,0,0,1,Home,0
+71,Female,Emergency,0,1,7,16,0,2,0,0,0,0,1,Home,1
+40,Male,Elective,0,0,3,15,1,3,1,1,0,0,1,Home,0
+67,Female,Elective,3,1,2,11,1,4,0,1,0,0,1,Rehab,0
+55,Male,Urgent,0,1,1,12,2,2,0,0,0,0,0,Home,0
+29,Male,Emergency,2,1,3,9,0,2,0,0,0,0,1,Home,0
+49,Female,Urgent,1,0,3,6,1,1,0,0,0,0,2,Home,0
+62,Female,Emergency,3,1,6,6,0,0,1,1,0,0,3,Home,0
+67,Male,Urgent,1,1,2,7,2,1,0,0,1,0,1,Skilled Nursing,0
+52,Male,Emergency,1,2,9,10,0,2,1,1,0,0,2,Home Health,1
+84,Male,Emergency,0,0,8,14,0,3,1,0,0,1,3,Home,1
+74,Female,Elective,1,1,8,10,3,2,0,1,0,0,2,Home,1
+50,Male,Urgent,2,0,5,13,3,2,1,0,0,0,0,Rehab,0
+69,Male,Elective,1,1,7,12,1,2,0,0,0,1,0,Skilled Nursing,0
+92,Female,Emergency,1,0,6,15,0,4,1,1,0,1,4,Rehab,1
+92,Female,Emergency,0,1,8,10,2,2,1,1,0,1,4,Home,0
+32,Female,Elective,1,0,8,9,0,2,0,0,0,1,5,Home,0
+37,Female,Urgent,1,2,7,8,1,2,0,1,0,0,2,Rehab,0
+83,Male,Emergency,1,0,7,18,4,2,0,1,1,0,2,Rehab,0
+35,Female,Elective,0,1,6,19,0,5,0,1,1,0,4,Home,0
+30,Male,Emergency,1,1,7,10,1,0,0,0,0,0,3,Home,0
+46,Female,Elective,0,2,4,15,0,2,0,1,0,0,2,Rehab,0
+63,Female,Emergency,2,0,2,11,2,2,0,0,1,0,2,Home,0
+53,Male,Emergency,1,0,2,9,4,2,1,0,0,0,1,Home,0
+43,Female,Elective,1,0,1,11,0,1,0,0,1,0,2,Home,0
+42,Male,Emergency,0,0,2,12,2,3,0,0,0,0,2,Home,1
+41,Male,Elective,1,1,8,6,3,0,0,1,1,0,4,Home,0
+38,Male,Urgent,0,0,10,10,3,0,0,0,0,0,3,Rehab,0
+95,Female,Emergency,0,2,6,8,0,1,1,1,0,0,5,Home Health,1
+61,Male,Urgent,2,2,5,11,0,2,0,1,0,0,1,Home,0
+72,Male,Emergency,1,1,1,7,2,2,1,1,0,0,0,Rehab,1
+46,Male,Emergency,4,0,4,8,3,1,1,1,0,0,2,Home,0
+51,Female,Emergency,0,1,2,11,0,2,0,1,0,0,1,Rehab,0
+41,Male,Urgent,1,2,2,7,1,1,0,0,0,0,2,Home,0
+18,Female,Urgent,1,1,4,5,2,1,1,0,0,0,3,Home,0
+29,Male,Emergency,0,0,6,7,5,0,0,1,0,0,2,Skilled Nursing,0
+21,Male,Emergency,3,1,4,9,4,0,0,1,0,0,0,Skilled Nursing,0
+18,Male,Urgent,3,1,15,11,1,2,0,0,1,0,3,Home Health,0
+32,Male,Urgent,1,1,5,7,2,2,0,0,0,0,2,Home,0
+80,Female,Elective,2,0,1,7,3,0,0,1,0,0,2,Home,0
+54,Female,Emergency,1,1,12,10,1,1,0,1,0,0,5,Home,1
+80,Female,Emergency,2,0,4,11,1,2,1,1,0,0,2,Home Health,0
+63,Male,Urgent,1,1,10,8,4,1,0,1,1,0,4,Home,0
+70,Female,Urgent,1,0,1,11,5,2,1,0,0,0,1,Home,1
+38,Male,Emergency,2,1,2,9,3,1,0,0,0,0,0,Home,0
+65,Female,Emergency,0,2,2,11,0,4,1,1,0,1,2,Home,0
+69,Female,Elective,2,0,8,12,1,2,0,1,0,0,2,Home,0
+44,Female,Emergency,3,0,9,16,4,4,1,0,1,0,0,Skilled Nursing,0
+66,Female,Urgent,0,0,6,15,1,1,1,0,0,0,2,Home Health,0
+66,Male,Elective,1,1,5,8,1,0,0,1,0,0,2,Home,0
+45,Female,Urgent,2,1,1,5,1,1,0,1,0,0,4,Home,0
+34,Male,Emergency,2,1,2,8,1,2,0,1,0,1,1,Home,0
+33,Male,Elective,1,0,3,12,0,1,0,1,0,0,3,Rehab,0
+57,Male,Urgent,0,2,1,9,1,1,1,0,0,0,2,Home,0
+61,Male,Emergency,0,2,4,9,1,2,1,1,0,0,4,Home,0
+40,Male,Emergency,1,1,6,9,1,1,0,0,0,0,4,Home,0
+56,Male,Elective,0,1,7,8,3,1,1,1,0,0,1,Home,0
+66,Female,Elective,0,0,6,6,2,0,0,0,0,0,2,Home,0
+67,Male,Elective,1,0,3,8,0,1,0,0,0,1,2,Home,0
+84,Male,Emergency,1,2,3,9,2,4,1,0,0,1,3,Home,1
+79,Female,Emergency,1,0,3,10,0,1,0,0,1,0,0,Home,0
+36,Male,Urgent,0,0,4,15,1,2,1,0,0,1,2,Home Health,0
+87,Female,Elective,2,0,2,14,1,3,1,1,0,0,3,Rehab,1
+45,Male,Elective,1,1,3,9,1,1,1,1,0,0,0,Home,0
+75,Female,Emergency,0,2,2,15,2,4,1,1,0,1,1,Skilled Nursing,0
+56,Female,Elective,1,3,11,8,3,1,1,0,0,0,1,Home,0
+47,Female,Emergency,1,0,8,7,3,0,0,0,0,0,3,Home,0
+21,Male,Emergency,1,0,6,8,1,1,0,0,0,0,3,Skilled Nursing,0
+52,Female,Emergency,1,1,2,3,1,0,1,0,0,0,2,Home,0
+25,Male,Urgent,3,2,7,14,2,3,0,0,0,0,1,Home,1
+73,Male,Emergency,1,0,2,8,2,1,1,0,0,0,2,Rehab,1
+84,Male,Urgent,1,0,7,17,1,3,0,1,0,1,1,Home,1
+40,Male,Emergency,3,1,3,4,1,0,0,1,0,0,2,Rehab,0
+61,Female,Emergency,0,0,9,12,1,1,0,1,0,0,4,Home,0
+41,Male,Elective,1,2,1,5,3,0,0,1,0,0,1,Home,0
+43,Male,Elective,0,1,7,11,0,0,1,0,0,0,2,Home Health,0
+70,Female,Urgent,3,2,9,9,5,1,0,0,0,0,3,Home,0
+54,Female,Emergency,1,0,3,11,0,3,0,1,0,0,1,Home,0
+88,Female,Elective,1,0,3,8,2,1,0,1,1,0,2,Home,0
+46,Female,Emergency,3,2,4,11,3,1,0,0,0,0,0,Home,0
+74,Female,Emergency,1,2,6,7,2,1,0,1,1,0,1,Home,0
+57,Male,Emergency,1,1,3,12,2,1,0,0,0,0,2,Home,0
+70,Female,Emergency,0,0,2,5,1,2,0,1,1,0,3,Rehab,0
+47,Female,Elective,2,2,12,9,2,1,0,1,1,0,1,Home Health,1
+54,Female,Emergency,0,1,3,9,1,1,0,1,0,1,1,Home,0
+53,Male,Urgent,1,0,4,15,1,4,0,1,0,0,3,Rehab,0
+39,Male,Elective,0,1,3,8,1,1,0,0,0,1,1,Rehab,0
+68,Male,Urgent,1,1,6,10,3,1,0,1,0,0,1,Rehab,0
+67,Female,Emergency,1,0,2,8,1,1,0,0,0,0,1,Skilled Nursing,0
+66,Female,Urgent,0,1,4,12,1,3,1,1,1,0,4,Rehab,0
+84,Male,Urgent,1,0,8,4,0,0,0,0,0,0,1,Home Health,0
+83,Male,Urgent,2,1,7,13,4,3,1,1,0,0,3,Home Health,1
+48,Male,Emergency,1,1,3,5,2,0,0,1,0,0,2,Home,0
+62,Male,Emergency,1,0,4,8,0,2,0,1,0,1,0,Home,0
+43,Female,Elective,2,2,2,7,2,1,0,0,1,0,1,Home Health,0
+55,Female,Emergency,2,2,4,7,3,1,0,1,0,0,3,Home,0
+44,Male,Emergency,4,0,14,9,2,2,1,1,1,0,4,Home,0
+86,Female,Urgent,3,1,7,16,1,3,0,0,0,0,2,Home,0
+62,Female,Emergency,1,2,2,6,1,1,0,0,0,0,4,Home Health,1
+51,Female,Elective,1,2,1,15,1,2,1,0,0,0,1,Home Health,0
+78,Male,Urgent,0,2,2,9,4,1,0,1,1,0,1,Home,0
+18,Other,Elective,1,2,1,10,1,0,0,0,0,0,2,Home,0
+18,Male,Elective,2,2,4,5,2,1,0,0,0,0,2,Home,0
+70,Female,Emergency,1,1,8,8,2,0,0,1,0,0,3,Home Health,0
+56,Male,Urgent,2,0,4,7,1,1,0,0,0,0,3,Home,0
+60,Male,Urgent,2,0,2,12,3,2,0,1,1,0,2,Home,0
+30,Female,Emergency,2,1,3,10,2,1,0,0,0,0,4,Rehab,0
+55,Male,Urgent,0,0,6,8,0,1,0,1,1,1,3,Home,0
+93,Female,Elective,2,1,5,10,2,1,1,1,0,0,4,Home,1
+71,Female,Emergency,1,0,2,14,3,1,0,1,0,0,2,Home,0
+58,Female,Elective,2,0,7,9,2,3,1,1,0,0,1,Home,0
+47,Female,Emergency,0,2,2,10,0,1,1,1,0,0,4,Home,0
+48,Female,Emergency,2,0,4,12,1,2,1,1,1,0,1,Home,0
+18,Female,Elective,2,1,3,12,4,1,0,0,0,0,3,Home,0
+60,Female,Emergency,1,0,3,10,1,0,0,1,0,0,2,Skilled Nursing,0
+71,Female,Elective,0,0,2,6,2,1,0,1,0,0,2,Home Health,0
+25,Female,Urgent,4,0,4,7,4,1,0,0,0,0,2,Home,0
+42,Male,Elective,0,0,2,12,0,1,1,1,0,0,4,Skilled Nursing,0
+33,Female,Urgent,3,0,3,12,1,0,0,1,0,0,3,Home Health,1
+37,Female,Emergency,4,2,3,8,1,1,0,0,0,1,0,Skilled Nursing,1
+56,Male,Elective,0,0,2,12,2,3,1,0,0,0,4,Home Health,0
+18,Female,Elective,1,1,9,10,0,3,0,0,0,0,2,Home Health,0
+67,Female,Emergency,2,1,3,12,2,2,1,1,1,0,4,Home,1
+69,Female,Emergency,1,1,3,9,2,1,1,0,1,0,1,Home,0
+50,Female,Emergency,1,2,4,16,0,3,0,1,0,0,1,Home,0
+18,Female,Emergency,2,3,1,4,2,0,0,0,0,1,1,Rehab,0
+36,Male,Emergency,0,0,1,9,1,1,1,0,0,0,2,Home,0
+78,Female,Elective,3,2,3,10,1,2,1,0,0,0,1,Home,1
+18,Male,Elective,2,0,1,14,4,3,0,1,0,1,0,Home,0
+48,Male,Urgent,0,1,5,5,3,0,0,0,0,0,0,Home,0
+33,Female,Urgent,0,0,5,10,1,2,0,0,0,0,4,Home,0
+70,Male,Emergency,1,0,5,8,2,1,0,1,0,0,3,Home Health,1
+42,Female,Emergency,2,0,7,8,0,1,0,0,0,0,3,Skilled Nursing,1
+63,Male,Urgent,2,1,3,4,2,1,0,1,1,0,2,Home Health,1
+66,Female,Emergency,1,0,10,10,2,2,1,1,1,0,3,Home,0
+90,Male,Emergency,0,1,5,13,1,3,0,1,0,0,2,Home,0
+51,Male,Emergency,1,0,9,10,1,3,1,0,0,0,6,Rehab,0
+62,Female,Urgent,0,0,6,12,2,2,1,0,0,0,1,Home,0
+27,Female,Elective,1,0,3,19,1,4,1,0,0,0,1,Home,0
+78,Female,Elective,0,1,5,10,3,1,0,0,0,0,0,Home,0
+41,Male,Emergency,3,0,6,10,1,2,1,1,0,0,2,Home,0
+44,Male,Urgent,2,0,1,12,1,2,1,1,0,0,4,Home Health,0
+55,Female,Urgent,0,0,1,7,1,1,0,0,0,0,1,Skilled Nursing,0
+25,Male,Emergency,0,0,11,17,0,5,1,1,1,0,2,Home,0
+59,Male,Emergency,1,0,6,9,1,2,0,1,0,0,1,Home,0
+73,Female,Elective,2,0,8,8,2,0,1,1,0,0,3,Home,0
+61,Male,Emergency,1,0,3,16,1,3,0,0,0,1,1,Rehab,1
+25,Female,Elective,0,1,9,13,1,3,1,0,0,0,2,Rehab,0
+53,Male,Emergency,3,0,3,9,2,0,1,0,0,0,1,Home,1
+69,Male,Elective,0,1,6,11,2,3,1,1,0,0,4,Home Health,1
+19,Male,Elective,1,1,10,11,0,0,0,0,0,0,1,Home,0
+35,Female,Emergency,2,2,6,15,0,2,0,1,0,0,1,Home,0
+72,Female,Elective,2,0,2,9,2,0,0,0,1,0,2,Home,0
+60,Female,Urgent,0,2,4,5,1,0,1,0,0,0,4,Home Health,0
+63,Female,Emergency,0,1,5,16,1,4,0,1,0,1,4,Home,0
+90,Male,Emergency,0,1,6,6,1,1,0,1,0,0,2,Home,0
+64,Female,Urgent,1,1,9,13,1,3,0,1,0,0,2,Home,0
+67,Female,Urgent,0,1,6,9,1,1,1,1,0,0,2,Home,1
+95,Male,Emergency,1,4,4,18,0,3,0,1,0,1,1,Home,1
+51,Female,Elective,0,1,3,12,3,3,1,1,0,0,6,Skilled Nursing,0
+40,Female,Elective,2,2,3,12,0,1,0,0,0,0,1,Home,1
+63,Male,Urgent,1,1,3,10,3,1,1,0,0,0,5,Home,0
+63,Male,Urgent,2,2,3,14,2,3,1,0,0,0,2,Rehab,1
+45,Female,Elective,3,0,8,8,0,2,1,0,0,0,0,Home,0
+35,Male,Emergency,0,2,4,4,0,0,0,0,1,0,2,Home,0
+95,Male,Emergency,2,1,3,12,3,1,0,0,0,0,3,Home Health,0
+61,Female,Emergency,1,1,4,10,0,0,1,0,0,0,1,Home,0
+41,Female,Emergency,0,2,3,12,0,2,0,0,0,0,2,Home,0
+72,Male,Emergency,1,0,1,8,1,2,0,0,1,0,2,Skilled Nursing,0
+53,Male,Emergency,2,1,6,16,3,1,0,0,1,0,1,Home,0
+50,Male,Emergency,2,2,8,8,3,0,1,0,0,0,1,Home,1
+66,Female,Emergency,0,0,7,8,0,2,0,1,0,0,1,Home,1
+30,Male,Elective,2,2,7,12,3,4,0,0,0,0,4,Home,1
+62,Male,Elective,2,0,2,15,1,4,1,1,0,0,2,Home,0
+91,Male,Emergency,3,1,9,12,1,3,1,0,0,0,0,Home,0
+64,Male,Emergency,3,1,3,13,1,2,0,0,0,0,0,Home,0
+48,Male,Emergency,0,0,1,7,1,0,0,1,0,0,2,Home Health,0
+45,Male,Emergency,2,2,1,10,0,2,0,0,0,0,2,Home Health,0
+47,Male,Urgent,1,0,5,11,1,2,0,0,0,0,1,Home,0
+50,Female,Elective,2,0,9,15,1,1,0,1,0,0,2,Home Health,0
+48,Female,Emergency,2,0,9,9,3,2,1,0,0,0,1,Home,0
+72,Male,Elective,1,1,4,11,1,1,0,1,1,0,2,Home,0
+22,Male,Elective,1,1,8,9,2,0,0,0,1,0,3,Skilled Nursing,0
+71,Male,Emergency,2,1,14,12,2,1,0,1,0,0,5,Rehab,1
+48,Male,Urgent,1,1,3,15,5,3,0,0,0,0,4,Skilled Nursing,0
+62,Male,Emergency,1,0,6,14,1,3,0,1,1,0,1,Home,0
+34,Female,Urgent,1,1,9,1,2,0,0,0,0,0,2,Home,0
+80,Female,Emergency,1,2,1,18,0,4,0,1,0,0,3,Rehab,0
+79,Female,Emergency,3,2,2,15,1,2,0,0,1,0,3,Rehab,1
+73,Male,Emergency,1,0,10,9,0,0,0,0,0,0,2,Skilled Nursing,0
+26,Female,Elective,2,0,8,12,0,3,1,0,0,0,4,Skilled Nursing,1
+71,Female,Emergency,0,1,2,11,0,0,0,0,1,1,3,Home,0
+63,Female,Elective,0,1,2,12,0,3,0,0,0,0,3,Home,0
+24,Female,Emergency,1,1,2,13,2,3,0,1,0,0,0,Home,0
+55,Female,Emergency,2,1,5,8,1,1,1,0,0,0,2,Home,0
+62,Female,Emergency,0,0,2,9,3,1,1,1,0,0,2,Home,0
+66,Male,Elective,1,0,2,10,4,1,0,1,0,0,1,Skilled Nursing,0
+58,Female,Elective,1,1,2,7,1,2,1,0,0,0,1,Home,0
+61,Male,Emergency,0,1,4,9,1,1,1,1,0,0,2,Home,0
+83,Female,Elective,2,1,1,16,2,3,1,0,1,1,1,Home,1
+78,Female,Elective,0,0,6,8,2,1,1,1,1,0,1,Home,0
+18,Female,Emergency,1,0,9,13,0,3,0,0,0,0,3,Home,0
+49,Female,Emergency,0,0,5,13,1,1,0,0,0,0,3,Home,1
+52,Male,Urgent,2,2,8,13,1,2,1,0,0,0,0,Home,1
+22,Female,Emergency,1,2,4,7,1,1,0,1,1,1,0,Home Health,0
+57,Female,Emergency,0,2,2,10,6,2,0,0,0,0,1,Home Health,0
+79,Female,Elective,1,1,3,9,0,0,1,1,1,0,3,Home,0
+34,Female,Elective,2,3,1,10,3,1,1,1,1,1,4,Home,1
+61,Female,Emergency,2,1,3,16,1,5,0,1,1,0,1,Home,0
+38,Male,Emergency,1,1,3,11,2,3,0,0,0,0,2,Home,0
+42,Female,Emergency,2,1,4,14,0,3,1,0,1,0,1,Rehab,0
+83,Female,Urgent,1,0,8,16,2,4,0,0,0,1,2,Skilled Nursing,0
+45,Male,Emergency,1,0,10,15,1,4,0,0,1,0,2,Home,0
+64,Male,Emergency,0,0,5,8,1,1,1,1,0,1,2,Home Health,1
+19,Female,Urgent,2,1,2,9,1,1,0,0,0,0,3,Rehab,0
+90,Female,Emergency,1,3,2,8,3,1,0,1,1,0,2,Home Health,1
+66,Female,Urgent,1,1,3,8,1,0,0,1,0,0,2,Home,0
+52,Male,Emergency,0,0,2,6,1,0,1,0,0,0,4,Home,0
+66,Male,Urgent,2,2,5,14,2,2,1,1,0,0,1,Home,0
+28,Female,Emergency,1,1,2,7,2,0,0,1,0,0,2,Home,0
+77,Female,Emergency,3,1,10,7,0,0,1,0,0,0,1,Home,1
+49,Male,Emergency,2,1,7,5,0,0,1,1,0,0,1,Home Health,0
+51,Male,Elective,1,1,8,11,1,2,1,0,0,0,1,Skilled Nursing,0
+46,Male,Emergency,5,0,2,10,2,1,1,0,0,0,2,Home Health,1
+44,Male,Emergency,0,0,2,8,0,2,1,0,1,0,1,Skilled Nursing,0
+68,Male,Urgent,1,0,2,5,1,0,0,0,0,0,1,Home,0
+60,Female,Urgent,0,2,4,9,3,1,1,0,0,0,3,Home,0
+67,Male,Urgent,3,2,4,7,1,0,1,1,0,0,1,Rehab,0
+55,Male,Urgent,2,1,9,8,3,2,1,1,0,1,2,Rehab,0
+65,Female,Urgent,2,1,10,10,3,1,0,1,0,1,0,Rehab,0
+47,Male,Emergency,0,0,4,13,1,2,0,0,0,0,2,Home,0
+95,Male,Urgent,0,2,1,16,2,4,1,1,0,0,0,Home,0
+25,Female,Emergency,1,1,3,8,3,2,0,0,0,1,4,Home,0
+79,Male,Urgent,0,1,18,6,3,1,0,1,0,0,5,Home,0
+81,Female,Emergency,0,2,1,13,1,2,1,1,0,0,5,Skilled Nursing,0
+39,Male,Urgent,0,0,5,6,0,0,0,0,0,0,0,Home,0
+95,Female,Elective,1,0,2,13,1,3,1,1,0,0,1,Home,0
+74,Male,Elective,1,1,13,7,4,0,0,0,0,0,4,Home Health,0
+73,Female,Elective,0,1,5,8,2,1,0,0,0,0,0,Home,0
+56,Female,Emergency,0,1,2,9,3,0,0,1,0,0,4,Home,0
+51,Male,Urgent,1,1,3,15,1,2,1,0,0,0,1,Home,0
+51,Female,Emergency,1,3,1,7,3,1,1,1,0,0,1,Home Health,0
+62,Female,Emergency,1,3,5,13,1,2,1,1,0,0,2,Home,1
+82,Female,Urgent,2,0,5,6,2,2,0,1,1,0,3,Home,0
+58,Male,Elective,0,1,1,13,4,2,1,1,0,0,1,Skilled Nursing,0
+38,Male,Emergency,1,0,6,11,2,2,0,0,0,0,0,Home,0
+71,Male,Emergency,0,0,10,14,4,3,1,1,0,0,0,Home Health,0
+73,Female,Elective,1,1,2,4,1,1,0,1,1,0,3,Skilled Nursing,0
+67,Male,Urgent,3,2,6,7,2,0,0,1,1,0,2,Home,0
+69,Female,Urgent,2,0,6,11,2,1,0,1,0,0,2,Home,0
+50,Female,Urgent,3,1,4,9,1,1,0,0,0,0,3,Home,0
+37,Male,Urgent,0,1,5,8,2,0,0,0,0,0,2,Home,0
+39,Female,Emergency,2,0,3,11,2,2,0,1,0,0,4,Home,0
+24,Male,Emergency,0,1,1,12,1,1,0,0,0,0,0,Home,0
+60,Male,Urgent,1,1,5,0,2,0,1,1,0,1,1,Home Health,0
+53,Male,Elective,1,2,7,9,0,3,1,0,0,0,2,Home,0
+47,Female,Elective,0,1,2,12,1,2,0,1,0,0,6,Home,0
+18,Female,Emergency,0,2,2,6,3,0,0,0,0,0,2,Skilled Nursing,0
+31,Male,Emergency,0,2,2,6,2,0,1,0,0,0,2,Home Health,0
+76,Male,Elective,1,1,5,9,1,2,0,0,0,0,3,Home,0
+42,Female,Urgent,3,0,5,9,4,0,0,1,0,0,4,Home Health,0
+62,Male,Elective,1,2,2,6,2,0,0,1,0,0,4,Skilled Nursing,0
+29,Female,Emergency,3,1,4,16,3,4,1,1,1,0,1,Home,0
+82,Male,Urgent,1,1,4,12,2,2,0,0,0,0,0,Home,0
+52,Other,Elective,0,1,5,16,2,2,1,1,0,0,3,Rehab,0
+61,Female,Urgent,1,0,3,11,1,3,0,1,1,0,1,Rehab,1
+95,Female,Emergency,2,3,8,8,2,0,0,1,0,1,3,Rehab,0
+84,Male,Elective,0,1,5,6,5,1,0,1,0,0,2,Home,1
+49,Female,Emergency,2,0,8,9,1,1,0,1,0,0,1,Rehab,0
+44,Female,Emergency,1,2,5,12,1,3,0,0,0,0,1,Home Health,0
+49,Female,Emergency,1,2,5,14,0,3,1,0,1,1,5,Home,0
+65,Male,Urgent,2,4,1,5,4,0,1,1,0,0,2,Home,0
+53,Female,Urgent,2,0,5,9,2,2,0,1,0,1,2,Home,0
+47,Female,Elective,2,0,4,10,3,1,0,1,1,0,6,Home,0
+83,Male,Urgent,2,1,9,7,3,1,1,1,0,0,6,Home,0
+53,Female,Elective,1,1,8,4,2,0,1,0,0,0,0,Home,1
+95,Female,Elective,1,2,9,11,1,3,1,1,0,0,2,Home,0
+57,Female,Emergency,3,1,2,8,1,0,0,0,0,1,0,Rehab,0
+89,Male,Elective,1,1,4,9,4,1,1,1,0,0,1,Home,0
+62,Female,Urgent,2,2,10,13,0,3,0,1,0,0,2,Home,1
+73,Female,Emergency,2,0,2,20,1,5,0,0,0,0,5,Skilled Nursing,0
+41,Female,Emergency,1,1,9,11,2,3,0,1,0,0,6,Home,0
+39,Male,Elective,0,1,8,15,2,1,1,1,0,0,1,Home Health,0
+64,Male,Urgent,2,4,4,8,1,1,0,1,0,0,3,Home,0
+74,Male,Urgent,0,3,12,8,1,1,1,1,0,0,1,Home Health,1
+56,Female,Emergency,1,0,8,6,1,2,0,1,0,0,3,Home,0
+31,Female,Elective,3,2,1,8,3,0,1,0,0,0,0,Rehab,1
+29,Female,Urgent,2,1,10,11,0,1,0,0,0,0,2,Home,0
+28,Female,Emergency,1,1,4,10,2,1,0,1,0,0,5,Home,0
+21,Male,Emergency,1,0,5,13,2,4,0,1,0,1,3,Home,0
+57,Female,Elective,1,0,5,11,1,2,0,0,0,1,1,Home,0
+76,Male,Emergency,0,0,6,17,2,1,0,0,0,0,2,Skilled Nursing,0
+55,Male,Elective,0,1,10,9,1,2,1,0,0,0,2,Home,0
+18,Female,Emergency,3,1,5,9,2,2,0,0,0,0,2,Rehab,0
+51,Male,Urgent,2,2,4,7,1,0,0,0,0,0,2,Home,0
+52,Male,Emergency,1,0,2,18,2,4,1,1,0,0,1,Home,0
+95,Male,Urgent,2,5,3,9,1,2,0,1,1,0,5,Home,0
+27,Male,Emergency,1,1,8,9,0,2,0,1,1,0,1,Home,1
+48,Female,Elective,0,2,9,5,1,0,1,0,0,0,1,Rehab,0
+87,Male,Emergency,0,0,3,4,3,0,0,1,0,0,1,Skilled Nursing,0
+64,Male,Elective,0,0,7,12,1,3,0,1,0,0,2,Home Health,0
+66,Female,Elective,0,0,3,13,2,3,0,1,0,0,0,Home Health,0
+57,Female,Urgent,2,2,1,16,1,4,1,1,0,0,1,Home,0
+61,Female,Elective,1,1,1,11,0,1,0,1,0,0,2,Home,0
+70,Female,Urgent,0,1,9,15,2,4,0,1,1,0,4,Home,0
+40,Male,Emergency,3,1,1,16,1,3,0,0,0,0,3,Home Health,0
+72,Male,Urgent,2,2,7,8,2,0,1,1,1,0,0,Home Health,0
+29,Female,Emergency,0,1,5,11,0,2,0,1,0,0,2,Home Health,0
+61,Male,Elective,0,1,9,13,1,2,0,0,0,0,2,Rehab,0
+58,Female,Elective,3,2,5,16,1,2,0,1,0,0,0,Home,0
+43,Male,Emergency,2,1,6,6,0,0,0,1,0,0,1,Skilled Nursing,0
+55,Male,Emergency,2,2,5,8,2,1,0,0,0,0,1,Home Health,1
+43,Male,Emergency,1,2,5,9,2,0,0,1,0,0,4,Home,0
+35,Male,Urgent,2,2,4,11,3,2,0,1,1,0,5,Home,0
+48,Female,Urgent,1,0,6,12,2,2,0,1,0,0,5,Home Health,0
+34,Female,Emergency,1,0,3,17,2,3,0,0,0,0,3,Home,0
+61,Male,Urgent,1,3,8,14,3,3,0,1,0,0,1,Home Health,0
+33,Male,Urgent,1,0,5,14,1,3,0,0,0,0,5,Rehab,1
+69,Female,Urgent,2,1,7,9,2,0,1,1,0,0,3,Home Health,0
+33,Female,Elective,3,0,2,9,0,2,0,1,0,0,3,Home,0
+44,Male,Emergency,1,0,3,7,3,1,0,0,0,0,2,Skilled Nursing,0
+43,Male,Urgent,2,0,1,13,1,2,0,1,0,0,4,Home,0
+80,Female,Urgent,1,0,5,8,2,0,0,0,0,0,1,Home Health,0
+61,Male,Emergency,1,1,5,17,3,1,0,1,0,0,5,Home,0
+51,Female,Emergency,1,1,3,9,1,2,0,0,0,0,3,Home,1
+64,Male,Elective,1,3,4,11,2,1,0,1,1,1,2,Home,1
+18,Male,Emergency,4,2,2,13,3,3,1,1,0,0,0,Skilled Nursing,0
+54,Male,Urgent,1,1,8,4,1,0,0,0,0,0,2,Home,0
+93,Male,Elective,0,0,8,12,1,1,0,1,1,1,3,Home,0
+58,Male,Elective,1,0,4,15,2,1,0,1,0,0,1,Home,0
+56,Male,Elective,1,0,4,3,1,1,1,0,0,0,2,Home Health,0
+65,Female,Emergency,1,1,1,7,0,1,1,0,1,0,1,Home,0
+72,Female,Emergency,0,1,7,9,4,0,0,0,0,0,0,Home,0
+18,Male,Urgent,3,0,2,4,3,0,0,1,0,0,0,Home,0
+23,Male,Elective,0,0,8,8,1,0,0,0,1,0,2,Home Health,0
+59,Male,Emergency,2,1,1,13,2,2,1,0,0,0,3,Rehab,1
+41,Male,Urgent,3,0,2,9,4,2,0,0,0,0,1,Rehab,0
+80,Male,Emergency,1,0,2,9,0,1,0,0,1,0,4,Home,0
+49,Male,Emergency,2,1,2,16,2,4,1,1,0,0,2,Home,1
+18,Female,Elective,0,1,16,15,0,4,1,0,0,0,2,Home,0
+31,Female,Emergency,5,2,4,8,1,0,0,0,0,0,1,Home,1
+18,Male,Urgent,1,0,6,8,4,0,0,1,0,0,2,Home,0
+51,Male,Emergency,0,1,2,7,2,1,0,0,1,0,3,Home,0
+51,Female,Urgent,0,2,2,17,3,2,0,0,0,0,2,Home,0
+47,Female,Urgent,1,0,12,10,0,1,0,0,0,1,2,Home,0
+75,Female,Elective,3,3,4,11,3,2,0,1,0,0,2,Home,0
+78,Female,Emergency,1,1,5,14,2,4,0,0,1,0,4,Skilled Nursing,0
+52,Male,Emergency,1,0,6,5,2,0,0,0,0,0,1,Skilled Nursing,0
+18,Male,Emergency,1,2,11,8,0,1,0,0,0,0,2,Home Health,1
+67,Female,Elective,0,1,1,12,3,2,1,1,0,1,0,Home,0
+66,Female,Emergency,0,0,9,13,0,3,1,0,1,1,0,Home Health,1
+61,Male,Emergency,1,0,10,9,2,1,0,0,0,0,1,Rehab,0
+74,Male,Emergency,1,1,6,10,1,2,1,0,0,0,0,Home Health,1
+33,Male,Elective,1,1,3,14,2,3,1,0,0,0,2,Home,0
+93,Other,Emergency,0,1,5,12,0,2,1,1,0,0,1,Rehab,0
+37,Male,Elective,2,0,2,15,1,0,0,0,0,0,4,Home,0
+69,Female,Elective,1,1,1,13,1,4,0,0,0,0,3,Skilled Nursing,1
+23,Female,Urgent,1,1,5,9,2,2,1,1,0,0,4,Rehab,0
+37,Female,Emergency,1,2,1,13,1,2,1,0,0,0,2,Rehab,0
+84,Female,Urgent,1,3,3,13,0,3,0,1,1,1,0,Home,0
+50,Female,Elective,0,1,2,7,0,0,0,1,0,0,2,Home,0
+71,Female,Emergency,0,2,3,13,1,2,1,0,0,1,1,Home Health,1
+60,Female,Elective,1,1,4,15,2,1,0,0,0,0,1,Home Health,0
+53,Male,Emergency,4,0,1,10,1,2,0,1,0,0,1,Home Health,0
+81,Male,Emergency,2,2,6,15,2,2,0,1,1,1,2,Home Health,1
+51,Male,Emergency,1,1,9,6,1,1,0,0,0,0,1,Rehab,0
+21,Male,Urgent,0,3,2,7,0,0,0,1,0,0,0,Rehab,0
+40,Female,Emergency,0,1,2,6,2,2,0,0,0,0,1,Home Health,0
+65,Male,Urgent,0,0,4,12,0,2,1,1,0,0,2,Home,0
+63,Male,Elective,1,0,1,12,1,3,1,0,0,0,2,Home,0
+25,Female,Emergency,2,3,4,9,1,1,0,0,0,0,3,Home Health,0
+41,Female,Urgent,2,2,9,10,1,2,1,0,0,0,4,Home,0
+44,Male,Emergency,2,2,2,11,0,2,1,1,0,0,0,Home,0
+48,Female,Elective,2,0,11,7,2,0,0,1,0,0,4,Home Health,1
+29,Male,Elective,2,2,3,9,0,1,0,0,0,0,1,Skilled Nursing,0
+43,Male,Emergency,3,2,3,9,2,0,0,0,0,0,2,Home,0
+41,Male,Urgent,1,1,3,6,1,0,0,0,0,0,0,Home,0
+70,Female,Emergency,3,0,7,10,1,2,0,0,0,0,0,Home,0
+70,Female,Urgent,1,1,4,6,1,1,0,0,0,0,3,Skilled Nursing,0
+52,Female,Urgent,0,1,3,11,0,0,1,1,0,0,3,Home,0
+48,Female,Emergency,0,0,2,11,1,3,1,0,0,0,2,Home,0
+58,Male,Elective,1,2,5,13,1,1,1,1,0,1,3,Home,1
+39,Male,Urgent,1,0,10,16,0,2,0,1,0,0,2,Skilled Nursing,0
+33,Female,Elective,2,1,3,7,0,0,1,0,0,0,4,Home Health,0
+37,Male,Urgent,3,0,4,10,6,2,1,0,0,0,2,Home,0
+43,Male,Emergency,0,1,1,5,1,0,1,0,0,0,0,Home,0
+33,Female,Urgent,0,1,4,7,1,1,0,0,0,1,3,Rehab,0
+58,Male,Emergency,2,4,16,7,1,1,0,0,0,0,1,Home,0
+69,Female,Emergency,1,0,1,6,4,0,0,0,0,0,1,Home,0
+25,Male,Urgent,3,0,5,7,3,1,0,0,0,0,0,Home,0
+55,Male,Emergency,3,2,3,8,2,1,0,0,0,0,3,Home,0
+51,Female,Emergency,2,4,1,11,1,1,0,1,0,0,3,Home,0
+61,Female,Urgent,0,2,3,11,1,1,1,1,0,0,2,Home,0
+55,Female,Urgent,1,0,14,7,5,1,0,0,0,1,0,Home,0
+27,Male,Elective,2,2,5,16,1,2,0,1,0,0,3,Rehab,1
+31,Female,Emergency,1,0,5,6,0,0,0,0,1,0,1,Home Health,0
+56,Male,Urgent,0,0,2,3,0,0,0,0,0,0,4,Home,0
+75,Male,Elective,2,0,8,6,2,1,0,1,0,1,4,Home,0
+18,Male,Emergency,2,3,10,11,5,3,0,0,0,0,1,Home,0
+62,Male,Emergency,1,1,10,9,1,0,0,0,0,0,0,Rehab,0
+78,Female,Emergency,2,2,8,10,2,0,1,1,0,0,4,Home,0
+52,Male,Urgent,1,1,2,10,0,0,0,0,0,1,4,Home Health,1
+65,Female,Elective,4,0,2,7,1,1,0,0,0,1,0,Home,0
+42,Male,Urgent,1,1,1,9,5,0,0,0,0,0,3,Home,0
+53,Male,Elective,2,1,2,3,3,0,1,0,0,0,5,Home,1
+24,Female,Elective,0,1,5,12,1,1,0,1,0,0,3,Home,0
+18,Female,Urgent,0,0,2,10,2,2,0,1,0,0,0,Rehab,0
+73,Female,Emergency,0,2,8,16,3,2,1,1,0,0,0,Home,0
+36,Male,Elective,0,1,9,5,1,1,0,0,0,0,0,Skilled Nursing,0
+46,Other,Emergency,4,0,9,13,0,1,0,1,0,0,1,Home,0
+29,Male,Emergency,2,0,1,14,2,4,0,1,1,0,3,Home Health,0
+28,Male,Urgent,3,1,5,11,1,2,1,0,0,0,1,Home,0
+52,Male,Elective,3,0,4,10,0,1,0,1,0,0,2,Home,0
+41,Male,Elective,0,1,9,4,1,0,0,0,1,0,3,Home,0
+62,Female,Emergency,1,1,1,10,0,1,0,0,1,0,2,Home,0
+64,Female,Elective,1,1,4,9,1,1,1,1,1,1,1,Home,0
+61,Female,Urgent,1,0,1,7,1,1,1,0,0,0,1,Home,0
+60,Male,Emergency,2,1,8,5,0,0,0,0,1,0,2,Rehab,0
+85,Male,Urgent,0,2,1,13,4,3,1,1,0,0,3,Skilled Nursing,1
+35,Male,Emergency,3,1,14,16,2,1,0,0,0,0,4,Home,1
+54,Female,Emergency,1,2,6,11,1,3,1,0,1,0,3,Home,1
+77,Male,Elective,2,0,4,15,1,2,0,1,0,0,2,Home,0
+79,Female,Elective,2,0,2,20,2,3,0,0,1,0,1,Home,1
+28,Female,Emergency,0,2,9,10,2,2,0,0,0,0,3,Home,0
+49,Male,Emergency,0,2,1,3,2,1,0,0,0,0,2,Home,0
+81,Female,Emergency,0,4,1,10,1,1,1,1,0,0,2,Rehab,0
+65,Male,Urgent,0,2,6,13,2,1,0,0,0,0,2,Home,0
+59,Male,Emergency,1,1,4,12,1,3,1,0,1,0,0,Home,0
+51,Male,Elective,4,1,5,7,1,1,1,1,0,0,7,Home,0
+48,Female,Urgent,0,2,5,8,2,1,0,1,0,0,1,Home,0
+60,Female,Urgent,0,0,6,18,3,4,0,1,0,1,3,Home,0
+50,Male,Emergency,3,1,4,8,2,1,0,0,0,0,0,Home,0
+54,Male,Emergency,1,0,3,6,2,0,1,0,1,0,1,Home,1
+56,Female,Elective,1,0,4,16,3,4,0,1,1,0,2,Home,1
+42,Male,Elective,1,1,7,8,0,0,0,0,0,1,4,Home,0
+65,Female,Urgent,0,2,7,12,4,1,0,1,1,0,3,Skilled Nursing,0
+95,Female,Emergency,2,1,5,14,0,3,1,0,0,0,2,Home,1
+21,Female,Elective,1,0,1,16,2,5,0,0,0,0,4,Home,0
+61,Male,Emergency,0,0,5,9,0,2,0,0,0,0,7,Rehab,0
+41,Female,Elective,0,2,1,7,2,1,1,1,0,1,1,Home,0
+66,Female,Emergency,0,1,8,10,0,0,1,0,1,0,2,Home,0
+56,Male,Emergency,0,2,7,2,0,0,0,1,0,0,2,Home Health,0
+69,Female,Emergency,2,2,2,22,1,4,1,0,0,0,0,Home,1
+77,Female,Emergency,2,0,6,8,0,2,1,1,0,0,3,Home Health,1
+59,Male,Elective,1,0,4,7,1,2,1,0,1,0,3,Home,0
+77,Female,Elective,1,1,2,7,2,1,1,0,1,0,2,Rehab,0
+18,Female,Emergency,2,1,6,9,0,2,0,1,0,0,2,Home,0
+85,Male,Elective,1,2,11,14,1,2,1,1,1,0,2,Home Health,0
+62,Female,Emergency,4,1,3,13,3,3,1,0,0,0,2,Rehab,0
+75,Female,Urgent,3,2,5,11,0,0,1,1,0,1,1,Home,0
+32,Male,Emergency,0,1,2,6,0,1,1,0,0,0,0,Home,0
+39,Female,Emergency,1,0,2,5,0,1,1,0,0,0,1,Home Health,0
+58,Male,Urgent,3,0,4,18,1,4,1,1,0,0,1,Rehab,0
+55,Female,Urgent,0,1,2,7,1,1,0,1,0,0,2,Home Health,0
+60,Male,Elective,1,0,2,9,1,1,1,0,1,0,3,Home,0
+76,Female,Elective,0,1,2,6,5,0,0,1,0,1,0,Skilled Nursing,1
+21,Other,Elective,0,0,9,5,1,1,0,0,0,0,2,Home,0
+74,Male,Elective,1,0,7,13,2,3,0,1,0,0,0,Home Health,0
+55,Female,Emergency,1,0,4,3,0,0,1,0,1,0,2,Home,0
+51,Male,Urgent,0,1,7,5,3,0,0,0,0,0,2,Home,0
+27,Female,Elective,0,0,8,8,6,0,0,0,1,0,4,Home,0
+65,Female,Urgent,2,1,4,10,1,1,1,0,0,0,3,Home,0
+18,Male,Emergency,0,0,2,8,2,2,0,0,0,0,0,Home,0
+67,Male,Emergency,3,1,5,13,1,2,1,1,0,1,1,Rehab,1
+27,Female,Urgent,2,0,9,9,2,2,0,1,0,0,3,Home,0
+56,Female,Elective,1,0,7,11,4,0,0,0,1,0,1,Skilled Nursing,0
+53,Female,Emergency,1,0,10,16,1,4,1,1,0,1,2,Skilled Nursing,0
+77,Male,Emergency,0,3,8,9,1,2,0,0,0,1,3,Home,1
+52,Male,Elective,2,2,15,6,3,0,0,1,0,0,1,Home,0
+42,Female,Emergency,2,2,6,8,1,1,0,0,0,0,1,Rehab,0
+45,Male,Emergency,1,1,3,8,0,1,0,1,0,0,1,Home,0
+79,Male,Emergency,1,1,7,15,0,1,1,1,0,0,1,Home,1
+65,Female,Elective,0,0,9,10,4,1,1,1,0,0,1,Home,0
+48,Male,Elective,1,2,5,8,1,1,0,0,0,0,2,Skilled Nursing,0
+51,Female,Emergency,1,5,8,9,0,4,0,1,1,0,2,Home,0
+25,Female,Emergency,0,0,3,10,1,1,0,1,0,0,4,Home,0
+62,Male,Emergency,1,1,8,6,2,0,1,0,1,0,1,Home,0
+22,Male,Urgent,1,0,19,5,3,0,0,1,0,0,2,Home,1
+69,Female,Emergency,1,1,3,6,0,1,0,1,0,0,2,Home,0
+57,Female,Urgent,2,2,5,4,1,0,0,1,0,0,2,Rehab,0
+95,Female,Emergency,3,1,6,19,1,4,1,1,0,0,3,Home,0
+34,Male,Elective,4,1,4,10,2,1,1,0,0,0,2,Home,0
+53,Male,Emergency,2,0,3,11,1,1,0,1,0,0,1,Skilled Nursing,0
+89,Female,Elective,0,1,4,9,0,1,0,0,1,0,2,Home,0
+78,Male,Elective,1,1,9,9,2,1,1,1,0,0,0,Home,0
+42,Male,Urgent,3,0,1,5,2,0,0,1,1,0,4,Home Health,0
+59,Female,Emergency,1,1,2,10,1,0,0,1,0,0,2,Home,0
+55,Male,Emergency,1,1,4,10,3,0,0,0,0,0,0,Skilled Nursing,0
+60,Male,Elective,1,1,8,6,2,2,1,1,0,0,4,Home,0
+42,Male,Emergency,2,1,4,9,0,0,1,0,0,0,3,Home,0
+53,Male,Emergency,0,0,3,15,0,3,0,1,0,0,5,Rehab,0
+25,Female,Urgent,0,1,11,9,0,1,1,0,0,1,1,Skilled Nursing,0
+58,Male,Urgent,2,0,5,13,5,3,0,0,0,0,0,Home,0
+64,Male,Elective,0,4,3,6,1,1,1,1,0,1,3,Home,0
+51,Male,Elective,1,1,6,7,1,1,0,0,1,0,3,Home Health,0
+24,Female,Emergency,1,1,6,10,1,1,0,1,0,0,0,Home Health,0
+74,Male,Elective,1,0,5,8,2,2,1,1,0,0,3,Home,0
+62,Female,Urgent,1,0,2,8,2,1,0,1,0,0,2,Home,0
+41,Female,Elective,2,1,8,13,2,1,0,1,0,1,1,Home Health,1
+50,Male,Emergency,1,2,12,9,1,0,0,1,0,1,0,Home,0
+26,Male,Elective,2,1,6,6,2,0,0,0,0,0,2,Home Health,0
+36,Male,Emergency,3,2,1,12,0,1,0,1,0,0,4,Home,0
+45,Female,Emergency,1,1,16,1,3,0,1,0,0,0,2,Home Health,0
+78,Female,Urgent,2,1,6,8,1,1,0,1,1,0,1,Skilled Nursing,1
+43,Female,Emergency,1,0,2,11,1,4,0,1,1,0,4,Home,1
+67,Female,Emergency,0,0,8,8,2,1,1,1,0,1,2,Home,0
+45,Female,Emergency,2,1,9,11,0,1,0,0,0,1,3,Home,0
+60,Male,Elective,3,3,5,7,2,1,0,1,0,0,1,Home Health,1
+52,Other,Urgent,2,1,1,10,4,2,0,0,1,0,2,Rehab,0
+72,Male,Emergency,0,1,5,8,1,0,0,0,0,0,3,Home,0
+45,Female,Urgent,0,1,2,9,0,1,0,0,1,0,1,Home,0
+25,Male,Emergency,0,1,6,7,1,0,0,0,0,0,1,Home Health,0
+29,Male,Emergency,1,0,3,8,0,2,0,0,0,0,1,Home,0
+45,Female,Urgent,1,1,6,15,2,4,0,1,0,1,2,Home,0
+31,Female,Emergency,0,2,3,9,1,2,0,0,0,0,2,Skilled Nursing,1
+63,Male,Urgent,1,3,5,7,2,0,0,1,1,0,0,Home,0
+46,Female,Urgent,1,2,8,11,3,0,0,0,0,0,3,Home,1
+95,Female,Emergency,0,0,8,15,1,4,1,1,0,0,2,Home Health,0
+22,Male,Emergency,0,0,2,11,1,2,0,0,0,0,4,Home,0
+59,Male,Urgent,1,1,4,8,2,1,0,0,0,1,3,Rehab,0
+34,Female,Urgent,1,1,4,11,3,0,0,0,0,0,2,Home Health,0
+46,Male,Emergency,2,1,5,5,0,0,0,0,0,1,2,Home,0
+58,Male,Emergency,1,2,10,7,0,1,0,0,0,1,0,Home,0
+18,Female,Elective,2,0,4,7,0,0,0,0,0,0,1,Home,0
+59,Female,Elective,2,0,6,19,2,3,1,1,0,0,1,Home,0
+91,Male,Urgent,2,1,4,17,1,5,0,1,0,1,2,Home,0
+46,Female,Urgent,2,0,3,10,2,2,1,0,0,0,1,Home,0
+60,Male,Emergency,1,0,1,9,0,0,1,0,0,0,3,Home,0
+74,Male,Elective,2,0,3,11,1,1,0,1,0,1,1,Home,0
+52,Male,Emergency,0,0,2,5,4,1,1,0,0,0,1,Home Health,0
+44,Male,Emergency,3,1,2,8,0,1,0,0,0,1,2,Home,0
+18,Male,Urgent,1,1,5,12,0,3,0,0,0,0,2,Home Health,0
+67,Female,Emergency,1,1,6,10,1,2,0,1,0,0,4,Home,0
+53,Female,Emergency,2,2,8,8,4,0,0,1,0,0,4,Rehab,0
+36,Female,Emergency,1,1,1,10,2,2,0,0,0,0,2,Home,0
+57,Male,Emergency,0,0,7,8,0,0,1,1,0,0,0,Home Health,0
+44,Female,Emergency,2,1,1,14,2,6,0,1,1,0,1,Home,0
+45,Female,Urgent,2,0,3,8,3,1,0,1,0,0,2,Home,0
+67,Male,Elective,1,4,4,8,2,2,0,0,0,1,2,Skilled Nursing,0
+30,Male,Urgent,0,2,3,9,4,2,0,1,0,0,1,Skilled Nursing,0
+75,Male,Elective,0,2,4,7,0,1,1,1,1,0,3,Home,0
+28,Male,Emergency,3,2,5,20,1,5,0,1,0,0,3,Home,1
+42,Male,Urgent,1,2,1,9,1,1,0,0,0,1,4,Home,0
+92,Female,Emergency,1,0,6,9,0,2,0,1,1,0,1,Skilled Nursing,0
+76,Female,Emergency,1,4,3,8,2,1,0,0,1,0,1,Skilled Nursing,1
+57,Male,Emergency,3,1,7,8,1,1,0,0,1,0,4,Home,0
+37,Male,Emergency,2,1,7,9,1,1,1,0,0,0,2,Rehab,0
+45,Female,Elective,2,0,5,9,2,1,0,0,0,0,2,Home Health,0
+56,Male,Urgent,1,0,8,6,0,1,1,0,0,0,1,Home,0
+56,Male,Urgent,0,1,2,18,2,5,0,1,0,0,0,Rehab,1
+53,Male,Emergency,1,0,3,4,0,1,1,1,1,1,3,Home,0
+54,Female,Urgent,1,0,1,9,0,3,0,0,1,0,5,Home Health,0
+51,Male,Emergency,0,4,6,10,0,2,1,1,0,0,1,Home,0
+28,Other,Elective,1,0,4,12,0,2,0,0,0,0,2,Home,0
+45,Female,Emergency,1,0,4,14,2,2,0,0,0,0,1,Home,0
+72,Male,Elective,3,0,4,4,0,1,0,1,1,0,1,Home,0
+29,Female,Elective,0,0,3,9,0,2,0,0,0,0,1,Home Health,0
+51,Male,Elective,0,1,2,9,1,0,1,1,0,0,1,Skilled Nursing,0
+39,Female,Elective,2,2,1,7,0,1,0,0,0,0,1,Home Health,0
+57,Male,Emergency,2,5,12,8,2,1,0,0,0,0,2,Home,0
+48,Male,Elective,0,1,6,9,3,2,1,1,0,0,3,Home,0
+83,Female,Emergency,1,1,4,7,3,2,0,1,0,0,3,Rehab,0
+65,Female,Emergency,2,0,3,10,4,3,0,0,0,1,2,Rehab,1
+30,Male,Elective,2,0,5,12,1,2,0,1,0,0,2,Home Health,0
+68,Female,Emergency,1,0,9,8,0,2,1,1,0,0,1,Home,0
+40,Female,Emergency,2,0,5,10,4,1,0,0,0,0,1,Home,0
+44,Female,Elective,1,0,15,10,0,1,0,1,0,0,5,Home,0
+61,Female,Elective,1,1,6,14,3,3,0,1,1,1,1,Rehab,0
+46,Male,Emergency,1,2,3,15,1,2,0,1,0,0,2,Home Health,0
+72,Male,Elective,0,1,1,12,3,2,1,1,1,0,1,Home Health,1
+40,Female,Urgent,0,0,9,14,3,2,0,0,0,0,3,Rehab,0
+43,Male,Urgent,0,3,2,7,2,1,0,0,0,0,2,Home,0
+43,Female,Elective,0,1,7,15,2,3,1,1,0,0,2,Home,1
+44,Male,Urgent,2,1,5,11,2,2,0,0,0,0,3,Rehab,1
+76,Male,Emergency,1,0,1,8,2,0,0,0,1,0,3,Home,0
+67,Male,Elective,0,2,5,4,2,0,1,0,0,0,2,Rehab,0
+87,Female,Urgent,0,0,6,14,1,2,1,0,0,0,5,Home Health,1
+95,Female,Elective,2,0,3,16,0,5,1,1,0,1,2,Home,0
+35,Female,Urgent,2,1,3,17,1,4,0,0,1,0,6,Rehab,0
+56,Female,Emergency,0,1,3,8,4,1,0,1,1,0,0,Rehab,1
+33,Male,Emergency,0,0,9,12,3,1,0,0,1,0,5,Home,0
+40,Female,Elective,3,0,3,7,3,0,1,0,1,0,3,Home,0
+43,Male,Emergency,3,1,1,5,3,1,1,0,0,0,1,Skilled Nursing,0
+35,Female,Elective,0,1,4,7,3,3,0,1,0,0,2,Home,0
+35,Female,Elective,0,1,1,11,2,1,1,0,0,0,2,Rehab,1
+52,Female,Urgent,2,1,5,7,2,1,0,0,0,1,0,Home,0
+32,Male,Elective,1,1,2,9,1,1,0,0,0,0,1,Skilled Nursing,0
+71,Male,Emergency,1,4,4,10,0,1,1,0,0,0,3,Home,0
+38,Female,Urgent,0,1,2,5,0,1,0,1,0,0,4,Home,0
+95,Female,Elective,2,0,11,6,2,1,1,0,0,0,2,Home,0
+46,Female,Emergency,0,1,5,14,3,1,0,0,1,0,3,Home,0
+56,Female,Emergency,0,2,2,20,3,3,1,0,0,0,1,Home,0
+30,Male,Emergency,0,3,5,12,4,1,0,0,0,0,0,Home,0
+87,Male,Elective,0,1,1,10,1,2,1,1,0,1,2,Home,0
+76,Female,Urgent,0,1,4,10,2,0,0,0,0,0,2,Home,0
+61,Male,Emergency,3,0,9,10,1,1,0,1,0,0,1,Home,0
+29,Male,Emergency,2,0,6,10,2,1,0,0,0,0,2,Home,0
+59,Female,Emergency,1,0,2,7,0,0,0,1,0,0,2,Skilled Nursing,0
+34,Female,Emergency,1,1,1,11,0,2,0,1,0,0,3,Skilled Nursing,0
+83,Male,Emergency,1,0,6,8,4,1,0,1,1,0,2,Home Health,0
+70,Male,Urgent,3,1,12,8,3,2,1,0,0,0,2,Home,0
+57,Male,Urgent,2,0,4,12,0,3,0,0,0,0,0,Home,0
+18,Female,Emergency,3,1,9,8,0,0,0,1,0,0,1,Home,1
+36,Female,Urgent,2,3,6,17,4,4,1,1,0,0,3,Home,1
+68,Male,Elective,0,2,6,16,0,4,0,1,1,1,2,Rehab,0
+78,Male,Emergency,0,1,1,13,2,2,0,0,0,0,3,Rehab,0
+76,Female,Elective,0,0,4,19,2,1,0,1,0,0,1,Home,0
+25,Male,Urgent,2,2,4,9,0,0,0,1,0,0,3,Rehab,0
+61,Female,Emergency,1,2,1,13,0,2,0,0,0,0,0,Home,0
+74,Male,Urgent,3,0,2,12,3,4,1,1,0,0,0,Skilled Nursing,0
+23,Male,Elective,1,3,3,16,2,3,0,0,0,0,1,Home,0
+55,Female,Urgent,0,1,2,9,1,1,1,1,0,0,2,Home,0
+60,Female,Elective,1,1,3,8,2,1,0,1,0,0,2,Home Health,1
+49,Female,Urgent,1,3,7,11,2,1,0,0,0,0,3,Skilled Nursing,1
+20,Female,Elective,4,0,7,18,1,2,0,1,0,0,2,Home,0
+49,Male,Emergency,0,1,10,14,3,3,1,1,0,0,4,Home,0
+49,Male,Elective,2,0,8,9,2,0,1,1,0,0,2,Home,0
+52,Female,Emergency,1,0,5,12,0,0,0,0,1,0,3,Home,1
+44,Male,Emergency,0,1,10,11,0,3,0,0,0,0,1,Home,0
+47,Female,Urgent,1,0,3,14,1,3,1,1,0,0,1,Home,0
+54,Female,Emergency,3,0,4,10,2,2,1,0,1,0,4,Home Health,0
+63,Male,Urgent,1,1,12,9,2,2,0,1,1,0,3,Home Health,0
+49,Female,Emergency,2,1,3,10,2,1,1,0,0,0,4,Home,0
+47,Female,Elective,0,0,1,12,1,1,1,1,0,0,5,Home,0
+57,Male,Emergency,2,1,1,16,4,4,0,0,0,0,3,Rehab,0
+19,Female,Emergency,0,1,4,14,2,1,0,0,0,0,2,Home,0
+64,Male,Emergency,0,0,2,7,3,1,1,0,1,0,3,Skilled Nursing,0
+55,Male,Emergency,2,1,1,15,2,4,0,1,0,0,4,Home,0
+56,Female,Elective,1,1,7,8,1,1,0,1,1,0,2,Home,0
+73,Male,Elective,1,1,6,9,2,1,0,1,0,0,1,Home,0
+18,Female,Urgent,1,2,1,13,1,1,1,0,0,0,2,Home,0
+18,Male,Elective,0,3,8,13,3,2,0,0,0,0,2,Home,0
+60,Female,Urgent,2,1,15,10,1,1,0,0,1,0,1,Home Health,1
+55,Male,Elective,3,1,2,13,0,2,0,0,0,0,3,Home,0
+58,Female,Emergency,1,2,6,10,1,2,1,1,1,0,3,Home,1
+46,Female,Urgent,0,1,2,7,0,1,1,1,0,0,2,Home,0
+68,Male,Elective,0,1,5,13,1,3,0,1,0,0,2,Home,0
+73,Female,Emergency,0,2,6,18,0,3,1,1,0,0,2,Home,0
+64,Male,Emergency,3,1,4,12,0,1,0,0,0,0,2,Home,0
+50,Male,Elective,2,2,2,6,1,1,1,1,0,0,3,Home Health,1
+18,Female,Emergency,2,1,3,10,0,2,0,0,0,0,2,Home,0
+70,Other,Elective,2,0,1,9,1,0,1,0,1,1,0,Home Health,0
+78,Male,Urgent,1,0,4,17,3,4,1,1,0,1,2,Home,0
+67,Male,Urgent,4,0,11,9,1,2,1,0,0,0,4,Home,1
+38,Female,Urgent,2,0,1,7,2,1,0,0,0,0,5,Home,0
+68,Male,Elective,2,1,10,12,2,2,1,0,0,0,1,Home,0
+71,Female,Urgent,2,0,3,14,3,1,0,0,0,0,1,Home,0
+85,Female,Emergency,0,2,1,9,1,3,1,0,1,0,4,Home,0
+38,Female,Elective,0,1,7,5,5,1,0,1,0,0,1,Home Health,0
+51,Male,Urgent,1,1,4,11,1,0,0,0,0,0,3,Home Health,0
+69,Male,Elective,0,0,2,12,3,2,0,1,1,0,1,Home,0
+56,Female,Elective,0,0,2,9,1,0,1,0,1,0,2,Rehab,0
+34,Female,Emergency,0,1,3,8,3,0,0,0,1,0,1,Skilled Nursing,0
+63,Male,Urgent,2,2,4,7,1,1,0,1,0,0,1,Home Health,1
+66,Female,Elective,0,1,5,11,0,1,0,0,0,0,2,Home,0
+57,Male,Emergency,0,0,5,14,1,1,1,1,0,0,1,Rehab,0
+59,Female,Elective,0,2,7,7,0,2,0,0,1,0,1,Home,0
+50,Female,Urgent,1,0,4,14,1,1,0,0,1,0,3,Home,0
+83,Male,Elective,2,0,5,6,1,1,1,0,0,0,0,Home Health,1
+38,Male,Urgent,1,2,4,6,2,1,0,0,0,0,2,Rehab,0
+44,Male,Emergency,0,1,1,9,3,3,0,0,0,0,1,Home,0
+55,Female,Elective,2,0,1,13,3,4,1,0,1,0,0,Home,0
+72,Male,Emergency,2,2,2,10,3,1,0,1,0,1,2,Home,0
+27,Male,Elective,1,2,4,14,2,2,0,1,0,0,0,Skilled Nursing,0
+30,Male,Emergency,0,1,4,14,2,3,1,1,0,0,0,Home Health,1
+18,Female,Emergency,0,2,3,7,2,1,0,0,0,0,0,Home Health,0
+56,Female,Urgent,2,0,6,14,3,4,1,1,0,0,1,Home,0
+34,Female,Emergency,0,0,6,7,0,0,0,1,0,0,3,Skilled Nursing,0
+48,Female,Emergency,2,0,4,11,0,3,0,0,1,0,2,Skilled Nursing,0
+68,Male,Elective,1,3,7,7,1,1,0,1,0,0,4,Skilled Nursing,0
+43,Male,Urgent,2,1,3,10,1,1,1,0,0,0,5,Home,0
+59,Male,Urgent,0,1,5,5,0,1,0,1,0,0,4,Home,0
+49,Female,Emergency,1,1,1,12,3,1,1,1,0,0,3,Rehab,0
+68,Male,Emergency,1,0,4,11,0,2,1,1,0,0,3,Home,0
+64,Female,Emergency,5,0,7,7,0,2,0,1,0,0,3,Home,0
+42,Female,Emergency,1,1,4,12,3,0,0,0,0,0,2,Rehab,0
+52,Male,Urgent,2,1,2,11,0,2,1,0,1,0,3,Home,0
+75,Male,Urgent,0,0,5,10,6,1,0,0,0,0,1,Home Health,0
+62,Female,Urgent,1,0,3,14,2,4,1,1,1,1,3,Skilled Nursing,0
+28,Female,Elective,1,1,5,14,1,2,0,0,0,0,1,Home Health,0
+67,Female,Elective,2,0,2,7,2,0,1,1,0,0,1,Skilled Nursing,0
+34,Female,Elective,0,1,3,7,5,0,0,1,0,0,0,Rehab,0
+82,Male,Emergency,2,1,2,13,0,2,1,1,0,0,1,Home Health,0
+74,Male,Emergency,2,1,3,6,1,0,0,0,0,1,2,Home,0
+61,Male,Emergency,3,1,4,14,0,4,0,0,0,0,3,Home Health,0
+58,Male,Urgent,1,2,1,5,1,0,0,0,0,0,2,Home,0
+51,Male,Elective,4,1,4,11,3,1,0,0,1,0,2,Home,0
+68,Male,Emergency,3,2,1,10,6,1,0,1,1,0,1,Home Health,0
+48,Female,Elective,1,4,3,11,3,2,0,1,0,0,2,Home Health,0
+59,Male,Emergency,3,1,1,10,1,2,1,0,0,0,1,Home,0
+72,Female,Urgent,2,0,13,6,1,1,0,0,0,1,1,Home,0
+44,Male,Emergency,3,2,7,9,2,1,1,1,1,0,0,Home,1
+43,Other,Emergency,1,1,3,10,0,3,0,0,0,0,1,Home,0
+32,Male,Urgent,0,0,10,14,1,2,0,0,1,0,2,Home,1
+35,Male,Urgent,1,2,2,5,1,0,0,1,0,0,1,Home,0
+20,Female,Emergency,2,0,8,13,2,1,1,0,0,1,5,Home,0
+69,Male,Urgent,2,1,5,6,5,2,1,1,1,0,1,Home,0
+89,Female,Emergency,2,1,2,7,1,1,0,1,0,1,2,Skilled Nursing,0
+82,Female,Emergency,0,1,6,2,0,0,1,0,0,0,1,Home Health,0
+24,Female,Emergency,2,0,7,12,3,1,0,1,1,0,2,Home,0
+69,Female,Emergency,1,1,4,20,1,4,1,1,1,0,1,Home Health,0
+82,Male,Urgent,1,2,7,8,2,2,1,1,0,0,2,Home,1
+46,Female,Elective,2,0,6,9,3,0,0,1,0,0,3,Home,0
+57,Male,Urgent,0,1,5,6,3,2,0,0,0,0,0,Home,0
+18,Male,Emergency,1,2,1,10,2,1,1,0,0,0,3,Home Health,0
+60,Female,Emergency,2,1,5,8,2,1,1,0,0,0,1,Home Health,0
+35,Male,Elective,1,1,1,12,2,2,0,0,0,0,1,Skilled Nursing,1
+59,Male,Urgent,0,1,4,11,1,4,1,0,0,1,1,Home,0
+25,Female,Urgent,3,1,6,12,1,4,0,0,0,0,2,Home Health,1
+65,Male,Elective,1,1,2,6,3,1,1,0,0,0,2,Home,0
+74,Female,Emergency,3,1,7,8,0,1,1,1,0,0,5,Home,0
+40,Male,Elective,2,1,3,10,0,1,1,0,0,0,0,Rehab,0
+33,Male,Urgent,3,0,2,7,0,2,1,0,1,0,4,Home,0
+18,Female,Elective,2,1,6,6,3,1,0,1,0,0,4,Home Health,0
+50,Female,Urgent,1,1,10,6,0,0,1,0,0,0,3,Home,0
+44,Male,Elective,5,0,4,11,2,1,0,0,1,0,2,Home,1
+26,Male,Urgent,1,0,9,5,4,1,1,0,1,0,1,Home Health,0
+64,Male,Emergency,2,1,2,14,3,1,1,1,0,0,7,Home,0
+46,Female,Elective,1,0,2,18,0,3,1,1,0,0,4,Home,0
+35,Female,Urgent,0,2,8,5,1,0,0,0,0,0,1,Home,0
+44,Female,Emergency,1,0,6,10,2,1,1,0,0,1,1,Home Health,0
+75,Female,Elective,0,2,1,4,0,0,1,0,0,0,3,Skilled Nursing,0
+66,Male,Urgent,0,0,10,18,4,2,1,0,0,0,2,Skilled Nursing,0
+53,Female,Emergency,1,0,4,4,1,1,0,0,0,0,1,Home,0
+67,Male,Elective,1,1,4,12,1,2,1,0,1,0,3,Rehab,0
+33,Other,Emergency,1,1,11,9,1,0,0,0,1,0,0,Rehab,0
+56,Female,Emergency,1,0,9,8,4,3,0,0,0,0,1,Home Health,0
+58,Male,Elective,1,0,9,17,1,3,1,0,0,1,6,Home,1
+46,Female,Elective,1,0,2,11,2,3,0,1,0,0,2,Home,0
+63,Male,Emergency,1,1,5,9,0,2,1,1,0,0,3,Home,1
+40,Female,Emergency,1,1,5,4,1,1,1,0,1,0,0,Home,0
+65,Female,Urgent,2,3,2,11,3,2,0,1,0,0,1,Home,1
+65,Female,Urgent,0,1,1,9,4,2,1,1,0,0,1,Home,0
+18,Female,Emergency,0,2,3,6,2,1,0,0,0,0,1,Home,0
+78,Male,Elective,3,1,7,10,2,2,0,0,1,1,1,Home,0
+18,Female,Emergency,0,1,1,10,4,2,0,0,0,0,2,Home,0
+43,Male,Emergency,1,0,4,8,3,1,0,0,0,1,1,Home,0
+74,Female,Emergency,2,2,1,8,2,0,1,1,0,0,3,Home,0
+49,Female,Emergency,0,2,7,6,0,1,0,0,0,0,3,Home,0
+27,Male,Emergency,0,1,5,13,0,4,1,0,0,0,1,Home,0
+34,Female,Emergency,1,0,1,15,2,4,1,0,0,1,0,Home,0
+75,Female,Urgent,1,1,7,10,1,1,0,0,0,0,1,Home,0
+18,Male,Urgent,1,1,5,10,1,1,1,0,0,0,1,Home Health,1
+76,Female,Emergency,2,0,3,8,2,1,1,0,0,0,2,Home Health,0
+54,Female,Elective,1,0,13,11,3,2,0,1,0,0,1,Home Health,0
+32,Male,Elective,1,2,3,15,2,3,1,0,0,0,3,Home Health,0
+44,Female,Emergency,3,0,3,7,3,1,0,0,0,0,3,Home,1
+36,Female,Emergency,2,0,6,17,1,5,0,0,0,1,2,Home,0
+71,Female,Emergency,0,0,11,14,1,3,1,1,0,0,4,Home,0
+69,Male,Urgent,2,2,1,11,0,0,0,1,1,0,2,Home,0
+22,Female,Urgent,3,1,8,13,0,0,0,0,0,0,0,Home,0
+47,Male,Emergency,0,0,6,16,3,2,0,0,0,1,2,Skilled Nursing,0
+39,Female,Emergency,0,1,10,13,1,2,0,0,0,0,2,Home Health,0
+80,Male,Emergency,1,0,9,6,0,0,0,0,0,0,1,Home,0
+29,Female,Elective,2,0,5,4,0,1,0,0,0,0,0,Home,0
+85,Male,Emergency,0,0,6,6,2,0,0,1,0,0,2,Skilled Nursing,0
+54,Female,Elective,1,1,4,11,2,2,0,1,0,0,2,Skilled Nursing,0
+33,Female,Urgent,1,1,10,12,1,0,0,0,0,1,1,Home Health,0
+42,Female,Urgent,2,1,2,12,0,2,0,1,0,1,4,Home,0
+40,Female,Emergency,0,0,4,12,1,1,0,0,0,0,5,Home,0
+31,Male,Emergency,0,0,7,8,1,0,0,0,0,1,4,Skilled Nursing,0
+57,Female,Urgent,2,0,7,7,2,0,0,1,1,0,1,Rehab,0
+32,Male,Urgent,0,1,7,7,3,1,1,0,0,0,1,Skilled Nursing,0
+18,Female,Urgent,1,1,6,10,1,1,0,1,0,0,3,Home Health,0
+48,Female,Elective,2,1,7,10,0,2,1,0,0,0,1,Home Health,0
+21,Male,Emergency,1,0,6,13,0,2,0,0,1,0,4,Home,0
+41,Female,Elective,2,1,11,6,3,1,0,1,0,0,0,Skilled Nursing,0
+38,Male,Urgent,2,1,2,12,2,1,0,1,0,0,3,Home,0
+38,Male,Urgent,2,1,7,11,0,2,0,0,1,0,2,Home Health,0
+93,Female,Emergency,1,1,4,7,2,1,0,0,0,0,4,Rehab,0
+56,Female,Urgent,1,2,4,13,1,0,0,0,0,0,0,Home,0
+60,Female,Urgent,2,0,12,11,1,0,0,0,0,0,0,Home,0
+21,Male,Elective,0,1,12,8,1,1,0,1,0,0,1,Skilled Nursing,0
+43,Female,Urgent,1,0,10,11,1,3,1,0,0,0,2,Skilled Nursing,0
+59,Female,Urgent,1,1,3,10,1,0,0,0,0,0,1,Home,0
+36,Male,Emergency,2,1,3,13,2,2,0,0,0,0,3,Home,0
+72,Male,Emergency,1,1,1,12,0,0,0,0,1,0,2,Home,0
+32,Male,Urgent,0,0,10,16,2,3,1,0,0,0,1,Home,0
+50,Female,Urgent,2,1,2,12,2,1,0,1,0,0,1,Home,0
+44,Male,Emergency,1,0,3,11,2,0,0,0,1,0,0,Home,0
+58,Male,Elective,3,0,3,7,2,1,0,1,1,0,2,Home,0
+43,Female,Elective,2,1,3,5,3,0,1,0,0,0,0,Home Health,0
+50,Male,Emergency,0,0,1,8,0,0,0,1,0,0,1,Home,0
+51,Male,Elective,1,0,3,7,0,0,0,1,0,0,6,Rehab,0
+41,Female,Elective,1,0,5,8,0,2,1,0,0,0,2,Home,0
+64,Male,Urgent,1,2,2,12,1,2,0,0,0,0,0,Home,0
+60,Male,Urgent,2,1,2,17,2,6,0,1,0,0,1,Home,0
+53,Female,Emergency,2,3,10,18,1,1,0,0,1,0,3,Home Health,1
+47,Male,Urgent,0,1,2,13,0,2,1,1,0,0,3,Home,1
+70,Male,Urgent,2,0,4,8,1,0,0,1,1,0,1,Home,0
+51,Female,Emergency,1,1,4,11,1,1,1,1,1,0,3,Home,0
+49,Female,Urgent,0,2,2,5,1,1,0,0,0,0,1,Home,0
+57,Female,Emergency,1,0,8,10,2,2,0,0,0,0,7,Home Health,0
+87,Male,Emergency,0,3,9,10,1,1,0,1,0,0,0,Rehab,0
+30,Male,Emergency,1,2,1,9,0,2,0,0,1,1,1,Skilled Nursing,0
+70,Male,Emergency,0,1,3,7,1,2,0,1,0,0,1,Home Health,0
+19,Male,Emergency,3,1,2,12,1,1,0,0,0,0,4,Home Health,0
+59,Male,Urgent,1,0,3,8,3,0,0,0,0,0,3,Skilled Nursing,0
+85,Female,Elective,1,0,4,19,1,6,1,1,1,0,0,Rehab,0
+64,Female,Urgent,0,2,1,6,1,0,0,1,0,0,1,Home Health,0
+58,Female,Elective,3,0,4,10,3,1,1,0,0,0,3,Home,0
+44,Female,Emergency,0,0,1,6,1,1,0,0,0,1,0,Rehab,0
+56,Male,Elective,2,1,12,14,2,1,0,0,0,0,2,Home,0
+50,Male,Emergency,0,0,9,8,0,2,1,0,1,0,1,Home,0
+40,Female,Elective,0,0,5,13,2,4,0,0,0,0,3,Home,0
+49,Male,Elective,2,1,1,12,0,1,0,0,0,0,1,Home,0
+59,Male,Elective,0,0,7,4,1,0,1,0,0,0,4,Rehab,0
+40,Male,Elective,0,0,3,11,3,3,0,0,0,0,2,Home,0
+40,Female,Elective,0,2,8,9,1,1,0,1,1,1,6,Home,0
+29,Female,Elective,1,0,7,7,1,0,0,0,0,0,3,Home,0
+62,Male,Urgent,4,0,3,16,4,2,1,1,0,0,2,Home,0
+65,Male,Emergency,0,2,4,8,0,1,1,0,0,0,1,Home,1
+59,Female,Urgent,1,1,2,8,0,2,1,0,0,0,0,Home,0
+73,Female,Urgent,0,1,1,11,1,3,0,1,1,1,3,Home,1
+57,Female,Emergency,1,0,4,7,1,1,1,1,0,0,0,Home,0
+62,Male,Elective,0,3,6,7,1,0,0,1,0,0,1,Home,0
+61,Male,Emergency,2,2,4,7,0,2,0,1,1,0,1,Home,0
+53,Male,Emergency,1,1,4,10,0,2,0,0,0,0,3,Home,0
+45,Female,Emergency,0,2,6,3,0,0,0,1,0,0,2,Home,0
+95,Female,Emergency,1,0,4,6,1,1,1,0,0,0,3,Home,1
+46,Male,Emergency,1,0,5,9,2,2,0,0,1,1,1,Home,0
+42,Female,Elective,1,1,3,6,1,1,1,1,1,1,2,Home,0
+63,Male,Urgent,1,1,4,10,2,1,0,0,0,0,5,Home Health,0
+60,Male,Emergency,3,0,1,17,2,3,0,1,0,0,2,Home,0
+28,Female,Emergency,2,1,2,10,2,2,0,0,0,0,3,Home Health,0
+76,Female,Emergency,2,1,12,17,4,4,1,1,1,0,0,Home Health,1
+53,Male,Elective,4,1,1,11,4,2,0,0,0,0,2,Home,0
+34,Male,Urgent,0,1,12,9,1,0,0,1,0,0,2,Home,0
+78,Female,Urgent,2,0,5,10,0,2,0,1,1,0,2,Home,1
+67,Female,Elective,2,4,1,11,2,2,0,1,0,1,1,Home,0
+31,Male,Emergency,1,3,7,13,0,2,0,1,0,0,3,Home,0
+89,Male,Emergency,0,2,1,2,1,0,1,1,0,1,1,Home,0
+68,Female,Elective,1,0,7,11,2,3,1,1,1,0,3,Rehab,0
+55,Male,Emergency,1,2,5,6,4,1,0,0,0,0,1,Skilled Nursing,0
+85,Male,Urgent,1,1,4,15,2,4,1,1,1,0,0,Rehab,0
+58,Male,Urgent,0,2,5,10,2,1,0,0,0,0,1,Home,0
+54,Female,Urgent,1,1,5,10,2,1,1,1,0,1,1,Home,0
+42,Female,Emergency,0,1,4,9,1,0,0,0,0,0,3,Home,0
+66,Female,Emergency,0,1,13,14,1,3,1,1,0,1,1,Home,0
+64,Male,Emergency,0,1,10,12,0,1,1,1,1,0,2,Home Health,0
+55,Female,Urgent,1,2,7,12,1,1,0,1,0,1,3,Skilled Nursing,0
+40,Female,Emergency,1,0,3,12,0,1,1,0,0,0,2,Home,0
+57,Female,Elective,2,1,3,11,4,2,0,1,0,0,2,Rehab,0
+54,Male,Elective,2,1,5,7,3,1,0,1,0,1,1,Home,0
+30,Male,Elective,4,1,3,3,0,0,1,1,0,0,0,Home,0
+27,Male,Urgent,2,1,4,11,0,3,0,1,0,0,5,Home,1
+66,Female,Elective,0,1,7,7,0,1,1,0,0,0,7,Home,0
+18,Male,Elective,0,1,10,3,2,0,0,0,0,0,2,Home,0
+59,Female,Urgent,1,3,5,8,1,0,0,0,1,0,3,Home Health,0
+46,Male,Emergency,0,2,5,8,1,0,1,1,0,0,0,Rehab,0
+80,Female,Emergency,2,1,1,9,0,1,0,1,1,0,1,Home,0
+46,Male,Elective,3,1,7,15,2,2,1,1,0,0,5,Home,0
+68,Male,Elective,0,1,7,10,2,2,1,1,0,1,1,Home,0
+47,Female,Urgent,1,1,9,13,3,1,0,1,0,0,3,Rehab,0
+57,Female,Elective,1,1,18,14,2,2,1,1,0,0,3,Home,0
+69,Male,Elective,5,0,3,11,1,2,0,1,1,0,6,Home Health,0
+46,Male,Urgent,4,0,11,14,1,1,1,1,0,0,2,Home,0
+74,Male,Emergency,0,2,10,7,3,1,1,0,0,0,5,Skilled Nursing,0
+36,Female,Emergency,4,1,5,13,1,4,0,1,0,0,0,Home,0
+61,Male,Emergency,1,2,1,10,4,2,0,0,0,0,4,Home,0
+73,Male,Emergency,1,0,9,5,1,0,1,0,0,0,1,Rehab,0
+68,Female,Emergency,1,1,11,6,3,0,1,1,0,0,1,Home,0
+91,Male,Urgent,1,1,2,14,0,2,1,1,0,0,4,Home,0
+40,Male,Urgent,3,2,7,9,0,2,0,1,0,0,0,Home,0
+29,Female,Emergency,0,0,5,11,0,2,0,0,0,0,0,Home Health,0
+36,Male,Urgent,2,1,4,8,0,1,0,1,1,0,2,Home,0
+68,Male,Elective,4,0,1,18,1,5,1,1,0,0,0,Home,0
+64,Female,Elective,1,1,9,6,0,1,0,1,0,1,3,Home Health,1
+57,Male,Elective,0,1,3,8,2,1,0,0,1,1,3,Home,0
+34,Male,Elective,0,0,14,9,2,1,1,0,0,1,1,Home,0
+70,Female,Emergency,2,0,4,9,0,1,0,0,1,0,2,Skilled Nursing,1
+32,Female,Elective,1,1,3,12,2,1,0,0,0,0,5,Home,0
+77,Female,Urgent,0,2,3,10,1,1,0,1,1,0,2,Home,0
+95,Male,Emergency,2,1,4,16,2,2,1,0,0,0,2,Home Health,0
+62,Male,Elective,1,0,4,15,3,4,1,1,1,1,1,Skilled Nursing,0
+66,Female,Emergency,3,2,9,8,1,3,0,0,0,0,2,Home,0
+46,Male,Elective,1,1,4,9,2,1,0,1,1,0,3,Home,0
+21,Male,Urgent,1,2,10,15,2,2,0,1,1,0,1,Rehab,0
+44,Male,Emergency,2,2,9,6,3,0,1,1,0,0,1,Home Health,0
+34,Male,Elective,0,0,8,13,2,3,0,1,0,0,2,Home Health,0
+28,Male,Emergency,1,1,7,9,1,1,0,0,0,0,2,Home Health,0
+88,Female,Emergency,2,0,2,10,1,1,0,0,0,0,2,Home,0
+60,Female,Elective,1,0,8,10,0,0,0,1,1,0,0,Home,0
+62,Male,Emergency,3,1,9,11,3,1,0,1,0,0,3,Rehab,0
+49,Female,Emergency,1,1,11,10,2,1,0,1,0,0,2,Home,0
+52,Female,Emergency,4,0,1,15,1,2,0,0,1,0,2,Home,0
+73,Female,Emergency,1,1,9,10,4,3,1,1,0,1,3,Home,1
+54,Male,Elective,2,1,1,13,2,4,0,1,0,1,1,Home Health,1
+65,Female,Emergency,3,1,7,9,2,1,1,1,0,0,1,Rehab,1
+51,Female,Emergency,0,1,6,12,2,2,1,0,1,0,3,Home,0
+48,Female,Elective,1,1,2,15,0,3,0,1,0,0,1,Home,0
+28,Male,Elective,2,0,5,7,2,1,0,1,0,0,0,Rehab,0
+18,Female,Emergency,0,1,4,10,0,1,0,1,1,0,1,Home Health,0
+50,Male,Elective,2,1,6,4,1,1,1,0,1,0,0,Home,1
+56,Male,Elective,0,3,5,9,4,2,1,0,0,0,3,Home Health,0
+31,Male,Urgent,0,0,6,10,1,0,0,1,0,0,4,Home,0
+54,Female,Urgent,2,1,4,10,0,3,0,1,0,0,1,Home,0
+56,Male,Urgent,1,0,17,4,0,0,1,0,1,0,2,Home Health,0
+18,Female,Urgent,1,0,6,17,2,5,0,0,0,1,1,Home,0
+38,Female,Emergency,2,0,3,11,2,2,1,0,0,0,3,Home,0
+63,Male,Elective,1,0,3,11,2,4,0,1,0,0,3,Home,0
+62,Male,Emergency,1,0,7,9,1,2,0,0,0,0,1,Home,0
+33,Male,Emergency,0,3,22,7,0,1,0,0,1,0,0,Home,0
+58,Female,Elective,1,0,10,11,2,3,0,1,0,0,3,Home,0
+74,Male,Urgent,1,1,4,7,0,2,1,1,1,1,3,Home,0
+70,Male,Urgent,1,0,1,7,0,1,1,1,0,0,4,Home,0
+53,Male,Emergency,1,2,2,9,3,0,0,0,0,0,2,Home Health,0
+46,Male,Urgent,0,2,3,6,3,0,0,0,0,0,4,Home Health,0
+43,Male,Urgent,3,0,1,17,0,2,0,1,0,0,3,Home,0
+64,Male,Emergency,0,2,4,8,1,1,0,1,0,0,4,Home,1
+59,Female,Elective,3,2,7,15,2,4,0,1,0,1,4,Skilled Nursing,1
+67,Male,Emergency,0,1,3,15,1,3,0,0,0,1,2,Home,0
+58,Male,Elective,2,1,8,15,2,2,1,0,0,0,0,Home,0
+71,Female,Urgent,2,1,3,13,3,1,1,0,0,0,1,Home Health,1
+57,Male,Emergency,1,2,1,2,0,0,0,0,0,0,4,Home,0
+70,Female,Emergency,1,1,3,14,1,0,0,0,0,0,4,Home,0
+72,Male,Urgent,1,0,2,8,2,0,1,1,0,0,1,Home,0
+40,Other,Emergency,2,1,1,8,0,1,0,0,0,0,2,Home,0
+21,Male,Emergency,2,3,2,14,3,2,0,1,0,0,4,Rehab,0
+84,Female,Elective,4,1,1,11,3,1,0,0,0,0,2,Home Health,0
+60,Male,Emergency,1,2,1,10,1,2,1,1,0,0,2,Home,0
+22,Male,Urgent,0,1,3,13,1,2,0,0,0,0,2,Home Health,0
+41,Female,Emergency,1,2,3,10,0,2,1,1,0,0,4,Rehab,1
+70,Male,Emergency,0,4,15,3,4,0,1,1,0,0,2,Home,1
+50,Female,Emergency,0,1,2,15,0,4,1,0,0,0,1,Home Health,0
+45,Female,Elective,0,1,3,12,1,0,0,0,0,0,2,Skilled Nursing,0
+82,Male,Elective,1,1,5,5,3,1,0,1,0,0,1,Home,0
+35,Male,Urgent,1,0,8,10,4,3,0,0,0,0,2,Home,0
+40,Male,Emergency,0,0,10,12,1,1,1,0,0,1,1,Home,0
+59,Male,Elective,1,1,5,5,0,1,0,1,0,0,2,Home,0
+62,Female,Emergency,1,0,4,12,2,1,0,0,1,0,2,Home,0
+64,Male,Urgent,4,0,2,17,1,2,0,1,0,0,1,Rehab,0
+72,Female,Urgent,0,0,5,10,2,1,0,1,0,0,3,Home,0
+59,Male,Urgent,0,2,10,10,0,0,1,0,0,0,4,Home,0
+64,Female,Urgent,1,0,5,10,2,1,1,1,1,0,1,Home,1
+50,Male,Urgent,1,0,6,11,1,3,0,1,0,0,2,Home,1
+56,Female,Elective,0,0,8,15,1,2,0,0,0,0,1,Rehab,0
+57,Male,Emergency,1,0,6,10,1,3,1,0,0,0,1,Home,0
+59,Female,Elective,2,0,6,13,3,2,0,1,0,0,3,Home Health,0
+70,Female,Urgent,2,0,5,7,4,1,0,0,0,0,3,Home,1
+66,Female,Elective,2,0,2,7,2,1,0,1,1,0,0,Skilled Nursing,0
+56,Female,Urgent,3,1,5,7,1,1,0,0,0,0,1,Home Health,0
+40,Male,Elective,1,2,5,9,3,0,0,0,0,0,3,Home,0
+56,Female,Emergency,2,0,12,2,3,0,0,1,0,0,1,Home Health,0
+54,Female,Emergency,2,4,3,9,1,0,1,1,0,0,6,Rehab,0
+59,Male,Emergency,1,2,5,10,4,1,1,1,0,1,2,Home,1
+95,Female,Emergency,3,0,3,12,1,2,1,1,1,0,1,Home,1
+45,Male,Elective,3,1,12,7,3,1,0,1,0,0,4,Home,1
+63,Male,Emergency,0,1,9,18,1,6,1,0,0,0,2,Skilled Nursing,0
+75,Female,Emergency,1,1,5,8,6,1,1,1,0,0,4,Skilled Nursing,1
+57,Male,Emergency,0,1,1,5,2,0,1,0,0,0,2,Home,0
+95,Male,Emergency,1,1,9,9,0,1,1,1,0,0,0,Rehab,0
+48,Female,Urgent,1,0,1,10,0,2,0,0,0,0,5,Home,0
+61,Male,Emergency,1,0,1,15,3,2,1,0,0,0,0,Home,0
+40,Female,Emergency,1,0,8,12,2,3,0,0,1,0,2,Rehab,0
+48,Female,Emergency,3,1,6,5,0,0,0,0,0,0,2,Home,0
+60,Male,Elective,1,0,6,7,0,1,0,1,0,0,3,Rehab,0
+71,Male,Emergency,0,1,3,11,2,1,1,0,0,0,1,Home,0
+61,Female,Urgent,2,0,1,5,1,2,1,0,0,0,4,Rehab,0
+79,Male,Urgent,1,1,1,5,1,0,1,0,0,0,2,Home,0
+53,Other,Emergency,1,2,6,13,1,1,0,0,1,0,2,Home,1
+49,Female,Urgent,1,2,1,5,1,1,0,0,1,0,7,Home,0
+95,Female,Emergency,0,1,6,10,0,2,1,0,0,0,2,Home,1
+62,Female,Emergency,1,1,2,8,2,1,1,0,0,0,0,Home,0
+41,Female,Emergency,2,0,5,12,0,1,0,1,0,0,0,Skilled Nursing,0
+42,Female,Elective,0,1,2,15,1,2,0,1,0,0,2,Home Health,0
+37,Male,Urgent,3,2,8,11,1,2,0,0,0,1,3,Rehab,1
+73,Male,Emergency,3,0,5,15,1,4,1,1,0,0,1,Rehab,1
+48,Male,Emergency,0,1,5,15,3,1,0,0,1,0,1,Home Health,0
+57,Male,Urgent,4,0,2,2,3,0,0,1,0,0,1,Home Health,0
+54,Male,Emergency,0,0,1,15,0,1,0,1,0,1,0,Home,0
+69,Female,Emergency,0,1,6,8,0,1,0,1,0,0,4,Home,0
+39,Male,Urgent,1,2,3,7,2,0,1,0,0,0,1,Home,0
+35,Female,Emergency,1,1,4,12,1,3,0,0,1,0,2,Home,0
+59,Female,Emergency,3,0,4,8,0,0,0,0,0,0,4,Home Health,0
+66,Female,Emergency,1,1,4,7,2,0,0,1,0,0,2,Rehab,0
+61,Female,Urgent,2,2,9,9,1,1,0,1,0,0,2,Home,1
+40,Male,Elective,0,2,4,13,4,1,0,0,1,0,1,Home,0
+68,Male,Urgent,5,2,2,11,2,3,1,0,0,0,1,Home,1
+41,Female,Elective,1,1,7,10,5,0,1,1,0,0,2,Home,0
+45,Male,Urgent,1,0,6,13,1,1,1,1,0,0,3,Home,1
+37,Male,Urgent,2,0,2,11,1,1,0,0,0,1,3,Home,0
+80,Male,Elective,1,2,2,13,2,2,1,0,1,0,4,Home,1
+67,Male,Elective,2,0,5,10,1,0,0,1,1,0,2,Home,0
+66,Male,Emergency,1,0,1,5,3,1,1,0,0,0,4,Home,0
+79,Female,Urgent,1,0,5,10,2,2,1,1,1,0,3,Home Health,0
+95,Female,Emergency,0,0,11,12,0,1,0,1,0,0,2,Home,1
+23,Male,Emergency,0,1,7,6,0,0,0,0,0,0,4,Home,0
+41,Female,Urgent,2,1,11,9,1,1,0,0,0,0,4,Home,0
+43,Male,Emergency,0,2,4,9,1,1,1,0,0,1,2,Home,0
+39,Female,Elective,3,3,4,10,2,1,0,1,0,0,3,Home,1
+35,Female,Elective,1,0,5,11,2,3,1,1,1,0,2,Home,0
+49,Female,Urgent,1,1,6,11,0,3,0,1,0,1,0,Home Health,0
+32,Female,Emergency,0,1,6,12,3,3,0,1,0,0,5,Rehab,0
+61,Male,Emergency,1,1,2,10,2,3,0,0,1,0,2,Home,0
+56,Female,Emergency,1,1,4,5,2,0,0,0,0,0,3,Home Health,0
+64,Female,Urgent,2,0,9,8,1,0,1,1,0,0,2,Skilled Nursing,0
+65,Female,Urgent,2,1,2,10,0,0,0,1,0,0,2,Home,0
+66,Female,Emergency,2,0,5,9,0,2,0,1,0,0,2,Home Health,1
+48,Female,Elective,0,2,6,11,0,3,0,0,0,1,1,Home,0
+95,Other,Emergency,1,1,6,9,1,1,0,1,0,0,2,Home Health,1
+59,Male,Elective,3,0,1,16,0,2,0,0,1,0,2,Home,0
+20,Male,Elective,1,1,2,12,2,2,1,1,0,0,2,Home,0
+36,Male,Emergency,1,1,9,7,1,1,0,0,0,1,2,Home,0
+22,Male,Elective,2,2,9,11,1,0,0,0,0,1,0,Home,0
+55,Male,Elective,3,2,4,8,1,1,0,0,0,0,2,Home,0
+53,Female,Emergency,0,1,5,9,1,2,1,1,0,1,4,Home Health,1
+46,Male,Emergency,1,0,2,5,1,1,0,0,0,0,5,Home,1
+93,Female,Urgent,1,0,1,13,0,3,1,1,1,0,2,Home,0
+65,Female,Elective,2,0,1,12,1,1,1,1,0,0,1,Home,0
+69,Male,Urgent,1,1,1,15,1,4,1,1,0,1,2,Home,0
+37,Male,Emergency,0,1,5,6,2,0,0,1,0,1,2,Home,0
+36,Female,Emergency,2,0,4,7,3,0,0,0,0,0,6,Home,0
+56,Female,Emergency,2,0,5,8,0,1,1,1,0,0,0,Home,1
+58,Female,Emergency,0,0,5,9,1,2,1,0,0,0,3,Home,0
+20,Male,Elective,0,3,2,8,2,1,0,0,0,0,0,Home,0
+52,Female,Elective,0,0,5,13,1,3,1,0,0,0,0,Home,0
+55,Female,Elective,3,0,9,10,0,2,0,0,0,0,3,Home Health,1
+51,Female,Emergency,2,1,2,11,1,3,0,1,1,0,3,Home,1
+40,Male,Elective,0,0,4,8,1,2,0,1,0,0,5,Home,0
+45,Male,Emergency,1,0,7,5,2,0,1,0,1,0,3,Skilled Nursing,0
+52,Male,Emergency,0,1,9,10,0,3,0,1,0,1,3,Rehab,0
+57,Female,Emergency,2,1,6,15,2,4,0,0,0,0,3,Home,0
+66,Male,Elective,2,1,2,6,0,2,0,0,0,0,2,Home,0
+76,Male,Emergency,1,2,1,9,1,0,1,0,0,1,3,Skilled Nursing,0
+49,Female,Urgent,0,3,3,9,1,1,0,1,0,0,1,Home Health,0
+46,Female,Emergency,1,1,4,13,2,3,0,1,0,0,0,Rehab,0
+63,Male,Emergency,0,0,9,10,1,1,0,1,1,0,1,Home,0
+67,Female,Emergency,1,0,3,9,2,1,0,0,0,0,4,Home,0
+47,Male,Emergency,3,2,2,13,2,2,0,1,0,0,2,Skilled Nursing,0
+70,Female,Emergency,1,0,2,13,1,1,1,1,0,0,0,Home,0
+74,Male,Emergency,1,2,6,5,4,0,1,1,0,0,0,Home Health,0
+80,Male,Urgent,1,1,4,12,0,1,0,1,0,0,2,Home,0
+89,Male,Emergency,2,1,4,8,3,0,0,0,0,0,4,Home Health,0
+39,Male,Urgent,1,1,9,14,2,4,0,1,0,0,3,Rehab,0
+55,Female,Emergency,1,0,1,9,3,2,0,0,0,0,2,Home Health,0
+55,Female,Emergency,2,2,8,4,1,1,0,0,0,0,2,Home Health,0
+53,Male,Elective,1,0,1,8,4,0,0,1,0,0,1,Home,0
+43,Male,Emergency,3,2,7,11,2,1,0,0,1,0,3,Skilled Nursing,0
+27,Male,Emergency,0,0,5,7,1,1,0,1,0,0,1,Home,0
+57,Female,Urgent,4,1,5,13,0,1,1,0,0,0,3,Home,1
+40,Male,Elective,3,2,5,8,0,1,0,0,0,0,1,Home,0
+57,Female,Elective,2,1,7,9,1,2,0,1,0,1,0,Rehab,0
+40,Female,Emergency,0,1,2,3,2,0,0,0,0,0,2,Home,0
+34,Other,Emergency,3,0,6,11,2,2,1,0,1,1,3,Home Health,0
+59,Male,Emergency,0,0,8,14,3,2,1,1,0,1,5,Home Health,0
+58,Male,Emergency,0,0,4,19,2,3,0,1,1,1,1,Home Health,1
+66,Male,Emergency,3,0,3,15,1,1,0,1,1,0,1,Home,1
+95,Female,Urgent,2,2,1,11,2,0,0,1,0,0,2,Home,0
+60,Female,Elective,2,1,20,7,1,1,1,0,0,0,2,Home Health,1
+64,Male,Emergency,0,1,5,14,1,3,0,1,1,1,3,Home,0
+35,Female,Elective,4,0,1,17,0,4,0,0,0,0,0,Skilled Nursing,0
+31,Female,Emergency,2,0,2,13,2,3,0,1,0,0,5,Home,0
+85,Male,Elective,1,0,3,3,0,0,0,0,0,0,2,Home,0
+37,Male,Elective,1,1,8,15,0,1,0,0,0,0,1,Home Health,0
+35,Female,Urgent,1,0,2,12,0,2,0,0,0,0,6,Skilled Nursing,0
+54,Female,Elective,1,1,3,5,2,0,0,0,0,0,2,Home,1
+53,Male,Elective,0,1,7,11,1,1,0,0,1,0,2,Skilled Nursing,0
+38,Male,Elective,2,2,3,15,1,3,0,0,0,0,1,Home,1
+49,Male,Urgent,0,1,4,12,1,1,1,1,0,0,1,Rehab,0
+78,Female,Emergency,1,0,1,15,3,1,1,1,1,1,4,Home,1
+40,Male,Urgent,0,2,1,13,1,2,0,0,1,0,2,Home Health,0
+29,Male,Emergency,4,0,2,8,0,2,1,0,0,0,2,Home Health,0
+73,Female,Elective,3,0,4,10,3,1,1,0,0,0,1,Home Health,0
+64,Other,Emergency,1,2,4,11,2,2,1,0,1,0,0,Home,1
+43,Male,Urgent,1,1,5,12,1,1,0,0,0,0,7,Home,0
+25,Female,Emergency,1,3,9,20,2,3,0,0,0,0,2,Home,0
+41,Female,Emergency,2,0,3,11,2,0,1,0,1,0,3,Rehab,0
+54,Male,Emergency,0,0,1,14,2,2,0,1,0,0,3,Home Health,0
+77,Male,Emergency,0,2,7,19,2,4,1,1,0,0,1,Home Health,0
+35,Other,Emergency,2,0,5,7,1,0,0,0,0,0,9,Home,0
+53,Male,Urgent,1,0,7,13,0,3,1,0,0,0,2,Home,0
+68,Other,Emergency,0,1,5,9,1,1,1,0,0,0,1,Home,0
+18,Female,Elective,3,0,3,6,0,0,0,0,0,0,3,Skilled Nursing,0
+75,Female,Emergency,1,1,3,18,3,4,1,1,0,1,3,Home,1
+33,Male,Urgent,2,1,2,8,0,0,0,1,0,0,2,Home,0
+61,Male,Emergency,3,0,10,8,1,0,0,0,1,0,1,Home,0
+60,Female,Urgent,1,2,15,8,0,0,0,0,0,0,2,Home,1
+76,Female,Emergency,2,1,6,13,0,1,1,0,1,0,3,Home,1
+65,Male,Elective,0,0,3,8,3,1,0,0,0,0,5,Home,0
+18,Male,Elective,1,2,2,5,5,1,1,0,0,0,2,Skilled Nursing,0
+40,Male,Emergency,2,2,6,10,2,3,0,1,1,1,0,Home,1
+58,Female,Elective,1,1,1,10,1,2,1,1,0,0,1,Home,0
+51,Female,Urgent,2,2,6,3,0,0,0,0,0,0,3,Home,0
+64,Female,Emergency,1,1,2,12,0,3,0,1,0,0,1,Home Health,0
+70,Male,Emergency,2,2,1,7,2,2,0,1,1,0,2,Home,1
+67,Male,Urgent,1,1,11,11,5,1,0,0,0,0,2,Home,0
+51,Female,Urgent,1,2,7,13,1,1,1,0,0,0,0,Home,0
+20,Male,Urgent,1,0,1,8,1,1,0,0,0,0,1,Home,0
+46,Female,Emergency,2,1,8,5,0,0,1,1,0,0,2,Home,0
+63,Male,Emergency,4,1,2,14,1,3,0,0,0,1,3,Home,1
+34,Male,Urgent,1,1,8,12,3,2,1,1,0,0,1,Home,1
+67,Female,Emergency,0,0,4,10,3,0,0,1,1,0,1,Skilled Nursing,0
+72,Female,Elective,2,1,4,11,2,0,0,1,0,0,2,Rehab,0
+57,Female,Elective,0,3,4,9,1,2,1,0,1,0,2,Home,0
+18,Female,Emergency,1,2,4,11,3,2,0,0,0,0,1,Skilled Nursing,0
+31,Other,Emergency,0,0,2,12,0,2,1,0,1,0,3,Home,1
+91,Male,Emergency,0,0,11,11,1,1,1,0,1,0,2,Skilled Nursing,1
+45,Female,Emergency,0,0,6,7,0,1,0,1,0,0,2,Home,0
+18,Female,Elective,2,1,1,6,0,1,1,0,0,0,2,Home Health,0
+78,Male,Elective,2,1,3,10,0,2,1,1,0,0,2,Home Health,0
+55,Male,Emergency,2,0,11,11,0,2,0,1,1,0,1,Home,0
+76,Male,Urgent,3,1,1,8,1,0,1,0,0,1,3,Home,0
+60,Male,Emergency,0,1,6,5,0,0,0,0,0,0,1,Home,0
+64,Male,Elective,2,0,2,10,2,3,1,1,1,0,1,Home,0
+62,Female,Elective,1,0,2,7,2,2,1,1,1,0,2,Home,0
+68,Male,Urgent,0,1,4,2,1,0,0,0,1,1,5,Rehab,0
+95,Male,Emergency,1,2,6,7,0,1,1,0,1,1,4,Home,0
+73,Female,Emergency,1,0,5,6,5,1,0,1,1,0,5,Rehab,0
+25,Male,Urgent,2,0,2,12,0,4,0,0,0,0,5,Home,0
+63,Male,Urgent,4,2,11,11,0,0,0,1,0,0,4,Home Health,1
+77,Female,Elective,2,1,7,14,1,1,0,0,1,0,2,Home Health,0
+78,Male,Emergency,0,1,9,15,1,1,0,1,1,0,2,Rehab,0
+47,Female,Emergency,1,0,4,10,1,1,0,0,1,0,3,Home,1
+77,Male,Urgent,1,0,7,8,2,1,0,0,0,0,2,Rehab,0
+73,Female,Urgent,1,2,9,8,3,1,1,1,0,0,1,Home,0
+95,Female,Urgent,2,0,5,14,0,2,0,0,0,0,3,Home,1
+41,Male,Elective,1,1,5,5,0,0,0,0,0,0,0,Home,1
+45,Female,Urgent,2,1,6,11,2,1,1,0,0,0,3,Home,0
+49,Female,Emergency,2,0,6,8,2,0,0,1,0,0,4,Home,1
+46,Female,Emergency,3,1,5,2,0,0,0,1,0,1,3,Home,0
+38,Male,Elective,1,1,8,5,0,0,0,1,0,0,3,Rehab,0
+18,Male,Urgent,0,0,4,9,2,1,0,0,0,0,4,Home,0
+47,Female,Elective,0,1,11,11,0,2,0,1,0,0,0,Home,0
+62,Male,Urgent,2,3,1,13,1,0,0,0,0,0,1,Home,0
+46,Female,Urgent,0,0,7,16,0,3,0,0,1,0,3,Rehab,0
+92,Female,Elective,1,0,10,8,0,1,0,0,0,0,2,Skilled Nursing,0
+55,Male,Elective,0,1,3,8,0,0,0,1,0,0,3,Skilled Nursing,0
+80,Male,Emergency,0,0,3,7,1,1,1,1,0,0,4,Rehab,0
+60,Male,Emergency,2,1,11,9,3,1,1,0,0,0,2,Home,1
+71,Female,Emergency,0,1,7,13,1,2,1,1,0,0,3,Home,1
+60,Female,Emergency,2,2,7,10,3,1,0,0,0,0,2,Home,1
+81,Female,Elective,0,1,4,8,1,1,0,1,0,0,3,Home Health,0
+56,Female,Urgent,3,0,3,6,1,0,1,0,0,0,1,Home,1
+64,Female,Urgent,1,4,4,13,0,2,0,1,1,0,4,Home,1
+62,Female,Urgent,0,1,3,9,4,2,0,0,0,1,3,Home,0
+50,Male,Elective,1,0,4,8,0,0,0,0,0,0,1,Home,0
+63,Male,Elective,2,1,6,9,0,1,0,0,0,0,2,Skilled Nursing,0
+95,Male,Elective,1,0,3,14,1,1,0,1,1,0,2,Rehab,0
+50,Male,Emergency,1,1,2,8,3,1,0,0,0,0,4,Home,0
+63,Male,Urgent,1,1,10,7,4,0,0,1,0,0,5,Home,1
+79,Female,Emergency,1,1,3,8,2,1,0,1,0,0,2,Home,0
+77,Female,Urgent,0,2,3,11,1,3,0,0,1,1,5,Home,0
+55,Male,Emergency,0,0,1,7,2,1,1,1,0,0,1,Skilled Nursing,0
+18,Female,Urgent,1,0,5,15,0,3,0,1,0,0,4,Home,0
+65,Male,Elective,1,1,2,10,0,1,1,1,1,0,3,Home,0
+18,Female,Urgent,1,3,2,9,0,0,0,0,0,0,3,Home Health,0
+83,Male,Emergency,0,2,8,12,0,1,1,1,0,0,1,Home,0
+58,Male,Elective,1,0,13,11,0,0,0,0,0,0,1,Home,0
+74,Female,Urgent,2,3,3,12,1,2,0,0,0,0,4,Skilled Nursing,1
+38,Male,Urgent,0,0,7,14,0,2,0,0,0,0,4,Home Health,0
+26,Female,Urgent,1,1,5,8,0,2,1,0,0,0,2,Skilled Nursing,0
+60,Male,Elective,0,1,5,10,1,1,0,1,0,0,3,Home,0
+54,Female,Emergency,1,0,2,11,0,1,1,1,0,0,1,Rehab,0
+46,Male,Emergency,1,0,5,7,0,0,0,1,1,0,3,Skilled Nursing,0
+57,Male,Elective,0,1,7,8,0,1,0,0,0,0,0,Home,0
+95,Female,Elective,2,2,15,7,1,0,1,0,0,0,1,Skilled Nursing,1
+71,Other,Elective,1,1,1,11,2,1,0,1,0,0,1,Home,0
+75,Male,Urgent,3,1,7,7,1,1,1,1,0,0,2,Home,1
+71,Male,Elective,2,0,5,9,0,1,0,1,0,0,4,Home,0
+83,Female,Elective,0,1,4,14,4,3,0,1,0,0,2,Home Health,0
+51,Male,Elective,3,0,10,15,1,2,0,0,1,0,1,Home,1
+18,Male,Emergency,1,1,3,12,1,3,1,0,1,0,4,Home Health,0
+51,Female,Emergency,3,0,12,12,0,1,0,1,0,0,1,Home Health,0
+70,Male,Elective,0,1,1,13,2,3,1,1,0,1,3,Rehab,0
+37,Female,Elective,1,3,3,15,2,4,0,1,0,1,3,Home,0
+52,Male,Elective,0,1,8,14,0,2,0,0,0,0,3,Home Health,0
+42,Female,Urgent,2,2,5,10,1,0,1,1,0,0,1,Skilled Nursing,0
+84,Female,Emergency,0,2,2,14,0,2,1,0,1,1,1,Home,0
+69,Female,Urgent,0,2,3,10,2,1,0,1,0,0,1,Home,0
+67,Female,Elective,2,0,6,6,0,1,0,0,0,0,1,Home,0
+67,Male,Urgent,1,1,2,7,3,1,0,0,0,1,2,Home Health,0
+54,Male,Emergency,0,1,11,6,2,1,1,0,0,0,3,Home Health,0
+59,Female,Urgent,0,1,4,18,0,4,0,0,0,0,0,Home,0
+32,Male,Urgent,1,0,4,5,0,0,0,0,0,0,1,Skilled Nursing,0
+18,Female,Elective,1,1,6,9,2,0,0,1,0,0,0,Home,0
+58,Female,Elective,1,2,1,8,0,0,0,0,0,0,2,Home,0
+61,Male,Urgent,0,3,5,7,2,0,1,0,0,0,3,Rehab,0
+78,Female,Emergency,0,0,16,10,1,2,0,1,0,0,1,Skilled Nursing,0
+85,Male,Elective,1,3,4,11,2,3,1,1,0,0,1,Home,0
+85,Male,Elective,0,1,5,16,1,4,0,1,0,0,2,Home,1
+36,Male,Emergency,2,3,7,12,1,2,0,0,0,1,3,Home Health,0
+48,Male,Elective,0,1,11,7,0,1,0,0,0,0,4,Home,0
+64,Female,Emergency,0,1,5,6,1,0,0,1,0,0,4,Home Health,0
+95,Female,Emergency,0,2,4,10,0,2,1,1,1,1,2,Home,0
+83,Other,Elective,1,0,8,4,1,1,0,1,0,0,2,Home,0
+76,Male,Emergency,2,0,2,11,4,4,1,1,1,0,4,Home,0
+48,Female,Emergency,4,1,10,10,0,3,0,0,0,0,3,Home,1
+38,Male,Emergency,0,1,9,13,1,2,1,0,0,0,3,Home Health,0
+70,Male,Urgent,1,0,8,8,2,2,0,1,0,0,3,Rehab,0
+34,Female,Urgent,1,1,6,10,2,1,0,0,0,0,4,Skilled Nursing,0
+50,Female,Urgent,2,1,7,11,1,1,0,0,0,0,1,Home,0
+53,Male,Elective,1,0,7,9,1,0,0,1,0,1,2,Home,0
+85,Female,Emergency,2,0,5,6,1,0,0,1,0,0,5,Home,1
+48,Female,Elective,1,0,3,10,2,1,0,0,0,0,5,Home Health,0
+18,Female,Emergency,2,1,7,12,2,1,0,0,0,0,1,Home Health,0
+65,Male,Emergency,3,0,2,5,2,0,1,0,0,0,2,Skilled Nursing,0
+42,Female,Emergency,1,1,2,9,1,2,0,0,0,0,1,Skilled Nursing,0
+56,Male,Elective,2,1,11,8,0,1,1,0,1,0,2,Rehab,0
+53,Female,Urgent,0,0,2,13,1,2,1,0,0,0,1,Rehab,0
+50,Female,Urgent,0,0,9,3,3,0,0,1,0,0,2,Home,0
+70,Female,Urgent,0,1,2,12,2,3,0,1,0,1,2,Home Health,0
+26,Male,Urgent,1,2,4,12,0,2,1,1,0,0,1,Home,0
+45,Male,Emergency,1,1,4,7,1,1,0,1,0,0,1,Home,0
+68,Female,Elective,0,1,1,14,1,2,0,1,0,0,0,Home,0
+43,Male,Urgent,1,0,6,10,0,2,0,1,0,0,4,Home,0
+24,Female,Urgent,3,2,1,14,2,1,0,0,0,0,1,Home,0
+68,Male,Urgent,0,0,1,8,0,0,0,0,0,0,3,Home,0
+76,Male,Elective,0,1,1,12,0,1,1,1,0,0,1,Home,0
+54,Female,Elective,4,0,1,11,0,3,0,1,0,1,0,Home,0
+18,Male,Elective,3,1,8,17,1,2,1,1,0,0,0,Home,0
+68,Male,Elective,1,1,3,13,2,3,0,0,1,1,3,Home,0
+23,Male,Elective,1,1,3,15,4,3,0,0,1,0,0,Home,0
+61,Female,Emergency,1,3,4,9,1,2,1,1,0,0,4,Home,1
+38,Male,Elective,2,0,3,9,2,2,0,0,0,1,6,Home,0
+33,Male,Elective,3,1,2,6,4,0,1,0,0,0,2,Home Health,1
+47,Female,Elective,2,1,3,7,2,0,0,1,0,0,1,Home,0
+52,Male,Urgent,1,2,4,6,0,1,0,0,0,0,2,Home,0
+43,Male,Emergency,0,2,2,5,0,0,1,1,0,0,1,Skilled Nursing,0
+66,Female,Urgent,1,2,3,14,1,2,0,1,0,0,1,Home,0
+47,Male,Elective,0,0,8,15,0,3,0,1,0,1,3,Skilled Nursing,0
+74,Female,Emergency,0,0,3,13,4,3,0,0,0,0,5,Home,0
+60,Female,Elective,0,2,6,12,3,1,0,0,0,0,2,Home,0
+42,Female,Elective,2,1,6,12,2,2,0,0,0,0,2,Skilled Nursing,0
+39,Female,Emergency,6,1,1,6,2,1,0,1,0,1,1,Home,1
+24,Female,Emergency,1,1,6,7,5,1,0,0,0,0,2,Home,1
+61,Male,Urgent,4,2,8,9,1,2,0,0,0,0,1,Home,0
+48,Male,Emergency,1,1,6,6,3,1,1,1,0,0,2,Skilled Nursing,0
+18,Female,Urgent,5,0,3,12,4,2,0,0,0,0,4,Home Health,0
+45,Female,Urgent,1,1,1,5,3,0,0,0,0,0,5,Home,0
+38,Male,Elective,1,2,6,5,1,0,1,1,0,0,1,Home,0
+85,Female,Elective,1,1,3,14,0,2,1,0,0,0,1,Skilled Nursing,0
+23,Female,Elective,0,2,4,6,1,1,0,1,0,1,3,Home,0
+28,Male,Urgent,2,1,2,14,2,1,0,0,0,0,1,Home,0
+76,Female,Elective,1,3,4,8,6,1,1,1,0,1,3,Home,0
+81,Male,Emergency,0,1,4,7,1,1,0,1,0,0,2,Home,1
+41,Male,Elective,0,0,2,10,0,1,1,0,0,1,2,Home,0
+43,Male,Urgent,2,1,5,11,0,2,0,1,0,0,1,Home Health,0
+67,Female,Elective,4,0,11,7,2,0,0,0,0,0,0,Skilled Nursing,0
+18,Female,Urgent,0,0,8,8,1,2,0,1,0,1,0,Home,0
+20,Male,Elective,0,2,11,4,1,0,0,0,0,0,1,Skilled Nursing,0
+50,Male,Urgent,2,0,3,5,1,2,0,1,1,0,1,Home,0
+84,Female,Elective,2,1,2,7,0,1,1,0,0,1,1,Home,0
+47,Female,Elective,0,3,1,4,0,0,1,0,0,0,1,Home,0
+57,Male,Emergency,0,2,3,11,2,3,1,1,0,0,1,Home,0
+77,Female,Urgent,2,1,4,6,1,0,1,1,0,0,1,Home,0
+95,Male,Urgent,0,2,4,18,2,2,0,1,1,0,1,Home Health,1
+44,Female,Emergency,1,1,2,5,1,0,0,0,0,1,2,Skilled Nursing,0
+55,Female,Emergency,1,0,5,7,1,1,1,1,1,1,0,Rehab,0
+90,Female,Elective,3,1,4,12,1,2,0,1,0,0,1,Home,1
+26,Male,Elective,1,1,5,10,2,2,0,0,0,0,3,Home,0
+75,Male,Emergency,1,3,6,7,2,2,1,1,0,1,1,Rehab,1
+36,Female,Emergency,1,3,2,7,3,1,1,0,0,0,1,Home,0
+57,Female,Emergency,3,1,4,8,1,2,0,1,0,0,3,Home,1
+50,Female,Emergency,0,2,8,4,1,0,0,0,1,0,0,Skilled Nursing,0
+37,Female,Elective,1,1,5,11,0,1,1,0,1,0,2,Home Health,1
+36,Male,Emergency,0,1,4,12,2,2,0,0,1,1,3,Home,0
+60,Male,Urgent,2,0,2,14,2,5,1,1,1,0,2,Home,0
+74,Female,Elective,3,1,3,10,3,1,1,1,0,0,3,Home Health,0
+53,Male,Urgent,1,3,1,13,0,2,0,0,0,0,0,Home,0
+56,Male,Elective,0,0,7,10,0,0,1,1,0,0,4,Rehab,0
+66,Female,Emergency,1,0,2,7,3,2,1,0,0,1,0,Home Health,0
+37,Male,Elective,0,1,2,7,1,1,1,0,1,0,2,Home,0
+69,Female,Elective,0,0,1,11,1,1,1,0,0,0,5,Skilled Nursing,0
+71,Female,Urgent,2,3,2,8,3,0,1,0,0,0,3,Home Health,0
+95,Male,Elective,1,1,3,12,4,1,0,1,0,1,2,Home,0
+48,Female,Elective,2,0,9,17,2,2,0,1,0,0,1,Home Health,1
+46,Male,Elective,0,1,2,9,1,0,0,0,1,0,0,Home Health,1
+70,Male,Urgent,1,1,10,12,1,0,1,0,0,0,0,Home,0
+71,Male,Elective,1,2,9,6,3,1,1,0,1,0,1,Home,0
+45,Male,Emergency,1,1,9,8,2,2,0,1,0,0,0,Home,0
+47,Female,Urgent,1,0,6,13,3,0,0,0,0,0,1,Skilled Nursing,0
+65,Female,Elective,2,1,1,7,2,0,0,0,0,0,3,Home Health,0
+39,Male,Elective,1,1,8,10,0,0,0,0,0,0,2,Home Health,0
+47,Female,Elective,1,1,1,6,3,1,1,0,0,0,3,Home,0
+57,Female,Emergency,3,3,2,9,0,1,0,1,1,1,3,Rehab,1
+74,Female,Elective,1,0,3,7,0,2,1,0,0,0,2,Home Health,0
+44,Female,Elective,0,1,2,11,3,1,0,1,0,0,1,Home,0
+20,Male,Elective,0,0,7,18,1,4,0,0,1,0,2,Home,0
+19,Male,Elective,3,1,7,8,0,2,0,0,0,1,3,Home,0
+31,Male,Emergency,0,0,4,10,1,1,0,1,0,0,1,Skilled Nursing,0
+30,Male,Elective,2,2,6,5,2,2,0,1,1,0,2,Home,0
+52,Female,Urgent,0,0,4,14,3,3,1,0,0,0,4,Home,0
+32,Male,Emergency,0,0,4,7,1,1,1,1,0,0,3,Home Health,0
+42,Male,Emergency,3,1,3,12,3,2,0,0,1,0,0,Home,0
+40,Female,Emergency,2,1,2,13,0,1,0,0,0,0,1,Home,0
+47,Female,Emergency,0,0,1,5,2,1,0,0,1,0,4,Home Health,0
+80,Female,Emergency,1,0,7,8,1,0,0,0,0,0,2,Home,0
+68,Female,Urgent,2,0,2,13,0,2,1,1,0,0,2,Rehab,0
+55,Male,Emergency,2,0,2,4,1,1,1,1,0,0,2,Home,0
+46,Male,Emergency,1,2,2,10,2,1,0,0,0,0,2,Home,1
+47,Male,Elective,1,1,5,4,0,0,0,1,0,0,1,Home,0
+61,Female,Emergency,1,1,6,1,1,0,0,0,0,1,2,Home,0
+66,Male,Emergency,0,2,3,5,0,0,0,0,0,0,3,Rehab,0
+38,Female,Emergency,1,0,4,6,0,0,0,0,1,0,2,Home,0
+56,Female,Urgent,3,2,3,12,2,5,0,1,0,1,1,Home,1
+18,Female,Elective,1,1,7,9,1,1,0,0,0,0,6,Home Health,0
+59,Male,Elective,0,2,5,5,0,0,0,0,0,0,2,Home,1
+69,Female,Emergency,0,0,1,16,2,3,1,0,0,0,0,Home,0
+50,Male,Urgent,0,1,6,9,1,1,0,1,1,0,1,Home,0
+90,Male,Urgent,3,2,4,17,3,2,0,1,0,0,1,Home Health,1
+38,Male,Emergency,2,1,2,12,0,3,0,0,0,0,1,Home Health,0
+59,Male,Emergency,2,2,2,3,2,0,0,1,0,0,2,Home,1
+54,Male,Urgent,1,1,7,17,0,3,1,1,1,0,6,Home,1
+53,Female,Elective,2,0,7,3,3,0,0,0,0,0,1,Home,0
+53,Male,Emergency,0,1,4,16,0,3,0,0,0,0,0,Home Health,0
+57,Female,Emergency,1,0,3,13,1,1,0,0,0,0,3,Skilled Nursing,0
+71,Female,Emergency,4,0,2,13,0,2,0,1,0,0,3,Skilled Nursing,0
+81,Male,Urgent,1,2,2,5,0,1,0,1,1,0,0,Home,0
+55,Female,Emergency,1,1,3,9,3,1,1,1,0,0,4,Home,0
+70,Female,Elective,0,1,8,3,3,0,0,1,0,0,3,Home,0
+42,Male,Urgent,1,1,1,8,2,1,1,0,0,0,2,Home,0
+70,Male,Elective,2,2,4,15,3,4,0,1,0,0,4,Home,0
+41,Female,Elective,2,1,3,4,0,1,1,1,0,1,2,Home,0
+76,Male,Urgent,0,1,5,8,3,0,1,1,0,0,0,Home,0
+95,Other,Urgent,3,0,2,9,1,1,1,0,0,0,2,Rehab,0
+53,Female,Urgent,2,0,3,8,2,1,1,0,0,0,1,Home,0
+18,Male,Elective,4,0,7,12,4,1,0,0,0,0,2,Rehab,1
+45,Female,Elective,2,2,5,13,1,3,1,1,0,0,1,Home,0
+78,Male,Elective,0,1,3,12,3,1,0,1,1,0,1,Home,0
+66,Female,Elective,2,0,2,3,2,0,0,1,0,0,1,Home,0
+60,Female,Emergency,2,1,9,5,1,1,1,0,1,0,1,Rehab,0
+74,Male,Elective,2,0,1,17,0,2,0,1,0,0,0,Home,1
+64,Male,Elective,0,1,10,10,2,2,1,0,0,0,1,Rehab,0
+78,Male,Emergency,0,0,4,10,2,2,0,0,0,1,3,Home,0
+72,Male,Urgent,0,3,4,13,1,2,1,1,0,1,1,Home Health,0
+84,Male,Elective,1,5,8,16,1,2,1,1,0,0,4,Home,0
+62,Male,Elective,1,2,8,3,0,0,0,0,0,0,2,Skilled Nursing,0
+72,Male,Urgent,0,2,4,11,1,3,1,0,1,0,0,Home,0
+49,Female,Emergency,2,0,5,8,3,2,1,0,0,1,2,Home,0
+44,Female,Urgent,0,0,2,9,0,2,1,0,0,0,2,Home,0
+87,Male,Emergency,5,1,3,12,0,2,1,0,1,1,1,Home,1
+59,Female,Elective,1,0,2,9,2,1,0,1,0,0,4,Skilled Nursing,0
+70,Male,Elective,4,1,9,13,0,4,1,1,0,0,1,Home Health,1
+57,Female,Emergency,0,2,9,9,5,0,0,1,0,0,1,Home,0
+44,Female,Emergency,1,0,2,10,2,2,0,1,0,0,1,Home,0
+55,Female,Urgent,2,2,1,4,1,0,0,0,0,0,1,Home,0
+82,Male,Elective,0,0,4,5,2,1,0,1,0,1,3,Home,0
+66,Female,Urgent,1,3,10,11,0,2,0,1,0,0,3,Home,0
+22,Female,Elective,2,2,3,7,3,1,1,0,0,0,1,Home,0
+51,Female,Elective,2,4,15,5,3,0,1,0,1,0,2,Rehab,0
+89,Male,Urgent,1,1,1,9,1,1,0,1,0,0,1,Home,1
+51,Male,Urgent,1,1,2,10,1,3,0,1,1,0,5,Home,0
+21,Female,Elective,0,0,2,12,0,2,0,0,0,1,5,Home,0
+91,Male,Urgent,0,1,4,8,2,1,1,1,1,0,1,Home Health,1
+68,Female,Urgent,0,1,3,5,2,0,0,1,0,0,2,Home,0
+54,Female,Elective,0,0,10,4,4,1,0,0,0,1,3,Home,0
+48,Male,Emergency,2,0,3,15,2,5,0,1,0,0,2,Home,0
+76,Female,Urgent,2,1,7,14,0,4,0,0,1,0,3,Rehab,0
+45,Female,Elective,0,0,2,14,2,1,0,0,0,0,4,Home,0
+77,Female,Elective,0,1,3,8,0,1,0,1,0,0,3,Home,0
+65,Male,Elective,1,0,1,8,1,1,0,0,0,0,1,Home Health,0
+60,Female,Elective,1,0,10,9,0,2,0,0,0,0,5,Home,0
+58,Male,Emergency,2,0,4,12,1,3,0,1,1,0,0,Home,0
+52,Male,Elective,2,0,7,11,1,2,0,0,1,0,3,Home,0
+75,Female,Urgent,1,0,1,10,1,2,1,1,0,1,4,Rehab,0
+39,Male,Emergency,2,3,1,10,4,4,0,0,1,0,4,Home,0
+24,Female,Emergency,2,1,2,14,1,2,0,0,0,1,3,Home Health,0
+67,Female,Emergency,1,0,2,15,1,3,0,1,0,1,3,Home,0
+67,Other,Elective,1,1,8,12,1,2,0,0,0,1,1,Skilled Nursing,0
+64,Male,Urgent,2,0,3,14,0,3,0,1,0,0,2,Rehab,0
+63,Male,Urgent,3,1,6,15,4,3,0,0,0,1,2,Skilled Nursing,0
+49,Female,Emergency,2,0,12,11,2,3,1,0,0,0,2,Home Health,1
+70,Female,Urgent,1,1,3,11,2,1,1,1,0,0,4,Home,0
+54,Female,Elective,1,0,1,10,2,0,0,1,1,0,4,Home,0
+46,Male,Elective,2,0,2,14,0,3,1,1,0,1,2,Home,0
+49,Male,Elective,0,0,6,9,2,1,0,0,0,0,3,Home,0
+93,Male,Elective,2,2,2,4,2,0,1,1,0,0,1,Home,0
+22,Male,Elective,1,0,1,4,2,1,0,1,0,1,2,Home,0
+64,Male,Elective,2,0,18,7,5,0,0,1,0,0,1,Rehab,0
+23,Other,Urgent,1,1,8,10,1,1,0,0,0,0,2,Home,0
+53,Male,Emergency,1,0,2,8,3,1,0,0,1,0,3,Home,0
+47,Male,Urgent,1,4,14,7,0,0,0,0,0,0,3,Home,1
+18,Female,Emergency,0,2,16,14,2,2,0,1,0,0,2,Home,0
+62,Female,Urgent,1,1,12,8,1,0,0,1,0,0,3,Home Health,0
+48,Male,Elective,2,3,3,11,4,2,0,0,0,0,0,Skilled Nursing,1
+18,Female,Urgent,2,1,4,10,0,0,0,0,0,0,1,Home,0
+71,Male,Emergency,0,0,6,6,1,1,1,1,1,0,1,Home,0
+82,Male,Emergency,1,3,2,3,0,0,1,1,0,0,4,Home,0
+83,Male,Elective,3,0,8,9,3,3,1,1,0,0,5,Home,0
+62,Female,Urgent,1,1,5,3,1,0,1,0,0,0,3,Home,0
+56,Female,Elective,0,1,8,17,2,3,0,1,0,0,1,Home,0
+80,Female,Elective,0,0,3,11,2,0,0,0,1,1,4,Home,0
+87,Female,Emergency,1,1,5,8,2,2,0,1,0,1,2,Home,1
+77,Male,Urgent,1,1,1,6,1,1,0,0,0,0,1,Skilled Nursing,0
+37,Male,Emergency,0,0,3,8,0,3,1,1,1,0,3,Home,1
+59,Female,Emergency,3,2,3,14,0,3,0,1,0,0,2,Home,1
+63,Female,Emergency,1,0,6,17,1,2,0,0,1,0,3,Skilled Nursing,0
+21,Male,Emergency,1,2,7,17,0,4,0,0,0,0,0,Skilled Nursing,1
+64,Male,Elective,2,0,2,9,2,1,1,1,1,0,1,Home,0
+95,Male,Emergency,4,0,9,13,1,0,0,0,1,0,2,Home Health,1
+67,Male,Urgent,1,0,5,15,2,3,0,1,0,0,1,Home,1
+83,Female,Emergency,1,0,6,6,2,0,1,1,0,1,1,Home,0
+58,Male,Elective,1,0,7,10,2,1,0,1,1,0,1,Skilled Nursing,0
+54,Female,Urgent,1,0,2,7,0,0,0,1,0,0,2,Home,0
+62,Female,Elective,0,0,9,10,0,2,1,1,0,0,1,Home,0
+39,Female,Elective,1,1,2,12,0,1,1,0,0,0,2,Home,0
+37,Female,Urgent,2,1,4,12,0,1,0,0,0,0,1,Home,0
+79,Male,Emergency,0,3,3,7,0,0,0,0,0,0,0,Home,0
+81,Female,Emergency,2,0,14,10,2,2,1,0,1,0,1,Skilled Nursing,0
+36,Male,Urgent,0,1,2,22,1,6,0,0,0,0,3,Home,0
+73,Male,Urgent,2,0,12,12,1,0,1,0,1,0,5,Home Health,0
+53,Female,Urgent,0,0,10,14,2,5,1,1,0,1,3,Home,1
+61,Male,Elective,0,2,1,12,1,1,0,1,0,0,1,Home,0
+64,Female,Elective,0,2,2,11,3,1,1,0,0,0,0,Home Health,0
+74,Male,Emergency,4,1,2,7,2,0,0,1,0,0,2,Home,0
+57,Male,Emergency,2,3,6,11,0,1,0,0,0,1,2,Rehab,0
+82,Female,Emergency,1,0,9,11,2,3,1,1,0,1,2,Home,0
+61,Male,Emergency,4,3,2,19,1,3,0,0,0,1,0,Home,1
+67,Male,Urgent,0,0,1,14,0,3,0,0,0,0,4,Rehab,0
+39,Female,Emergency,3,0,6,10,1,2,1,0,0,1,4,Home,0
+95,Male,Emergency,1,0,4,12,2,1,1,1,0,1,1,Home,0
+64,Female,Emergency,3,3,1,7,1,1,1,1,0,0,1,Home Health,1
+69,Male,Elective,1,0,6,10,0,3,0,0,0,0,3,Home,0
+24,Female,Urgent,0,0,4,8,2,1,0,0,0,0,6,Home Health,0
+39,Female,Elective,1,2,2,10,2,1,0,0,1,0,3,Rehab,0
+79,Male,Elective,1,1,3,6,0,2,1,1,0,0,1,Home,1
+60,Female,Elective,2,0,12,3,1,0,0,1,0,0,2,Home Health,0
+19,Female,Elective,1,0,1,6,2,1,0,0,0,0,4,Home,0
+75,Male,Emergency,2,0,2,15,3,4,1,0,1,1,2,Rehab,0
+45,Male,Elective,2,0,1,15,2,2,1,0,0,0,2,Home,0
+82,Female,Urgent,2,1,3,10,1,3,0,1,0,0,0,Home,0
+53,Female,Elective,2,2,5,16,0,3,0,1,0,0,0,Home,0
+59,Female,Emergency,2,1,4,18,2,4,0,1,0,1,1,Home,0
+77,Female,Elective,2,1,4,11,0,3,0,0,0,0,3,Home Health,1
+38,Other,Emergency,3,1,5,7,0,1,0,0,0,0,1,Rehab,0
+36,Male,Elective,0,0,3,14,1,1,0,1,0,0,1,Home,0
+51,Female,Emergency,1,0,17,12,1,2,1,1,0,0,1,Rehab,0
+71,Male,Elective,1,2,4,10,2,3,1,1,1,0,0,Home Health,0
+30,Male,Elective,3,1,1,9,0,2,0,0,0,0,2,Rehab,0
+23,Male,Emergency,1,1,4,10,4,1,0,1,0,0,2,Home Health,0
+71,Male,Elective,2,1,6,8,1,1,0,0,0,0,1,Home,0
+44,Female,Emergency,0,1,7,9,0,2,0,0,0,0,2,Home Health,0
+48,Male,Urgent,2,2,6,6,1,0,1,0,0,0,2,Rehab,0
+20,Female,Elective,0,0,4,11,3,1,0,0,0,0,0,Home,0
+42,Male,Elective,0,1,2,9,0,1,1,0,0,1,2,Rehab,0
+55,Female,Emergency,1,1,5,5,1,0,0,1,0,0,1,Rehab,0
+73,Female,Emergency,2,2,4,12,4,1,0,0,0,0,0,Home,0
+40,Female,Emergency,1,2,2,11,0,2,1,1,1,0,2,Home,0
+86,Female,Emergency,0,3,4,6,1,0,1,1,0,0,2,Home,0
+42,Male,Emergency,1,0,7,11,3,2,0,0,0,0,2,Home,0
+42,Female,Elective,3,0,1,9,1,1,0,1,1,0,0,Home,0
+84,Male,Urgent,1,0,2,14,1,2,1,1,1,0,4,Home,0
+59,Male,Emergency,1,1,7,13,2,2,0,0,0,0,1,Home Health,0
+45,Male,Emergency,1,0,2,9,1,2,0,1,1,0,2,Home,0
+52,Female,Emergency,2,1,9,9,2,2,1,1,0,0,1,Home,0
+81,Female,Urgent,1,1,3,8,1,0,1,1,1,0,2,Home,0
+83,Female,Emergency,1,0,6,11,1,1,1,1,1,0,2,Rehab,0
+39,Male,Elective,0,0,6,8,0,2,0,1,0,1,1,Home,0
+54,Female,Emergency,2,0,4,3,0,0,0,0,0,0,2,Home,0
+57,Other,Elective,1,1,9,17,1,4,1,0,0,0,3,Home,0
+36,Male,Elective,0,2,4,8,1,0,1,0,0,0,1,Rehab,0
+54,Male,Emergency,2,2,5,10,0,0,1,0,0,0,1,Home,0
+55,Female,Emergency,1,1,1,6,0,1,0,1,0,0,1,Home Health,0
+77,Female,Urgent,2,1,12,6,2,0,0,1,0,0,1,Home,0
+78,Female,Elective,2,4,7,16,0,4,1,1,0,0,3,Home,1
+49,Male,Urgent,0,1,2,9,4,2,0,0,0,0,3,Home,0
+51,Male,Urgent,0,0,1,9,0,1,1,0,0,0,2,Home Health,0
+68,Male,Emergency,1,0,3,9,0,2,1,1,0,0,4,Rehab,0
+44,Female,Urgent,2,2,3,8,1,1,0,0,0,1,1,Skilled Nursing,0
+66,Male,Elective,2,2,4,11,0,1,0,1,0,0,2,Home Health,0
+53,Male,Urgent,2,1,9,5,0,0,1,1,0,0,1,Rehab,1
+37,Female,Emergency,2,1,9,10,1,0,0,0,0,0,2,Home,0
+37,Female,Urgent,3,1,7,6,0,1,0,0,0,0,0,Skilled Nursing,1
+82,Female,Elective,0,1,1,11,0,2,0,0,0,0,1,Home,1
+52,Female,Elective,1,0,11,10,1,2,0,1,0,0,4,Rehab,0
+86,Female,Elective,2,0,8,11,2,1,0,1,0,0,2,Home,0
+45,Female,Elective,4,1,6,6,0,1,0,1,0,0,2,Home,0
+61,Male,Urgent,0,1,3,6,1,1,1,1,1,0,0,Home,0
+95,Male,Emergency,3,1,6,3,2,0,1,1,1,1,2,Rehab,1
+35,Male,Emergency,1,0,1,12,1,2,1,0,1,1,3,Home Health,0
+19,Female,Emergency,1,0,6,9,1,0,0,0,0,0,4,Home,1
+79,Male,Emergency,1,1,8,11,0,4,0,1,0,0,3,Skilled Nursing,0
+39,Male,Elective,2,1,5,6,1,0,0,1,0,0,4,Rehab,0
+55,Male,Urgent,3,1,3,10,1,1,0,0,0,0,3,Skilled Nursing,0
+44,Male,Emergency,0,3,9,10,3,2,1,1,0,0,2,Home,1
+60,Other,Emergency,2,3,15,11,2,1,0,1,0,0,2,Home,0
+37,Female,Elective,0,3,6,7,0,1,0,1,0,0,7,Home,0
+52,Female,Urgent,2,0,7,9,2,1,0,0,0,0,2,Skilled Nursing,0
+64,Female,Urgent,3,2,4,13,2,5,1,1,0,0,3,Home,1
+36,Female,Elective,2,1,3,18,1,4,0,0,0,1,2,Home,0
+42,Male,Urgent,2,1,8,12,2,1,0,0,0,0,4,Home,0
+48,Female,Urgent,0,1,13,10,0,2,0,0,1,1,1,Home,0
+28,Female,Urgent,2,0,2,7,1,0,0,1,0,0,1,Home,0
+47,Female,Urgent,1,0,2,9,0,1,1,1,1,0,2,Home,0
+57,Female,Urgent,3,3,3,8,3,1,0,1,0,0,3,Home,1
+47,Female,Urgent,3,0,2,8,0,1,0,1,0,0,0,Home,1
+50,Female,Urgent,0,0,10,14,1,4,0,0,1,0,1,Home,0
+55,Female,Elective,1,2,9,11,3,0,1,0,1,0,0,Home,0
+43,Female,Elective,2,1,3,10,0,0,0,1,0,0,5,Home,0
+68,Female,Emergency,2,0,5,11,1,1,0,0,0,0,3,Rehab,0
+82,Female,Elective,1,0,2,14,1,3,1,1,0,0,2,Home,0
+46,Female,Emergency,1,1,4,9,2,2,1,0,0,0,2,Home,0
+64,Male,Emergency,2,1,2,13,5,1,1,1,0,0,1,Home,0
+50,Female,Emergency,2,1,3,7,1,3,1,0,0,1,1,Home,1
+62,Other,Emergency,3,0,2,6,3,0,0,1,0,0,2,Home,0
+85,Male,Emergency,1,1,9,7,0,0,0,1,0,0,3,Rehab,0
+65,Female,Elective,1,2,5,10,1,1,1,1,0,0,1,Home,0
+21,Male,Urgent,0,1,5,8,1,2,1,0,1,0,2,Home,0
+64,Male,Emergency,2,2,2,10,0,1,0,1,0,0,2,Home,0
+78,Female,Urgent,2,0,3,7,1,1,1,1,0,0,2,Home,1
+51,Male,Urgent,0,2,5,14,1,2,0,1,0,0,2,Home,0
+74,Female,Elective,0,0,13,10,1,1,0,0,1,0,3,Home Health,0
+42,Male,Emergency,0,1,4,9,1,1,0,1,0,0,3,Home,0
+27,Female,Elective,3,0,10,18,3,4,0,0,0,0,2,Home,0
+58,Male,Emergency,0,0,3,13,1,3,1,1,0,0,4,Home,0
+22,Female,Emergency,0,0,4,13,3,1,0,0,0,0,1,Home Health,0
+50,Male,Urgent,1,2,9,5,1,0,0,1,0,0,2,Skilled Nursing,0
+79,Male,Elective,0,2,7,9,1,1,0,0,0,0,4,Home,1
+19,Male,Emergency,2,0,2,6,2,1,0,0,0,0,2,Home,0
+31,Female,Urgent,1,0,6,13,4,0,0,1,0,0,2,Home,0
+35,Female,Emergency,0,0,6,9,3,2,0,1,0,0,1,Home,0
+54,Female,Emergency,0,1,6,12,1,2,0,0,0,0,2,Home,0
+48,Female,Emergency,2,1,2,8,1,1,1,1,0,0,1,Home,0
+82,Female,Emergency,1,1,1,13,2,2,0,1,0,0,1,Home,0
+73,Male,Elective,2,0,11,11,0,1,1,1,1,0,4,Home,0
+64,Female,Elective,3,0,16,13,1,1,1,1,0,0,1,Home,0
+58,Male,Urgent,3,1,6,15,3,2,1,0,0,0,2,Home,1
+62,Male,Elective,3,2,3,13,5,1,0,0,0,0,1,Home,0
+39,Female,Emergency,0,1,10,13,1,2,1,0,0,0,0,Home,0
+71,Male,Emergency,0,0,2,7,1,1,0,1,0,0,2,Home,0
+34,Female,Emergency,0,1,2,17,1,2,0,0,0,0,3,Home,0
+71,Female,Emergency,0,1,11,4,1,0,1,1,0,0,1,Home,0
+78,Male,Emergency,1,1,15,5,4,1,1,1,0,1,2,Home,1
+59,Female,Elective,2,2,3,9,0,1,1,1,0,0,1,Skilled Nursing,0
+52,Female,Urgent,0,0,2,6,1,0,0,0,1,0,0,Home Health,0
+63,Male,Emergency,2,0,4,7,1,1,0,0,0,1,2,Home,0
+18,Female,Emergency,0,0,2,14,2,2,0,0,0,0,3,Home,0
+61,Female,Emergency,1,1,1,12,2,2,0,1,0,0,0,Rehab,0
+53,Female,Emergency,1,0,1,4,0,0,0,0,0,0,1,Home,0
+54,Female,Emergency,0,3,5,6,1,1,0,0,1,1,3,Home,0
+68,Female,Emergency,1,1,4,11,1,0,0,1,0,0,2,Home Health,0
+54,Male,Emergency,2,1,9,7,1,0,1,0,0,0,0,Rehab,0
+33,Female,Emergency,1,0,11,11,0,1,1,1,0,0,2,Home,0
+52,Female,Elective,2,3,6,5,2,0,0,1,1,0,1,Home,0
+56,Male,Urgent,1,1,2,13,0,2,0,1,0,0,3,Home Health,0
+57,Female,Emergency,1,0,1,10,1,1,1,0,0,0,3,Home,0
+58,Male,Emergency,0,0,3,11,2,1,1,0,0,0,1,Home,0
+75,Male,Elective,1,0,3,11,0,2,0,1,1,0,0,Home,1
+34,Female,Emergency,3,0,2,5,0,0,0,0,0,0,5,Home,0
+58,Male,Emergency,2,1,6,13,1,2,0,1,0,0,0,Rehab,0
+80,Female,Emergency,0,2,6,17,2,5,0,0,0,0,3,Rehab,1
+22,Female,Elective,1,1,5,5,2,1,0,1,0,0,2,Rehab,0
+58,Female,Emergency,3,2,15,7,2,0,0,0,0,0,0,Home Health,0
+44,Male,Urgent,1,0,1,7,1,1,0,1,0,0,7,Home Health,0
+48,Male,Emergency,2,1,3,11,1,2,1,0,1,0,1,Home,1
+38,Female,Emergency,0,1,4,6,1,2,0,1,0,0,0,Home,0
+52,Female,Emergency,1,1,3,4,2,1,1,0,0,1,2,Home,0
+90,Male,Elective,1,0,3,8,1,1,0,0,0,0,5,Home,0
+31,Male,Elective,0,0,7,11,1,2,1,1,0,0,2,Home,0
+33,Male,Elective,0,0,2,10,1,0,0,0,0,0,1,Home Health,0
+30,Male,Emergency,1,2,2,6,3,1,0,1,0,0,3,Home,1
+88,Female,Urgent,2,1,6,11,2,3,1,0,1,1,2,Rehab,0
+46,Female,Emergency,0,4,6,5,0,1,1,0,0,1,1,Home,1
+55,Female,Emergency,0,0,1,11,2,2,1,0,0,0,1,Home,0
+47,Male,Elective,2,1,9,11,1,1,1,0,1,0,3,Home,1
+37,Male,Urgent,0,0,14,14,0,2,0,1,0,0,3,Home,0
+51,Male,Urgent,1,0,1,13,1,1,1,0,0,0,0,Home,0
+95,Female,Emergency,1,3,7,8,5,0,0,1,0,0,4,Home,0
+81,Male,Emergency,1,0,5,9,0,1,0,0,1,0,1,Rehab,1
+39,Male,Elective,1,0,5,11,0,2,1,0,1,0,2,Rehab,0
+67,Male,Emergency,1,1,9,12,2,1,0,0,0,0,3,Skilled Nursing,0
+39,Female,Urgent,1,2,5,9,0,3,0,0,0,0,3,Home,0
+21,Female,Elective,0,1,5,6,1,1,0,1,0,0,3,Home,0
+74,Female,Elective,1,1,3,12,0,1,1,1,0,1,0,Home,0
+77,Female,Emergency,0,2,9,12,2,2,0,1,0,0,5,Home Health,1
+75,Male,Emergency,3,0,1,16,0,3,1,1,0,0,3,Home,0
+46,Other,Emergency,2,4,8,9,0,2,1,0,0,0,4,Skilled Nursing,0
+52,Male,Urgent,1,0,2,7,2,1,0,0,0,0,0,Home Health,0
+69,Male,Urgent,2,1,4,12,2,3,1,1,0,0,0,Home,0
+62,Female,Urgent,1,1,2,8,0,1,0,1,0,0,3,Home,0
+48,Female,Emergency,1,0,3,10,1,1,0,1,0,0,2,Skilled Nursing,1
+24,Female,Urgent,1,0,2,8,0,1,1,0,0,0,2,Home,0
+57,Male,Emergency,0,3,4,16,2,4,0,0,1,0,2,Home Health,0
+76,Male,Elective,1,1,8,8,0,2,1,1,0,0,1,Home,0
+32,Female,Emergency,0,0,3,13,2,4,1,0,0,1,5,Home Health,0
+67,Male,Emergency,2,1,6,5,2,0,0,1,0,0,2,Home,0
+61,Female,Elective,3,1,3,10,1,2,1,1,1,0,3,Home Health,0
+69,Female,Elective,1,0,2,8,1,0,0,1,1,0,6,Home,0
+72,Male,Emergency,0,1,4,10,1,0,0,1,1,0,4,Home,0
+42,Male,Emergency,1,0,1,11,1,3,0,1,1,0,0,Home,0
+24,Male,Elective,0,0,3,5,2,1,1,0,0,0,3,Home,0
+45,Female,Elective,2,0,10,13,0,3,1,1,0,0,2,Rehab,0
+72,Female,Urgent,4,1,6,7,0,0,1,0,0,0,2,Rehab,1
+45,Female,Elective,0,1,4,6,2,0,0,0,0,1,3,Home Health,0
+42,Male,Elective,2,1,4,11,1,1,1,0,1,0,0,Rehab,0
+20,Male,Emergency,2,2,8,7,2,1,0,0,0,0,3,Home,0
+88,Female,Emergency,1,1,3,7,2,1,0,0,0,0,8,Home Health,0
+71,Female,Emergency,0,1,3,10,0,0,0,0,0,0,0,Home,1
+70,Female,Emergency,2,0,1,11,1,1,0,0,0,0,5,Home,0
+73,Female,Urgent,0,0,4,11,0,2,1,1,0,0,1,Home,0
+66,Male,Emergency,1,0,6,6,1,2,0,1,1,0,3,Home,0
+50,Female,Elective,1,0,3,7,3,1,1,1,0,0,4,Home,0
+52,Female,Urgent,2,1,5,8,3,0,1,1,1,0,3,Skilled Nursing,0
+47,Male,Elective,1,2,3,5,0,0,0,0,0,0,0,Home,0
+95,Female,Urgent,3,0,6,7,0,1,1,1,0,0,1,Home,1
+66,Female,Emergency,3,1,5,13,0,2,0,1,0,0,2,Rehab,1
+46,Male,Emergency,0,0,2,10,2,1,0,0,0,0,3,Home,1
+64,Male,Emergency,2,0,3,4,3,0,0,1,0,0,2,Home,0
+36,Male,Urgent,1,2,4,12,1,2,1,0,1,0,3,Rehab,1
+84,Male,Elective,1,3,4,19,2,5,0,1,0,0,2,Home,1
+42,Male,Emergency,5,1,11,11,1,2,0,0,0,0,1,Rehab,1
+65,Female,Emergency,3,1,4,17,1,1,1,0,1,1,2,Skilled Nursing,0
+75,Female,Urgent,0,3,10,10,0,1,0,0,0,0,2,Home,0
+62,Male,Emergency,2,0,2,6,0,0,0,1,0,0,3,Rehab,0
+57,Other,Emergency,1,0,5,11,3,2,1,1,1,1,0,Home,0
+55,Female,Emergency,0,1,7,12,2,2,0,1,1,0,1,Home,0
+54,Female,Urgent,1,0,1,13,3,3,1,0,0,0,1,Home,0
+44,Male,Urgent,0,1,6,8,1,1,1,0,0,1,3,Home Health,0
+46,Male,Elective,0,0,1,10,6,0,0,0,0,0,3,Home,0
+83,Female,Emergency,2,2,3,6,2,0,0,0,1,0,1,Home Health,1
+53,Male,Emergency,0,0,4,8,2,2,1,0,0,0,2,Home,0
+40,Female,Emergency,1,2,11,13,2,2,1,1,1,0,2,Home,1
+45,Male,Elective,1,2,6,9,0,2,1,0,1,0,4,Skilled Nursing,1
+76,Female,Emergency,1,0,3,7,5,1,0,1,0,0,0,Skilled Nursing,0
+68,Female,Emergency,1,1,8,10,1,2,1,1,1,0,4,Home Health,0
+66,Female,Elective,0,0,1,9,2,2,1,1,0,1,4,Skilled Nursing,0
+50,Female,Emergency,0,0,1,10,3,2,0,1,1,0,1,Rehab,0
+66,Female,Urgent,0,1,5,8,1,2,0,0,0,0,5,Home,0
+43,Female,Emergency,0,2,3,15,1,4,1,0,1,0,1,Home,0
+50,Male,Emergency,1,2,4,11,2,0,0,1,1,0,1,Home,0
+73,Female,Elective,1,3,1,17,3,3,0,1,1,0,0,Home,0
+72,Female,Urgent,4,2,9,9,1,0,0,1,1,0,2,Rehab,1
+36,Male,Urgent,2,0,8,1,3,0,0,1,0,0,2,Rehab,0
+39,Female,Emergency,0,1,1,6,6,1,1,0,0,0,5,Home,0
+57,Male,Urgent,1,0,2,6,1,0,0,1,0,0,1,Home Health,0
+88,Male,Emergency,0,0,10,17,3,5,1,0,1,0,3,Home,0
+19,Female,Elective,1,2,3,5,1,1,0,0,0,0,3,Rehab,0
+60,Male,Urgent,3,0,2,13,3,3,1,1,0,1,4,Rehab,1
+29,Female,Elective,2,0,5,3,2,0,1,0,0,0,1,Home,0
+43,Male,Emergency,0,0,3,10,2,1,0,0,0,0,2,Home,0
+48,Female,Urgent,2,1,1,5,0,0,0,0,0,0,1,Home,0
+47,Male,Emergency,2,1,12,13,3,2,1,1,0,0,1,Home,0
+45,Female,Emergency,0,0,1,5,4,0,0,1,0,0,2,Home,0
+55,Female,Urgent,1,1,4,16,2,4,1,1,0,1,1,Home,0
+45,Female,Emergency,0,0,7,16,1,4,1,1,0,0,1,Rehab,0
+27,Male,Elective,2,0,9,5,2,0,0,1,0,0,0,Home,0
+70,Male,Elective,1,1,6,8,1,1,0,0,0,1,0,Home,0
+69,Female,Emergency,3,3,8,8,3,2,1,1,0,0,1,Home,0
+71,Female,Elective,2,2,7,15,0,3,1,0,0,0,3,Home,0
+26,Male,Elective,2,2,4,6,1,0,0,0,1,0,2,Skilled Nursing,0
+61,Male,Emergency,0,1,2,7,0,0,0,0,0,0,2,Home Health,0
+68,Female,Elective,1,1,3,5,0,1,0,1,1,1,3,Home,0
+35,Female,Elective,2,0,2,11,1,1,1,1,0,0,3,Rehab,0
+55,Male,Emergency,0,0,5,10,0,1,0,0,0,1,1,Skilled Nursing,0
+53,Female,Urgent,1,0,2,10,3,2,0,1,0,0,2,Home,0
+90,Female,Emergency,1,0,4,9,4,2,0,1,0,0,4,Home,0
+92,Male,Urgent,1,0,3,6,1,0,0,1,1,0,1,Home,0
+23,Female,Urgent,0,1,5,9,0,0,1,0,1,0,3,Home,0
+95,Male,Emergency,2,2,4,11,3,2,1,1,1,1,1,Rehab,1
+38,Female,Elective,1,1,4,11,2,0,1,0,0,0,2,Home,0
+74,Female,Elective,3,0,1,9,0,0,1,0,0,0,2,Home,1
+73,Male,Elective,0,1,3,12,4,2,0,1,0,0,2,Home,0
+36,Male,Urgent,3,1,1,6,1,0,0,1,0,0,3,Home,0
+64,Female,Emergency,2,1,6,8,1,2,0,0,0,0,0,Home,0
+53,Male,Elective,2,2,3,6,1,0,0,1,0,0,4,Rehab,0
+66,Male,Urgent,1,2,3,10,1,1,1,1,0,0,1,Home,0
+59,Female,Elective,1,0,5,8,3,1,0,1,0,0,2,Home,0
+78,Female,Elective,0,1,4,6,1,0,0,0,0,0,1,Home Health,0
+56,Male,Emergency,0,0,5,10,1,1,1,1,0,0,0,Home,0
+52,Male,Urgent,0,1,5,9,0,2,1,1,0,0,3,Home,0
+76,Male,Urgent,0,0,4,17,2,2,0,1,1,0,4,Rehab,0
+66,Male,Elective,1,1,2,4,3,0,0,1,0,0,0,Home,1
+69,Male,Emergency,0,1,1,12,2,4,0,0,0,0,4,Rehab,0
+42,Male,Emergency,0,0,2,17,0,1,0,1,0,0,2,Home,0
+35,Male,Urgent,1,2,11,6,1,1,0,1,0,0,1,Home,0
+44,Male,Emergency,3,3,4,8,0,0,0,1,0,0,0,Home,0
+43,Male,Emergency,2,0,6,8,2,1,0,1,0,1,3,Home Health,0
+70,Male,Elective,2,2,3,13,2,3,1,0,0,1,1,Rehab,0
+74,Male,Urgent,1,0,3,9,1,2,0,1,0,0,2,Skilled Nursing,0
+52,Male,Emergency,0,1,2,12,2,1,0,0,0,0,0,Home,0
+82,Female,Emergency,1,0,6,9,0,0,0,1,0,0,1,Rehab,0
+81,Male,Emergency,0,1,3,13,3,2,1,1,0,0,1,Home,0
+60,Male,Elective,0,1,6,10,1,2,0,0,0,0,2,Home,0
+39,Male,Urgent,2,2,1,11,3,2,0,0,0,0,5,Home Health,0
+85,Female,Emergency,2,1,6,12,2,1,0,1,0,0,3,Rehab,0
+54,Male,Emergency,1,0,2,9,4,1,1,0,1,1,1,Home,0
+57,Male,Elective,2,2,2,12,2,1,0,0,0,0,1,Rehab,0
+49,Male,Elective,2,1,7,6,1,0,0,0,0,1,2,Home Health,0
+38,Female,Elective,3,0,8,11,3,0,0,0,0,0,3,Rehab,0
+27,Male,Emergency,0,0,4,15,1,4,1,1,0,0,3,Home,0
+67,Female,Emergency,3,2,8,3,1,0,1,0,0,0,2,Rehab,0
+40,Male,Emergency,0,0,3,10,0,2,0,0,1,0,4,Rehab,0
+95,Male,Elective,0,0,3,13,1,0,0,0,0,0,4,Home Health,0
+34,Female,Urgent,1,1,9,10,2,2,0,0,0,0,1,Home,0
+31,Male,Elective,2,1,1,10,1,4,0,0,1,0,4,Home,1
+65,Female,Urgent,1,1,6,12,0,2,1,0,1,0,3,Rehab,0
+84,Female,Emergency,0,1,4,11,2,3,0,0,1,0,2,Home,0
+56,Female,Emergency,1,1,5,7,3,0,0,1,0,0,2,Skilled Nursing,0
+66,Female,Elective,0,1,4,9,1,2,1,1,1,0,2,Home,0
+20,Male,Elective,0,0,5,14,3,1,0,0,1,0,2,Skilled Nursing,0
+42,Female,Urgent,0,1,4,12,1,1,1,1,0,0,7,Home Health,0
+35,Female,Emergency,2,1,5,11,2,1,0,0,1,0,1,Home,0
+19,Male,Emergency,1,0,6,10,2,1,1,0,0,0,3,Home Health,0
+57,Male,Emergency,1,1,3,14,0,0,0,1,1,0,2,Home,0
+18,Female,Emergency,1,0,4,13,0,4,1,0,0,0,2,Home,0
+30,Male,Urgent,1,1,5,16,4,3,0,0,0,0,0,Home,0
+45,Male,Urgent,1,1,8,11,3,1,1,1,0,0,3,Home,1
+39,Male,Emergency,1,2,1,3,0,0,0,1,0,0,2,Rehab,0
+63,Male,Elective,2,1,2,7,0,1,0,1,0,0,2,Home,0
+61,Female,Urgent,0,1,12,11,0,1,0,1,0,0,1,Home,0
+72,Male,Urgent,1,5,5,9,1,2,0,1,1,0,2,Home Health,0
+69,Male,Urgent,1,2,5,9,1,1,0,0,0,0,4,Home,1
+77,Male,Elective,1,0,16,11,3,1,1,1,1,0,2,Home,1
+55,Male,Elective,0,1,5,9,2,0,0,1,0,0,2,Home,0
+61,Male,Elective,1,2,3,12,2,2,0,0,0,0,2,Home,0
+65,Female,Urgent,0,0,1,5,1,0,0,1,0,0,0,Skilled Nursing,0
+58,Male,Elective,3,1,4,11,3,2,1,1,0,0,0,Home Health,0
+47,Male,Emergency,2,2,4,6,0,0,0,1,0,0,1,Home,0
+49,Male,Emergency,0,0,7,12,1,0,1,0,0,0,2,Skilled Nursing,0
+39,Female,Emergency,3,1,7,8,2,0,1,0,0,0,3,Home,0
+63,Male,Elective,3,3,6,12,4,3,0,1,0,0,5,Home,1
+53,Male,Elective,0,0,8,10,1,1,0,1,1,0,1,Home,0
+42,Male,Elective,2,2,5,5,3,0,1,1,0,0,2,Home,0
+42,Male,Elective,3,1,1,3,2,0,0,1,0,1,5,Home Health,0
+32,Male,Urgent,1,0,3,11,2,4,1,0,0,0,2,Home,0
+74,Male,Elective,2,3,3,12,0,3,1,1,0,0,2,Home,1
+56,Female,Urgent,1,2,4,10,2,0,0,0,0,0,2,Home,0
+39,Female,Urgent,1,1,8,12,1,2,0,0,0,0,3,Home,0
+70,Female,Elective,0,0,4,10,1,0,1,0,0,0,4,Rehab,0
+44,Male,Emergency,1,2,4,10,1,0,0,0,0,0,0,Home,0
+28,Male,Urgent,2,0,17,11,1,2,0,1,0,0,0,Home Health,0
+74,Female,Emergency,0,1,2,11,3,0,1,0,0,0,5,Home Health,1
+45,Female,Urgent,2,0,5,15,1,2,0,0,0,0,2,Home,0
+47,Female,Elective,2,0,3,6,0,0,0,0,1,1,2,Home,0
+56,Female,Elective,2,1,5,12,4,3,1,1,1,0,0,Home,0
+77,Male,Urgent,1,1,9,6,0,1,0,1,0,0,2,Home,0
+55,Male,Urgent,0,1,7,12,1,3,0,0,0,1,0,Home,0
+32,Male,Urgent,0,1,5,8,1,1,0,0,0,0,1,Rehab,0
+65,Female,Emergency,3,1,4,5,0,1,0,1,0,0,2,Home,0
+46,Male,Urgent,2,1,8,12,2,4,0,0,0,0,3,Home,0
+91,Female,Emergency,0,1,7,8,3,1,0,1,0,0,3,Home,0
+55,Male,Urgent,1,0,4,14,2,3,1,0,0,0,0,Skilled Nursing,0
+18,Male,Urgent,2,1,16,19,0,5,0,0,0,0,3,Rehab,1
+62,Female,Urgent,3,2,2,8,3,0,0,0,0,0,4,Home,1
+92,Female,Emergency,2,1,15,5,0,0,1,0,0,0,1,Home,0
+85,Male,Emergency,1,4,8,10,1,0,1,0,1,0,0,Skilled Nursing,1
+90,Male,Emergency,1,2,1,8,0,2,0,1,0,0,2,Home,1
+36,Male,Emergency,0,2,3,4,3,0,0,0,0,0,6,Skilled Nursing,0
+72,Male,Elective,1,3,5,15,2,3,1,0,0,0,2,Home,1
+41,Female,Urgent,0,1,1,13,3,5,1,0,0,1,1,Home,0
+59,Male,Emergency,1,0,7,15,2,2,0,0,1,0,1,Home Health,0
+31,Female,Emergency,0,2,4,15,2,5,0,1,1,0,2,Home,0
+43,Female,Elective,2,1,7,10,1,1,0,0,0,0,3,Home,0
+42,Male,Urgent,2,2,7,3,2,0,1,1,0,0,1,Skilled Nursing,1
+72,Male,Urgent,0,1,3,9,2,2,0,0,1,0,5,Home,0
+70,Female,Elective,2,0,3,14,2,1,1,1,1,0,3,Home,0
+60,Female,Elective,0,1,1,9,1,3,0,0,0,0,1,Home,0
+29,Female,Elective,0,0,16,15,4,3,0,1,0,0,2,Skilled Nursing,0
+49,Female,Elective,0,0,6,5,2,0,1,0,0,0,0,Home,0
+41,Female,Elective,4,2,2,7,5,0,0,1,0,0,3,Home,0
+72,Female,Elective,1,0,4,14,1,2,0,1,1,0,5,Home Health,0
+77,Male,Elective,1,0,8,11,1,1,0,0,1,0,1,Home,0
+75,Female,Urgent,1,0,4,2,1,0,1,1,0,0,2,Home,0
+41,Female,Emergency,0,1,1,17,1,6,0,1,0,0,4,Skilled Nursing,0
+18,Female,Elective,1,1,7,11,1,1,1,1,1,0,1,Home,0
+21,Male,Elective,1,2,1,9,4,2,0,0,1,0,0,Home,0
+82,Male,Elective,1,0,7,8,0,0,1,0,0,0,4,Home,0
+47,Female,Urgent,2,1,5,11,1,1,0,0,0,0,1,Home Health,0
+41,Male,Urgent,0,3,4,14,0,3,0,1,0,0,1,Home,0
+86,Male,Urgent,1,0,4,10,1,2,0,1,0,0,2,Rehab,1
+79,Male,Emergency,2,2,3,11,3,1,1,1,1,0,1,Home Health,1
+55,Female,Emergency,1,1,6,20,3,4,0,0,0,1,3,Home,0
+49,Male,Emergency,1,3,2,10,0,2,0,1,0,0,4,Skilled Nursing,1
+52,Female,Emergency,0,2,3,11,2,4,0,1,1,1,1,Rehab,0
+59,Female,Urgent,1,1,10,8,3,0,1,1,0,0,1,Skilled Nursing,0
+85,Female,Elective,2,0,15,9,3,0,1,0,1,0,1,Skilled Nursing,0
+63,Female,Emergency,1,1,4,10,3,1,1,0,0,0,4,Home,0
+69,Female,Urgent,0,0,5,8,2,0,1,1,0,1,1,Home,0
+77,Female,Urgent,2,1,2,19,3,3,0,1,1,1,4,Home,1
+33,Male,Emergency,0,1,2,9,1,0,0,1,1,0,2,Home,0
+69,Male,Urgent,1,2,1,13,2,2,1,1,1,0,2,Home,0
+49,Female,Emergency,3,1,1,7,1,2,0,1,1,0,2,Home,0
+18,Female,Emergency,1,0,3,10,0,1,1,0,0,0,2,Home,0
+18,Female,Emergency,4,0,8,9,2,2,0,0,0,0,1,Home,0
+36,Female,Emergency,1,0,4,7,0,1,0,0,0,0,2,Home,0
+65,Female,Urgent,2,0,10,10,2,3,1,1,1,0,0,Home Health,1
+57,Female,Elective,1,4,3,12,0,2,0,0,1,0,2,Rehab,1
+59,Male,Elective,1,0,9,7,2,0,0,0,0,0,3,Rehab,0
+92,Male,Emergency,2,0,18,3,2,0,1,1,1,0,4,Home,1
+31,Male,Emergency,0,2,5,9,1,0,0,1,0,0,3,Home,0
+54,Female,Emergency,1,0,1,9,1,1,1,0,0,0,2,Rehab,0
+61,Male,Emergency,1,1,1,12,2,2,0,0,0,0,2,Home,0
+41,Female,Urgent,0,1,1,12,1,2,0,1,0,0,1,Skilled Nursing,0
+56,Male,Emergency,1,1,2,6,4,0,0,1,0,0,3,Home Health,0
+25,Female,Emergency,4,1,7,15,2,2,0,0,0,0,0,Home,0
+82,Female,Urgent,2,1,3,14,1,5,1,0,0,0,2,Home,0
+42,Female,Urgent,1,0,9,6,1,1,0,1,0,0,0,Home,0
+94,Female,Elective,0,0,3,9,0,1,0,0,1,0,5,Home,1
+54,Female,Elective,2,0,17,7,0,2,1,1,0,0,4,Home,0
+75,Male,Emergency,1,0,10,5,3,2,0,1,0,0,0,Skilled Nursing,0
+54,Male,Elective,2,0,3,18,0,2,1,0,0,0,1,Home,0
+54,Male,Emergency,2,3,2,19,5,5,0,1,0,1,3,Skilled Nursing,0
+44,Male,Urgent,0,2,10,14,1,4,1,0,0,0,2,Home Health,0
+57,Female,Emergency,0,0,2,11,0,2,0,1,0,1,2,Home Health,1
+61,Female,Urgent,4,0,3,12,1,2,1,1,0,1,4,Skilled Nursing,1
+40,Male,Urgent,0,1,2,11,0,1,0,0,0,0,0,Home,0
+53,Female,Elective,2,0,5,10,3,1,0,1,0,0,2,Home,0
+43,Female,Elective,0,1,9,8,1,1,0,1,1,0,1,Home,0
+95,Male,Elective,3,2,3,11,1,1,1,1,0,0,5,Home,1
+53,Female,Elective,1,1,8,8,2,1,0,0,0,0,5,Home Health,0
+84,Other,Emergency,0,2,5,11,2,3,1,0,0,1,3,Home Health,1
+51,Male,Elective,5,4,2,13,2,1,1,1,0,0,2,Home,1
+60,Male,Urgent,2,0,3,9,0,1,0,1,0,1,2,Skilled Nursing,0
+30,Male,Emergency,1,0,1,8,4,0,0,1,0,0,5,Home Health,0
+47,Female,Emergency,0,4,1,8,2,1,0,1,0,0,3,Home Health,0
+59,Female,Elective,1,0,12,11,2,3,0,0,1,1,3,Home,0
+85,Male,Urgent,0,0,4,6,2,1,0,1,0,0,2,Home,0
+59,Male,Elective,2,1,4,9,5,0,0,1,0,1,2,Home,1
+81,Female,Elective,1,0,4,9,2,0,0,1,1,0,3,Home,0
+67,Male,Elective,0,2,2,13,1,1,1,1,0,0,4,Home,0
+86,Female,Urgent,0,2,3,5,1,0,0,0,0,0,3,Home,0
+54,Male,Elective,0,0,5,9,1,2,1,1,0,1,5,Skilled Nursing,0
+95,Female,Urgent,0,0,1,10,1,2,1,1,1,0,0,Home,0
+46,Female,Emergency,0,0,1,8,2,1,0,1,0,0,1,Home Health,0
+40,Female,Emergency,1,2,2,13,1,1,0,1,0,0,1,Rehab,1
+32,Male,Emergency,1,1,2,9,1,2,0,0,0,0,0,Home,1
+95,Male,Emergency,2,1,9,9,1,0,0,1,0,0,1,Home Health,0
+71,Female,Elective,2,0,2,13,1,3,0,1,0,1,2,Home,0
+49,Female,Emergency,0,4,5,12,0,2,1,1,0,0,2,Rehab,0
+79,Male,Elective,2,0,2,3,1,1,1,1,0,0,5,Skilled Nursing,0
+68,Male,Emergency,0,0,5,3,1,0,0,1,0,0,2,Home,0
+92,Male,Elective,0,1,5,10,3,1,0,0,0,0,0,Home Health,0
+26,Female,Urgent,1,0,11,5,2,0,0,0,0,0,3,Skilled Nursing,0
+50,Male,Emergency,0,1,2,8,2,0,0,0,0,1,2,Skilled Nursing,0
+46,Female,Emergency,2,1,2,7,2,0,0,0,0,0,4,Home Health,0
+18,Male,Emergency,0,0,19,4,3,0,0,0,0,0,3,Home,0
+75,Male,Emergency,1,2,9,9,1,0,1,1,0,0,2,Rehab,1
+50,Male,Elective,2,0,3,13,2,1,0,0,0,0,1,Home,1
+69,Female,Emergency,1,2,2,8,0,1,1,1,1,0,2,Rehab,0
+95,Female,Urgent,1,1,2,14,1,3,1,1,0,1,0,Rehab,1
+48,Female,Elective,1,0,9,8,1,0,0,0,0,0,5,Rehab,0
+47,Male,Urgent,1,0,2,9,2,0,0,0,0,0,5,Skilled Nursing,0
+57,Male,Elective,1,2,2,12,1,0,0,1,1,0,1,Home,0
+74,Male,Emergency,1,1,2,19,2,5,0,1,0,1,5,Home,0
+44,Male,Elective,4,1,6,12,1,2,1,1,0,0,1,Rehab,0
+43,Male,Urgent,1,0,3,12,2,3,0,1,0,0,1,Home,0
+75,Female,Emergency,1,0,9,13,2,3,1,1,0,0,2,Home,0
+62,Male,Elective,0,3,14,5,1,0,0,0,0,0,2,Home,0
+18,Female,Urgent,1,1,5,16,1,3,1,1,1,0,4,Home,0
+32,Female,Emergency,1,1,5,3,0,0,1,1,0,0,1,Home Health,0
+84,Female,Elective,3,1,3,2,3,0,1,1,1,0,1,Rehab,0
+63,Female,Elective,0,0,4,14,2,2,0,1,0,0,3,Home,0
+41,Female,Urgent,0,1,1,3,2,0,0,1,0,0,1,Home Health,0
+52,Female,Elective,0,0,5,1,1,0,0,1,0,0,5,Home Health,0
+55,Male,Elective,1,1,7,11,1,2,1,1,0,0,4,Rehab,0
+69,Male,Elective,0,2,2,10,0,0,0,1,1,0,3,Skilled Nursing,0
+29,Female,Emergency,0,0,12,9,2,1,0,1,0,0,1,Home,0
+39,Male,Urgent,1,1,3,5,2,0,0,1,0,0,3,Home,0
+60,Female,Emergency,1,0,10,16,1,1,0,0,0,0,1,Home,0
+53,Male,Urgent,0,2,6,11,0,1,0,0,0,0,2,Rehab,0
+66,Female,Urgent,1,0,1,8,0,1,1,1,0,1,1,Rehab,0
+32,Female,Urgent,3,1,8,8,1,1,1,0,0,0,0,Home,0
+62,Female,Elective,2,1,4,10,1,1,1,1,0,0,2,Home,0
+76,Female,Elective,2,0,6,15,2,0,0,1,1,0,3,Home Health,0
+64,Male,Emergency,0,2,3,8,0,0,0,0,0,1,0,Home,0
+58,Female,Urgent,0,1,4,15,5,2,1,0,1,0,2,Home,1
+53,Female,Emergency,1,0,1,7,0,0,0,0,0,0,0,Rehab,0
+39,Male,Urgent,1,1,6,9,1,1,0,1,1,0,4,Rehab,0
+54,Female,Elective,2,1,4,7,2,1,1,0,0,0,1,Home,0
+79,Female,Urgent,1,1,5,8,2,0,0,0,0,1,0,Home Health,0
+53,Female,Emergency,0,2,6,10,2,1,0,0,0,0,1,Home,0
+38,Male,Elective,3,2,5,18,1,2,0,1,1,0,2,Home,0
+46,Female,Elective,3,2,6,8,2,0,0,0,0,0,1,Home,0
+59,Female,Elective,0,0,1,5,2,1,0,1,1,1,2,Home,1
+48,Female,Elective,0,0,3,6,0,1,0,0,0,0,1,Rehab,0
+64,Male,Emergency,1,0,1,9,0,1,1,1,1,0,6,Home,1
+65,Female,Urgent,1,0,1,2,2,0,0,1,0,0,1,Home,0
+72,Female,Urgent,0,0,6,11,4,1,0,1,1,0,3,Home,0
+82,Male,Elective,1,1,14,10,2,1,1,1,0,0,2,Home,0
+74,Male,Elective,1,0,1,10,2,1,0,1,1,0,1,Home,0
+37,Female,Emergency,1,0,6,7,2,2,1,0,0,0,2,Home,0
+38,Female,Elective,0,1,3,18,3,5,0,0,0,1,6,Rehab,0
+54,Male,Emergency,0,0,4,6,1,1,0,0,0,0,4,Home,0
+46,Female,Emergency,0,2,6,7,1,2,0,1,0,0,0,Home,0
+33,Male,Elective,1,1,5,12,1,2,0,0,0,0,2,Home,0
+47,Female,Emergency,1,1,3,11,0,2,0,0,0,0,2,Home,0
+46,Female,Emergency,1,1,3,4,0,1,1,1,0,0,3,Home,0
+42,Male,Emergency,4,1,5,9,0,0,0,0,0,0,1,Rehab,0
+49,Female,Urgent,1,1,1,17,1,5,1,1,0,0,1,Rehab,1
+77,Male,Elective,2,0,6,9,0,2,0,0,1,1,4,Home,0
+59,Female,Urgent,3,2,3,15,1,4,0,1,0,1,4,Home,1
+95,Female,Urgent,0,2,10,12,3,3,0,0,1,0,1,Home,0
+58,Female,Elective,0,3,4,18,1,4,1,0,0,1,3,Skilled Nursing,0
+49,Male,Emergency,1,3,9,10,0,1,0,0,0,0,4,Home,0
+55,Female,Urgent,0,2,2,5,0,1,0,0,0,0,3,Home,0
+60,Male,Urgent,1,1,2,8,1,1,1,0,0,0,3,Skilled Nursing,0
+63,Male,Elective,3,1,2,4,4,0,0,1,0,0,0,Rehab,0
+94,Male,Emergency,0,0,11,7,1,2,1,0,1,0,2,Home,0
+39,Female,Emergency,0,1,4,13,2,1,1,0,0,0,4,Home,0
+71,Female,Emergency,2,1,2,12,4,3,1,0,1,0,2,Skilled Nursing,0
+59,Male,Elective,3,0,5,12,1,2,1,1,0,0,0,Home,0
+25,Male,Emergency,1,2,2,10,2,0,0,0,0,0,3,Home,0
+70,Male,Elective,0,0,5,13,4,2,0,1,1,0,2,Home Health,0
+79,Male,Elective,3,2,4,11,1,0,0,0,0,1,0,Home,0
+39,Female,Elective,1,1,2,13,2,2,0,1,0,0,3,Rehab,0
+55,Male,Elective,1,1,4,12,2,2,1,0,1,0,2,Skilled Nursing,0
+22,Male,Emergency,0,0,4,14,1,3,1,1,0,0,1,Home,0
+31,Female,Emergency,2,1,7,10,1,1,0,0,0,1,3,Home Health,0
+75,Female,Urgent,2,1,1,8,1,1,0,0,0,0,3,Home,1
+46,Male,Emergency,2,0,3,10,2,1,0,0,1,0,2,Skilled Nursing,0
+34,Male,Urgent,2,2,5,10,2,1,0,0,0,0,2,Rehab,0
+59,Male,Emergency,0,1,2,14,1,4,0,0,0,0,2,Home,0
+45,Female,Elective,1,1,3,18,0,3,1,0,0,0,2,Home Health,0
+46,Male,Urgent,0,1,2,4,3,0,1,1,0,0,3,Home,0
+69,Female,Urgent,1,3,3,4,2,1,0,1,0,1,3,Home,0
+33,Female,Urgent,3,0,2,9,1,2,1,0,0,0,1,Home,0
+38,Female,Elective,2,0,14,15,0,3,1,0,0,0,1,Home Health,0
+58,Female,Elective,2,1,1,8,0,1,0,0,1,0,3,Home Health,0
+73,Female,Elective,1,1,2,12,1,2,1,1,0,0,0,Home Health,1
+79,Male,Emergency,0,2,4,14,0,3,1,1,0,0,2,Skilled Nursing,1
+42,Male,Emergency,0,4,4,9,2,2,0,0,0,0,3,Home,0
+73,Female,Emergency,0,1,9,9,2,2,0,1,0,0,2,Home,0
+40,Male,Emergency,2,2,1,9,1,0,0,1,0,0,4,Home Health,0
+90,Female,Elective,2,0,1,18,1,5,1,1,1,1,1,Home,0
+33,Male,Urgent,0,1,3,10,0,1,1,0,0,0,2,Home,0
+80,Female,Urgent,3,2,4,10,1,0,1,1,0,0,2,Home,0
+43,Female,Emergency,3,0,3,9,0,1,0,0,0,1,1,Home,0
+93,Female,Elective,3,0,7,7,2,0,0,1,0,0,2,Rehab,0
+66,Male,Elective,1,0,1,15,1,3,1,1,0,0,4,Home,0
+36,Female,Urgent,1,2,2,9,2,2,1,1,1,0,3,Skilled Nursing,0
+45,Female,Elective,1,0,6,7,2,1,0,0,1,0,2,Rehab,0
+70,Male,Elective,2,1,4,6,0,1,0,1,0,0,1,Skilled Nursing,0
+75,Male,Emergency,2,1,9,9,0,1,1,1,1,1,3,Home Health,1
+54,Male,Elective,3,1,4,20,1,4,0,0,0,1,3,Home Health,0
+56,Male,Emergency,1,0,1,7,1,1,1,1,1,0,0,Home,0
+69,Female,Emergency,0,1,8,12,1,3,0,1,0,0,3,Home,0
+58,Male,Elective,2,0,7,10,0,0,0,0,0,0,1,Home,0
+30,Male,Emergency,1,1,5,7,1,0,0,0,0,0,1,Home,0
+40,Male,Urgent,0,0,15,13,0,1,0,1,0,0,3,Home,0
+59,Female,Elective,0,0,4,11,2,2,0,1,0,0,1,Home,0
+78,Male,Elective,0,0,4,12,0,0,0,0,0,1,1,Home,0
+86,Female,Elective,3,2,7,8,1,0,1,1,0,0,2,Home,0
+70,Female,Elective,1,0,5,7,3,0,0,1,0,0,2,Skilled Nursing,0
+60,Male,Urgent,2,2,4,6,1,0,1,1,0,0,2,Rehab,0
+69,Male,Elective,2,1,1,6,2,1,0,0,1,0,3,Skilled Nursing,1
+42,Female,Emergency,2,0,1,11,3,3,0,0,0,1,0,Home,0
+52,Male,Emergency,0,2,1,12,3,1,0,0,0,0,1,Rehab,0
+39,Female,Emergency,3,3,3,11,3,1,0,1,0,0,4,Home,1
+31,Female,Urgent,1,2,9,11,1,3,0,1,0,0,2,Home,0
+61,Male,Emergency,0,1,12,12,4,1,0,1,0,1,2,Home,0
+59,Female,Emergency,2,1,10,11,2,2,1,0,0,0,4,Skilled Nursing,0
+68,Male,Urgent,1,1,10,9,3,1,1,0,0,0,2,Home,0
+65,Female,Emergency,1,0,2,8,0,1,0,1,0,0,1,Home,0
+60,Male,Emergency,0,0,4,12,3,3,1,1,0,0,1,Home,0
+66,Female,Emergency,0,0,2,9,4,2,0,0,1,0,4,Home,0
+54,Female,Emergency,3,1,5,7,0,0,0,0,0,0,2,Home Health,0
+63,Male,Emergency,1,0,3,11,0,3,1,0,0,0,2,Home Health,0
+41,Female,Urgent,0,3,1,15,0,3,1,1,0,0,1,Home,0
+62,Male,Emergency,1,3,5,10,0,0,0,1,0,0,4,Home Health,0
+68,Male,Elective,2,0,2,15,1,4,1,1,0,0,3,Home,0
+42,Female,Emergency,0,1,4,18,4,4,0,1,1,0,1,Home,0
+56,Male,Emergency,1,0,3,8,2,0,0,0,0,0,3,Home,0
+43,Female,Emergency,0,0,6,11,4,4,0,0,0,0,2,Rehab,0
+45,Female,Emergency,1,0,4,17,4,3,0,0,1,1,0,Home,1
+34,Male,Emergency,1,1,4,10,4,2,0,1,0,0,2,Home,0
+79,Female,Elective,0,2,10,13,2,3,1,1,1,0,4,Home,0
+75,Female,Urgent,2,0,3,10,4,0,0,0,0,1,1,Home Health,0
+65,Male,Elective,0,0,5,14,1,0,0,1,0,0,3,Home,0
+92,Female,Urgent,1,0,3,16,3,3,1,1,0,0,1,Home,0
+51,Male,Emergency,1,4,17,16,3,2,1,0,0,1,2,Home,0
+95,Male,Elective,1,1,8,14,0,2,1,1,1,0,0,Home,1
+51,Female,Emergency,3,1,12,13,1,2,0,1,0,1,2,Home,0
+60,Male,Elective,2,0,4,7,1,0,1,0,1,0,3,Home,0
+47,Male,Emergency,1,2,8,10,2,0,1,1,1,0,1,Home,0
+62,Female,Elective,1,0,1,20,2,5,1,0,0,0,1,Home,0
+71,Male,Elective,0,2,1,11,2,1,1,1,0,0,2,Home,0
+53,Female,Emergency,0,0,3,14,2,2,0,0,1,0,1,Home,0
+89,Female,Emergency,3,0,5,9,1,1,0,1,0,0,1,Home,0
+60,Female,Elective,1,2,9,10,2,3,1,0,0,0,3,Rehab,0
+60,Female,Elective,1,1,4,12,0,2,1,1,1,0,2,Skilled Nursing,0
+38,Female,Emergency,1,1,3,15,0,3,1,1,0,1,2,Home,0
+63,Female,Elective,2,2,7,9,2,1,1,1,0,0,1,Rehab,0
+52,Male,Urgent,1,0,11,10,4,2,0,1,0,0,6,Home,0
+43,Female,Elective,2,0,7,7,2,1,0,1,0,0,0,Home,0
+40,Female,Urgent,1,0,6,10,1,1,0,0,0,0,1,Rehab,0
+95,Female,Emergency,0,2,8,9,1,0,1,1,0,0,2,Skilled Nursing,0
+50,Female,Emergency,3,1,8,9,1,2,1,0,1,0,5,Home,1
+27,Female,Urgent,0,1,7,12,1,2,1,0,0,0,1,Home,0
+42,Female,Elective,1,0,8,12,2,2,0,1,0,0,0,Home,0
+54,Female,Elective,0,1,5,11,1,1,0,1,0,0,2,Home,1
+65,Male,Urgent,2,0,13,10,0,2,1,1,0,0,4,Skilled Nursing,0
+66,Female,Elective,2,1,1,10,2,2,1,0,0,1,1,Skilled Nursing,0
+68,Male,Urgent,1,0,6,11,1,3,0,1,0,1,4,Skilled Nursing,0
+43,Male,Urgent,0,1,2,8,1,0,0,1,0,0,2,Home Health,0
+61,Female,Emergency,2,0,5,12,2,2,1,0,0,1,1,Home Health,0
+38,Female,Urgent,2,0,1,8,3,1,0,0,0,0,3,Home Health,0
+43,Female,Urgent,2,0,3,7,4,0,1,0,0,0,2,Rehab,0
+38,Male,Elective,3,0,3,14,1,3,0,1,0,0,3,Home,0
+32,Female,Emergency,0,0,6,13,0,3,0,1,0,0,0,Rehab,0
+75,Female,Urgent,0,1,3,8,1,1,1,0,0,0,3,Home Health,0
+68,Male,Emergency,3,2,3,10,1,2,1,1,1,0,3,Home,1
+74,Male,Elective,0,4,7,10,5,2,0,0,0,0,0,Home,0
+56,Male,Elective,0,0,9,7,1,1,0,0,0,0,4,Rehab,0
+70,Female,Elective,3,3,3,6,0,0,0,1,0,1,0,Home,1
+22,Female,Urgent,2,0,10,12,2,0,0,0,0,0,4,Home,0
+71,Female,Urgent,0,0,7,17,0,4,1,0,0,1,0,Home,1
+58,Male,Emergency,4,1,10,12,3,1,0,1,0,0,3,Home,0
+67,Female,Elective,0,2,4,9,3,1,1,1,0,0,0,Rehab,0
+62,Male,Emergency,2,0,3,8,2,1,1,0,1,0,0,Skilled Nursing,0
+36,Female,Elective,2,2,4,14,3,2,0,0,0,0,0,Home,0
+27,Female,Urgent,2,0,6,9,1,2,0,0,0,0,3,Home,0
+41,Female,Urgent,1,0,4,13,2,1,0,0,0,0,1,Home,0
+66,Male,Urgent,0,0,4,13,1,0,0,1,0,1,3,Home,0
+68,Male,Urgent,1,0,7,8,1,1,1,1,0,0,2,Home,0
+29,Female,Urgent,4,0,3,9,1,0,0,1,0,0,3,Home,0
+36,Female,Urgent,0,1,5,8,1,1,1,0,1,0,5,Skilled Nursing,0
+41,Female,Elective,1,3,1,10,1,2,0,0,0,0,1,Home,0
+48,Male,Emergency,2,0,4,9,3,2,0,0,0,0,3,Rehab,0
+29,Male,Urgent,1,1,3,12,0,2,1,0,0,0,1,Home,0
+28,Male,Emergency,1,0,3,6,0,0,0,0,0,0,1,Home,0
+39,Male,Urgent,1,1,2,8,2,1,1,1,0,1,3,Home,1
+57,Male,Elective,2,0,3,7,2,1,1,0,0,0,3,Home,0
+33,Female,Urgent,0,1,6,12,0,0,0,1,0,0,0,Rehab,0
+53,Male,Emergency,2,0,2,7,2,1,0,0,1,0,0,Home,0
+75,Male,Urgent,2,0,1,11,2,2,0,1,0,1,2,Rehab,0
+30,Female,Urgent,1,0,6,11,3,2,0,1,1,0,1,Home,0
+51,Female,Emergency,0,1,15,10,1,1,0,0,0,0,3,Rehab,0
+74,Female,Urgent,1,0,2,6,0,0,0,1,0,0,0,Rehab,0
+47,Male,Urgent,2,2,13,9,3,3,0,1,0,0,1,Home,1
+44,Female,Emergency,1,1,1,16,1,4,1,0,0,0,2,Home,0
+77,Female,Urgent,3,2,6,9,2,2,1,1,0,0,1,Rehab,0
+49,Female,Urgent,0,0,2,3,1,0,1,0,0,0,2,Home Health,0
+76,Male,Elective,0,0,15,12,0,1,0,0,0,0,2,Home,0
+63,Female,Emergency,2,1,4,13,1,5,1,1,1,0,2,Home Health,0
+48,Male,Elective,1,1,3,12,3,3,1,1,1,0,2,Home,0
+64,Male,Emergency,3,1,1,12,2,3,0,1,0,0,0,Home,0
+61,Male,Urgent,1,1,7,9,0,2,1,0,0,0,1,Rehab,0
+74,Male,Elective,2,1,7,9,3,2,1,1,0,0,0,Home,1
+45,Male,Elective,2,1,10,5,0,0,0,0,1,0,0,Rehab,0
+56,Male,Elective,1,3,5,12,2,1,1,0,1,1,0,Home,1
+54,Male,Emergency,5,3,3,8,1,1,1,1,0,0,1,Home,1
+68,Female,Emergency,0,0,9,10,3,2,1,1,0,0,1,Home Health,0
+36,Female,Emergency,3,0,3,13,1,2,0,1,0,1,1,Home,0
+74,Female,Urgent,0,2,1,7,3,1,1,0,0,0,0,Home Health,0
+64,Female,Emergency,0,2,6,13,0,3,1,0,1,0,3,Home,0
+30,Female,Elective,1,1,8,14,1,4,1,1,1,0,3,Skilled Nursing,0
+78,Female,Emergency,1,2,1,7,3,1,1,0,1,0,2,Home,1
+95,Male,Elective,1,2,5,15,3,0,1,1,0,1,0,Home,0
+74,Male,Emergency,3,2,7,10,1,1,1,1,0,1,2,Home,1
+82,Female,Elective,2,0,3,12,1,0,0,1,1,0,2,Skilled Nursing,1
+57,Male,Emergency,1,0,12,3,0,1,0,0,0,0,4,Home,0
+23,Female,Emergency,0,1,2,10,3,2,0,0,0,0,2,Home,0
+20,Female,Emergency,2,0,2,7,2,1,0,0,0,0,1,Home,0
+60,Male,Elective,0,4,3,6,4,1,0,1,0,0,1,Skilled Nursing,0
+44,Male,Urgent,3,0,2,13,1,2,0,0,0,0,2,Home,0
+38,Female,Elective,3,1,2,10,1,0,0,0,1,0,2,Home,0
+54,Female,Emergency,4,0,5,8,3,1,0,1,1,0,2,Home,0
+67,Other,Elective,1,1,2,15,3,2,0,1,0,0,3,Home,0
+27,Female,Emergency,1,1,6,11,2,2,0,0,1,0,2,Home,0
+46,Female,Urgent,0,1,1,9,1,2,0,0,0,0,2,Rehab,0
+84,Male,Emergency,2,0,2,16,0,3,1,1,0,0,2,Home,1
+35,Female,Urgent,0,2,13,10,0,2,1,0,0,0,1,Home,0
+72,Male,Elective,1,0,2,8,1,1,0,0,1,0,4,Home Health,0
+46,Female,Urgent,2,1,4,11,2,1,1,0,0,0,1,Home,1
+65,Male,Elective,1,0,4,11,2,2,0,0,0,0,0,Home,0
+76,Female,Elective,3,0,2,5,1,1,0,1,0,0,0,Home,0
+69,Male,Urgent,1,0,2,9,1,1,0,0,0,0,4,Rehab,0
+72,Female,Elective,0,0,5,10,1,0,1,0,0,1,0,Home,0
+33,Female,Elective,0,0,2,9,2,2,1,1,0,0,0,Home,0
+76,Female,Elective,0,2,2,9,1,3,0,1,0,0,2,Home,0
+39,Female,Urgent,0,0,2,8,3,2,0,0,0,0,3,Home,0
+60,Male,Elective,1,1,10,6,1,1,0,1,0,0,1,Home,0
+60,Female,Emergency,3,0,8,8,1,1,1,1,0,0,1,Rehab,0
+64,Male,Elective,1,2,5,7,1,1,1,1,0,0,1,Skilled Nursing,0
+61,Male,Urgent,1,1,4,11,2,1,0,1,0,0,0,Home,0
+39,Female,Emergency,4,0,4,10,1,2,1,0,0,0,3,Home,0
+29,Female,Elective,4,1,6,12,1,0,1,0,0,0,4,Home,1
+72,Male,Elective,1,0,6,14,0,1,0,1,0,0,1,Home,0
+59,Male,Urgent,0,0,2,5,1,0,0,1,0,0,3,Home,0
+77,Female,Urgent,1,1,3,13,2,3,0,0,0,0,2,Home,0
+54,Female,Elective,1,0,3,10,1,2,1,1,0,0,3,Skilled Nursing,0
+28,Female,Emergency,3,2,5,12,1,1,0,0,0,0,1,Home,1
+73,Male,Elective,0,1,9,5,0,0,1,0,0,0,1,Home,0
+48,Female,Elective,1,1,4,13,3,2,0,1,0,0,4,Home,0
+61,Female,Urgent,3,1,4,12,2,1,0,0,0,0,2,Home Health,0
+43,Male,Urgent,2,1,2,11,1,1,1,0,0,0,2,Home Health,0
+86,Female,Emergency,1,0,1,10,2,1,0,0,1,1,3,Home Health,0
+38,Male,Emergency,1,0,3,6,1,1,0,0,0,0,2,Home,0
+49,Male,Urgent,2,1,6,11,1,2,0,0,0,0,2,Home,0
+57,Female,Emergency,1,1,2,7,0,2,0,1,0,0,5,Home,0
+34,Female,Emergency,0,1,1,14,0,3,0,1,0,0,0,Home Health,0
+61,Female,Urgent,0,1,6,12,0,3,0,1,0,0,0,Home,0
+86,Male,Urgent,0,2,5,7,1,1,0,1,0,0,3,Rehab,0
+46,Female,Emergency,6,1,3,10,2,0,0,1,0,0,1,Home,0
+63,Female,Urgent,0,0,2,7,0,1,1,0,0,0,1,Home,0
+18,Female,Emergency,2,0,3,12,1,4,1,1,0,1,2,Rehab,0
+54,Female,Elective,1,2,3,13,2,1,0,0,0,0,4,Rehab,1
+49,Female,Emergency,1,1,11,9,3,2,0,1,0,0,4,Home,0
+39,Female,Elective,2,2,3,8,3,0,0,1,1,0,3,Home,0
+76,Other,Urgent,0,2,5,8,1,0,1,0,1,0,2,Home,0
+49,Female,Elective,3,1,4,9,2,1,1,0,0,0,2,Home Health,0
+52,Male,Urgent,2,2,5,9,1,1,1,0,0,0,2,Rehab,0
+48,Female,Urgent,1,0,3,7,2,0,0,0,0,0,0,Home,0
+19,Female,Elective,1,2,3,12,3,2,0,0,0,0,4,Home,0
+33,Male,Emergency,1,1,4,7,1,1,0,0,0,0,3,Home Health,0
+73,Female,Elective,4,2,2,16,2,3,0,1,0,0,0,Home,0
+18,Female,Elective,1,1,3,10,1,1,0,0,0,0,2,Home Health,0
+40,Female,Elective,2,1,6,5,5,0,0,1,0,0,0,Home,0
+47,Female,Elective,0,1,9,9,1,1,1,1,0,0,1,Home,0
+88,Female,Emergency,2,1,13,10,3,0,0,1,1,0,1,Rehab,0
+70,Male,Elective,0,1,6,15,2,6,0,1,1,1,2,Home,1
+44,Female,Urgent,1,0,5,14,3,3,0,1,0,1,5,Home,0
+80,Male,Urgent,1,1,2,8,3,1,1,1,1,0,1,Home,0
+41,Female,Emergency,1,1,8,10,3,2,0,0,0,0,0,Skilled Nursing,0
+74,Female,Emergency,2,1,11,12,4,2,0,1,0,0,5,Home,1
+29,Female,Emergency,1,0,3,7,3,1,1,0,0,0,1,Home Health,0
+75,Male,Emergency,0,2,13,9,2,1,1,0,0,0,1,Skilled Nursing,0
+47,Female,Emergency,0,0,9,10,1,1,0,0,0,0,4,Home Health,0
+35,Female,Elective,3,2,6,14,0,2,1,0,0,0,1,Home,0
+51,Male,Elective,0,0,4,15,4,2,1,0,1,0,1,Home,0
+60,Male,Emergency,0,0,1,14,2,3,0,1,0,0,0,Rehab,0
+46,Male,Elective,4,2,11,10,2,3,1,0,1,0,1,Home,0
+66,Male,Urgent,1,2,1,5,2,1,1,1,0,0,4,Skilled Nursing,0
+44,Male,Emergency,1,0,11,11,2,1,0,1,0,0,2,Home,0
+67,Male,Urgent,1,0,12,11,1,2,1,0,0,0,2,Home,0
+63,Male,Emergency,0,0,2,9,2,2,1,1,1,0,4,Home,0
+54,Female,Urgent,1,1,1,12,1,2,0,1,0,0,5,Home,0
+47,Female,Emergency,2,0,3,8,1,0,0,1,0,1,3,Home,0
+58,Male,Urgent,0,2,4,17,1,4,1,1,0,1,1,Home,0
+65,Female,Elective,0,0,3,11,2,0,0,1,0,1,3,Home,0
+94,Male,Urgent,2,0,3,10,1,1,1,1,0,0,1,Home Health,0
+73,Female,Urgent,1,0,4,9,4,1,1,1,0,0,0,Rehab,0
+74,Female,Elective,0,0,11,6,1,1,0,1,0,1,1,Home Health,1
+95,Male,Elective,0,0,4,3,2,0,1,1,0,0,0,Home,0
+65,Male,Emergency,2,0,6,9,1,1,1,1,0,1,2,Home,0
+64,Male,Elective,2,2,1,7,1,0,1,1,0,0,4,Home,0
+68,Male,Emergency,0,1,4,9,0,2,1,0,0,0,0,Home,0
+36,Female,Urgent,1,3,3,9,0,1,0,0,0,0,1,Home,1
+47,Female,Elective,2,0,6,7,2,1,1,0,0,1,0,Home Health,0
+45,Female,Urgent,1,0,1,17,2,3,0,0,0,0,4,Skilled Nursing,0
+67,Female,Elective,1,1,9,7,2,2,0,1,0,0,4,Home Health,0
+52,Male,Urgent,1,1,3,9,1,1,1,1,0,0,2,Home,0
+58,Female,Elective,1,0,2,7,1,0,1,0,0,0,2,Home,0
+76,Female,Emergency,1,2,12,6,1,0,1,1,0,1,2,Rehab,1
+71,Female,Elective,0,2,5,10,1,1,0,0,0,0,2,Skilled Nursing,0
+52,Male,Urgent,3,1,4,9,1,1,0,0,0,0,5,Home,0
+42,Male,Urgent,1,0,1,7,0,1,0,0,1,1,2,Home,0
+77,Male,Urgent,2,1,2,9,3,1,1,0,0,0,2,Home,1
+70,Female,Emergency,2,0,1,16,0,3,1,0,0,0,2,Rehab,0
+24,Male,Emergency,1,0,4,11,1,1,1,1,0,0,2,Home Health,0
+49,Male,Emergency,2,2,8,11,2,3,0,1,0,0,3,Rehab,0
+58,Male,Elective,2,1,5,13,3,1,0,0,1,0,0,Home,0
+70,Female,Emergency,1,1,4,12,5,2,0,1,1,0,6,Rehab,0
+72,Female,Elective,1,0,4,20,1,4,0,1,0,0,3,Rehab,0
+60,Male,Elective,0,2,7,10,0,1,0,1,0,0,2,Home,0
+66,Female,Emergency,1,0,3,9,0,1,0,1,0,0,2,Skilled Nursing,0
+56,Female,Emergency,0,1,1,8,1,2,0,0,0,0,3,Home Health,1
+42,Male,Elective,0,1,8,4,0,0,1,0,1,1,3,Home,0
+50,Other,Elective,3,0,2,12,1,1,1,1,0,0,1,Rehab,0
+55,Male,Elective,1,0,1,8,3,1,0,0,0,0,2,Home,0
+54,Female,Emergency,2,0,5,5,1,1,0,1,0,1,1,Home,0
+19,Male,Urgent,1,0,1,9,2,0,0,0,0,0,5,Home,0
+47,Female,Emergency,1,2,4,10,3,2,1,1,0,0,4,Home,0
+56,Male,Urgent,4,1,5,17,1,2,0,1,0,0,2,Home,0
+50,Female,Urgent,2,0,6,5,0,0,0,1,0,1,2,Home,0
+50,Male,Elective,0,1,5,7,2,1,0,0,0,0,1,Skilled Nursing,0
+64,Female,Elective,0,1,1,4,3,0,0,1,0,0,4,Home,0
+34,Female,Emergency,0,2,7,7,4,1,0,1,0,0,3,Home,0
+24,Female,Elective,2,1,4,14,1,3,1,0,0,0,3,Skilled Nursing,1
+48,Male,Elective,1,0,3,10,1,2,0,1,1,0,4,Home Health,0
+70,Female,Elective,1,0,1,16,2,1,0,1,0,0,3,Rehab,0
+87,Male,Elective,0,3,8,14,1,3,1,1,0,1,1,Home,1
+70,Male,Emergency,0,1,8,4,0,0,0,0,1,0,0,Home,0
+27,Female,Urgent,1,3,3,7,0,0,0,0,1,0,2,Home,0
+51,Male,Elective,1,0,6,12,0,2,0,1,0,0,1,Home,0
+60,Female,Urgent,0,3,6,6,1,0,0,1,0,0,3,Home Health,0
+58,Female,Emergency,1,0,3,12,2,2,0,0,0,0,4,Home,0
+65,Female,Elective,4,4,8,9,0,2,0,1,0,0,2,Home,1
+38,Male,Elective,3,1,8,17,1,5,0,1,1,0,2,Home,1
+56,Male,Urgent,2,0,1,12,2,2,0,1,0,0,0,Home,1
+63,Male,Elective,2,1,6,14,1,3,1,1,1,0,2,Home,0
+71,Female,Emergency,1,1,3,16,3,3,1,0,0,1,3,Home,0
+40,Female,Elective,0,0,2,4,1,0,0,1,1,0,3,Skilled Nursing,0
+48,Female,Emergency,3,1,1,4,0,0,1,0,0,0,3,Home,0
+18,Male,Emergency,0,1,4,6,2,0,0,0,1,0,1,Skilled Nursing,0
+43,Male,Urgent,2,2,3,8,0,0,1,0,0,0,3,Home,0
+45,Male,Elective,1,0,3,8,0,1,0,1,0,0,3,Home Health,0
+36,Female,Emergency,2,0,7,15,2,2,0,0,0,0,3,Home,0
+58,Male,Emergency,3,0,23,10,2,2,0,1,0,0,0,Home Health,0
+54,Male,Elective,5,0,6,11,2,2,1,1,0,1,2,Home,0
+18,Male,Emergency,0,0,3,8,2,1,0,0,0,0,3,Rehab,0
+59,Female,Urgent,2,1,8,8,1,1,1,1,0,0,0,Home,0
+37,Male,Urgent,5,0,2,15,3,2,0,0,0,0,2,Home,0
+64,Male,Elective,1,0,3,7,2,0,1,0,1,0,2,Rehab,0
+31,Female,Elective,0,1,4,9,3,1,0,0,0,0,4,Rehab,0
+56,Male,Emergency,3,1,4,14,3,3,1,1,0,0,2,Home,0
+50,Female,Emergency,2,1,7,8,0,2,1,0,1,1,3,Skilled Nursing,0
+61,Female,Emergency,1,0,11,10,1,2,0,1,0,0,2,Rehab,0
+57,Female,Elective,3,1,7,11,2,2,0,1,0,0,1,Home,0
+50,Male,Urgent,0,2,11,20,1,6,1,0,0,1,3,Home,1
+26,Male,Emergency,1,2,11,14,4,3,0,1,0,0,0,Skilled Nursing,0
+27,Female,Urgent,2,1,5,13,0,3,0,0,1,0,0,Home,1
+44,Female,Urgent,0,1,4,11,1,3,1,0,0,1,1,Home,0
+55,Male,Emergency,0,0,6,12,0,3,1,0,0,0,5,Home,0
+43,Female,Urgent,0,0,1,15,2,2,0,0,0,0,2,Rehab,0
+67,Male,Emergency,1,1,7,10,2,3,0,0,0,0,1,Home Health,0
+50,Male,Urgent,0,0,7,13,2,2,1,0,1,1,3,Home,1
+37,Female,Elective,1,0,2,13,1,1,1,0,1,0,2,Home,0
+50,Female,Elective,3,2,10,9,0,0,0,0,0,0,3,Home,0
+59,Female,Emergency,0,1,8,10,0,2,0,1,1,0,2,Home,1
+61,Female,Emergency,2,2,6,11,2,2,0,0,1,1,4,Skilled Nursing,0
+91,Male,Elective,4,2,4,8,2,1,0,1,0,1,2,Home Health,0
+42,Male,Emergency,3,0,10,12,1,3,1,0,0,0,1,Rehab,0
+54,Female,Emergency,2,1,1,11,1,3,0,0,0,0,1,Home,0
+63,Female,Emergency,3,1,4,12,1,2,0,1,1,0,2,Home Health,0
+55,Male,Urgent,0,3,6,7,0,0,0,0,0,0,5,Home Health,0
+45,Male,Elective,2,2,9,7,1,2,0,0,1,1,4,Home,0
+26,Female,Elective,1,1,8,13,2,1,1,0,0,1,0,Home,0
+45,Male,Urgent,1,1,2,22,2,4,0,0,0,0,6,Home,0
+35,Male,Urgent,3,0,5,8,0,1,0,0,0,0,0,Skilled Nursing,0
+22,Male,Emergency,1,1,5,12,1,0,0,0,0,0,2,Skilled Nursing,0
+40,Female,Urgent,3,1,1,12,2,1,1,0,1,0,2,Home,0
+35,Female,Emergency,0,0,1,10,1,2,1,0,1,0,1,Home,0
+66,Female,Emergency,4,1,1,9,2,2,0,0,0,0,3,Skilled Nursing,0
+66,Male,Emergency,1,3,1,10,1,0,0,0,0,0,5,Home,0
+38,Female,Elective,2,0,2,15,1,4,1,1,0,1,1,Home,0
+50,Male,Urgent,1,1,4,6,1,0,0,0,0,0,1,Home Health,0
+20,Male,Emergency,3,2,4,5,1,1,0,1,0,0,1,Home,0
+46,Female,Urgent,1,1,5,9,2,2,1,1,0,0,3,Home,0
+63,Female,Elective,0,1,2,16,2,2,1,0,0,0,3,Home,0
+71,Female,Emergency,2,1,9,17,0,4,1,1,0,0,5,Home Health,1
+41,Female,Urgent,1,1,8,10,1,2,0,1,0,1,3,Home Health,0
+75,Female,Elective,0,3,5,9,2,0,0,0,1,0,3,Rehab,0
+26,Female,Emergency,0,0,12,12,2,2,0,1,1,1,4,Home,0
+31,Male,Urgent,1,1,5,10,1,0,0,0,0,1,2,Home,0
+68,Male,Emergency,1,1,1,5,1,0,1,1,0,0,4,Home Health,0
+87,Male,Emergency,0,1,6,12,2,1,0,0,1,1,2,Home,0
+64,Male,Urgent,0,0,4,22,3,6,0,0,0,0,4,Home,0
+54,Male,Urgent,0,1,3,10,2,2,1,0,0,0,2,Home,0
+18,Male,Urgent,2,0,3,8,2,0,1,0,0,0,2,Home,0
+18,Other,Elective,1,1,6,12,5,3,1,0,0,0,0,Rehab,0
+57,Female,Elective,1,1,5,13,0,3,1,1,0,0,1,Home,0
+48,Male,Emergency,1,0,13,4,0,1,0,0,0,0,2,Home,0
+34,Male,Emergency,2,0,5,9,4,1,0,0,0,0,3,Home,0
+56,Female,Elective,1,0,5,13,0,1,0,0,0,1,0,Home,0
+57,Male,Elective,3,1,4,13,0,4,0,1,0,0,1,Home,0
+73,Female,Elective,1,2,4,9,0,1,0,1,0,0,2,Home,0
+58,Female,Emergency,4,1,2,7,0,1,1,0,0,0,5,Home,0
+78,Female,Elective,1,1,3,8,0,2,1,1,0,1,0,Home,0
+55,Male,Urgent,1,1,6,15,2,2,1,0,1,0,4,Home,0
+53,Female,Urgent,0,0,1,7,1,2,0,1,0,0,1,Home Health,0
+75,Male,Elective,1,0,3,11,0,3,0,1,0,0,4,Rehab,0
+36,Female,Urgent,1,0,9,13,1,3,0,0,0,0,3,Home,0
+95,Male,Urgent,2,1,3,11,2,1,1,0,0,0,3,Rehab,0
+62,Female,Elective,3,2,11,9,0,1,0,1,0,1,2,Skilled Nursing,1
+62,Male,Urgent,2,0,3,14,0,2,1,1,1,0,1,Home Health,1
+65,Female,Emergency,1,0,8,16,2,3,0,0,1,0,1,Rehab,0
+91,Female,Emergency,1,1,4,9,1,2,1,1,1,0,1,Home,1
+70,Male,Emergency,1,1,2,13,2,3,1,0,0,1,0,Home,1
+25,Female,Urgent,1,0,13,10,0,1,0,1,0,0,4,Home Health,0
+82,Male,Urgent,1,0,2,15,3,1,0,0,0,0,3,Home,0
+49,Male,Emergency,3,1,3,14,2,0,0,0,1,0,2,Home Health,1
+57,Male,Urgent,0,1,14,14,3,2,0,0,0,0,1,Home Health,0
+31,Female,Emergency,1,0,5,5,3,1,1,1,0,0,1,Home,0
+65,Male,Urgent,1,2,2,6,1,0,0,1,0,0,2,Home,0
+43,Female,Urgent,0,1,4,9,1,1,0,0,0,0,2,Home,0
+57,Female,Elective,1,0,6,12,0,3,0,0,0,0,1,Home Health,0
+50,Female,Urgent,0,1,3,15,2,3,0,0,1,0,0,Home,0
+92,Male,Emergency,0,1,10,9,1,0,0,1,0,0,3,Home,0
+93,Female,Elective,5,3,2,4,1,0,0,1,0,0,4,Home,1
+56,Male,Elective,0,1,1,8,0,2,1,1,0,0,4,Home,0
+56,Female,Elective,1,1,7,6,2,0,1,1,0,0,2,Home,0
+48,Male,Emergency,1,0,4,11,5,2,0,0,0,0,1,Home,1
+76,Male,Emergency,0,1,8,16,1,3,0,1,0,1,3,Home,0
+49,Female,Urgent,1,1,3,12,3,3,0,0,0,0,0,Home,0
+47,Male,Urgent,0,0,6,14,0,3,0,1,0,0,2,Home Health,0
+74,Male,Emergency,0,3,3,8,0,0,0,1,0,0,2,Home,0
+45,Male,Emergency,1,1,3,6,0,1,1,1,0,0,1,Home,0
+54,Male,Emergency,0,0,1,8,1,2,1,0,0,0,0,Home Health,0
+25,Male,Elective,0,1,2,14,4,1,0,0,1,0,1,Home,0
+68,Female,Urgent,1,1,5,3,2,0,1,0,1,0,4,Home,0
+92,Male,Urgent,0,2,7,8,2,0,1,1,0,0,1,Home,0
+69,Male,Emergency,2,1,5,11,0,1,0,0,0,0,0,Rehab,0
+83,Male,Emergency,0,1,2,10,0,4,1,1,0,0,3,Home,1
+39,Female,Urgent,0,0,6,11,1,3,1,0,1,0,1,Home,0
+59,Male,Emergency,1,2,2,6,1,0,0,0,0,0,2,Skilled Nursing,0
+37,Male,Elective,3,0,5,6,1,0,0,0,0,0,3,Rehab,0
+51,Female,Emergency,3,1,2,4,2,1,1,0,0,0,1,Home Health,0
+70,Female,Elective,4,0,4,7,0,1,0,0,1,0,3,Home,0
+57,Male,Urgent,1,1,3,7,1,1,0,0,0,0,3,Home,0
+28,Female,Elective,2,1,6,8,2,1,0,0,0,0,6,Home,0
+30,Male,Elective,0,0,3,15,2,3,0,0,0,0,3,Home,0
+29,Female,Elective,2,1,6,11,3,3,1,0,0,0,4,Home,0
+64,Male,Emergency,2,2,1,11,0,3,1,1,0,0,2,Rehab,0
+94,Male,Emergency,0,3,8,15,1,2,0,0,0,0,3,Home,0
+81,Male,Urgent,1,2,2,13,2,1,0,1,0,0,3,Home,0
+19,Female,Emergency,0,0,11,6,1,1,0,0,0,1,0,Home,0
+82,Female,Emergency,2,0,3,21,1,6,1,1,0,0,4,Skilled Nursing,0
+73,Male,Emergency,1,4,9,10,2,1,0,1,0,0,0,Home,0
+26,Female,Elective,0,1,1,10,1,2,0,0,0,0,2,Home,0
+49,Male,Elective,0,0,8,4,1,0,1,0,0,0,7,Home,0
+76,Male,Emergency,0,0,2,8,3,1,0,0,0,0,3,Home,0
+65,Male,Elective,1,1,8,7,2,1,0,0,0,1,3,Home Health,0
+30,Female,Elective,1,1,4,13,0,4,0,1,0,0,2,Home Health,0
+67,Female,Emergency,0,0,3,6,5,0,0,1,0,0,2,Home,0
+18,Female,Urgent,0,1,10,8,3,1,0,0,0,0,2,Home,0
+51,Male,Urgent,2,0,3,12,1,2,1,1,1,0,4,Home,0
+77,Male,Elective,0,1,11,13,1,2,1,0,0,0,1,Home,0
+55,Female,Urgent,2,2,3,13,0,3,1,1,0,0,1,Home,1
+46,Female,Urgent,0,0,4,10,2,2,1,0,0,0,3,Home,1
+72,Male,Emergency,0,0,5,12,3,4,0,1,0,0,3,Home,0
+74,Male,Elective,0,1,2,12,2,1,1,1,0,1,1,Rehab,0
+80,Male,Elective,2,0,5,3,2,1,1,1,0,0,2,Home,0
+72,Female,Elective,1,2,2,6,2,0,0,1,0,0,0,Home,0
+76,Male,Elective,1,1,2,11,2,2,0,1,1,1,2,Home,1
+69,Male,Elective,1,1,2,13,1,4,0,1,0,0,3,Skilled Nursing,0
+60,Male,Elective,0,1,3,5,4,0,0,1,0,1,5,Home,0
+57,Male,Elective,0,1,10,15,2,3,0,1,0,0,2,Home Health,0
+50,Female,Urgent,3,2,2,8,0,1,0,1,1,0,1,Home,0
+32,Male,Elective,1,3,5,6,4,0,0,0,0,0,1,Home,0
+37,Male,Urgent,3,2,9,12,1,3,0,0,1,0,2,Home,0
+50,Female,Emergency,2,1,3,8,2,1,0,0,0,0,1,Rehab,1
+60,Male,Emergency,1,1,5,8,3,1,1,0,0,0,1,Home Health,0
+82,Male,Emergency,2,0,10,11,1,3,1,0,0,0,0,Home,0
+54,Male,Emergency,1,4,6,14,2,2,0,0,0,0,1,Home,1
+74,Male,Emergency,1,0,5,13,4,4,0,0,0,0,1,Home,0
+76,Male,Emergency,1,3,4,9,0,1,1,1,0,0,2,Skilled Nursing,0
+51,Female,Emergency,1,1,11,17,1,2,0,1,0,0,1,Home,1
+66,Female,Emergency,0,1,3,15,3,2,1,0,0,0,2,Skilled Nursing,0
